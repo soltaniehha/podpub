@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:48:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:41:51 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2412,5 +2412,24 @@ Reference: Kleinjung, T., &amp; Wesolowski, B. (2022). Discrete Logarithms in Qu
       <pubDate>Sat, 28 Nov 2026 07:23:47 +0000</pubDate>
       <itunes:episode>126</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/126%20-%20When%20An%20AI%20Agent%20Takes%20On%20The%20Math%20Behind%20Encryption.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>127 - When AI Coding Tools Slow Junior Hiring</title>
+      <description>AI-Assisted Programming and Labor Demand (November 2026)
+
+In this episode we unpack a new causal study of what AI coding assistants do to hiring, by Lindsey Raymond of MIT and Eleanor Dillon of Microsoft Research, posted to arXiv in November 2026. They follow GitHub Copilot's enterprise rollout across 5,414 large firms that together employ 38 percent of the US programming workforce, and find that adoption slows the hiring of technical workers without any rise in layoffs, with the cut landing on junior engineers in the most coding-heavy roles.
+
+We walk through the natural experiment at the paper's core: contract reviews with GitHub that were scheduled before Copilot existed, which made firms about 20 points more likely to adopt and let the authors compare earlier and later reviewed firms. Technical hiring falls 7.6 percent a year after review, which scales to a 29 percent drop among induced adopters, with flat separations and headcount, fewer postings, and clean placebos on pre-launch reviews and accountant hiring. Using Claude-scored job descriptions to measure code intensity, we see junior software engineer hiring fall about 40 percent while experienced engineers are untouched, and firms ask more of the seniors they do hire. We set this against Peng et al.'s Copilot experiment and Brynjolfsson, Li and Raymond's customer support study, where novices gained the most, against Baird et al.'s LinkedIn finding that adopters hired more, and against the descriptive Canaries in the Coal Mine and Hosseini and Lichtinger's seniority-biased change, and close on what a thinning entry rung means for how the next generation of senior engineers gets trained.
+
+Reference: Raymond, L., &amp; Dillon, E. (2026). AI-Assisted Programming and Labor Demand. arXiv:2611.31083. https://arxiv.org/abs/2611.31083
+Reference: Baird, M., Carpanelli, M., Xu, B., &amp; Xu, K. (2024). Early Evidence on the Impact of GitHub Copilot on Labor Market Outcomes for Software Engineers. LinkedIn Economic Graph Research Institute Working Paper No. 5. https://economicgraph.linkedin.com/content/dam/me/economicgraph/en-us/PDF/github-copilot-working-paper.pdf
+Reference: Peng, S., Kalliamvakou, E., Cihon, P., &amp; Demirer, M. (2023). The Impact of AI on Developer Productivity: Evidence from GitHub Copilot. arXiv:2302.06590. https://arxiv.org/abs/2302.06590
+Reference: Brynjolfsson, E., Li, D., &amp; Raymond, L. (2025). Generative AI at Work. The Quarterly Journal of Economics, 140(2), 889-942. https://doi.org/10.1093/qje/qjae044
+Reference: Brynjolfsson, E., Chandar, B., &amp; Chen, R. (2026). Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/
+Reference: Hosseini, S. M., &amp; Lichtinger, G. (2026). Generative AI as Seniority-Biased Technological Change: Evidence from U.S. Résumé and Job Posting Data. Working paper. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555</description>
+      <guid isPermaLink="false">c319c0c892b3f1d11f9e94dcd0cea2a8c46a5ea9</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/127%20-%20When%20AI%20Coding%20Tools%20Slow%20Junior%20Hiring.m4a" length="15919897" type="audio/mp4" />
+      <pubDate>Sun, 29 Nov 2026 07:18:20 +0000</pubDate>
+      <itunes:episode>127</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/127%20-%20When%20AI%20Coding%20Tools%20Slow%20Junior%20Hiring.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
