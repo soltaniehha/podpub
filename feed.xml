@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:46:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:58:04 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2450,5 +2450,24 @@ Reference: Kalla, J. L., &amp; Broockman, D. E. (2018). The minimal persuasive e
       <pubDate>Mon, 30 Nov 2026 07:22:13 +0000</pubDate>
       <itunes:episode>128</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/128%20-%20When%20Quiet%20AI%20Persuasion%20Barely%20Works.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>129 - A Galactic Quantum Attack On Lattice Cryptography</title>
+      <description>Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices (November 2026)
+
+In this episode we unpack a 283 page paper that Anthropic released on 30 November 2026, alongside three companion papers and a full Lean 4 formalization, with results that the release says were discovered by an internal research Claude model. The paper gives quantum algorithms that run in quasi-polynomial time for problems on module lattices, the structured lattices whose assumed hardness underpins NIST's new post-quantum standards ML-KEM and ML-DSA. The authors call the algorithms galactic: asymptotically fast, but far too slow to touch the parameter sets actually deployed.
+
+We walk through what the algorithms solve (approximate SVP, SIVP and CVP within a factor O(kn) on module lattices over power-of-two cyclotomic rings, random search Module-LWE with short secret and error, Module-SIS, and the densest submodule of an NTRU lattice with a short key), and how they get there: class states, a hidden-subgroup computation in the spirit of Kuperberg's sieve, a new decoder plugged into the quantum step of Regev's reduction, discrete Gaussian sampling, and canonical filtrations computed with certificates. We use Regev's work on learning with errors and on quantum computation and lattices, Kuperberg's dihedral hidden subgroup algorithm and the FIPS 203 standard as background, cover why ML-KEM-512 would need lattices of rank above 2^10400 and why unstructured LWE is untouched, look at the 132 main statements checked in Lean with no assumed published theorem, and close on what machine-verified, AI-discovered mathematics means for cryptographic standards and for the migration to post-quantum encryption.
+
+Reference: Anthropic. (2026). Galactic quasi-polynomial quantum algorithms for integral and module lattices. anthropics/formal-math. https://github.com/anthropics/formal-math/tree/main/lattices
+Reference: Anthropic. (2026). Four papers on lattices: a Lean 4 formalization (README). anthropics/formal-math. https://github.com/anthropics/formal-math/blob/main/lattices/README.md
+Reference: Regev, O. (2009). On lattices, learning with errors, random linear codes, and cryptography. Journal of the ACM, 56, 34:1–34:40. arXiv:2401.03703. https://arxiv.org/abs/2401.03703
+Reference: Regev, O. (2004). Quantum computation and lattice problems. SIAM Journal on Computing, 33, 738–760. arXiv:cs/0304005. https://arxiv.org/abs/cs/0304005
+Reference: Kuperberg, G. (2005). A subexponential-time quantum algorithm for the dihedral hidden subgroup problem. SIAM Journal on Computing, 35, 170–188. arXiv:quant-ph/0302112. https://arxiv.org/abs/quant-ph/0302112
+Reference: National Institute of Standards and Technology. (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS 203). https://doi.org/10.6028/NIST.FIPS.203</description>
+      <guid isPermaLink="false">2b6a45e0f2f357b1cf9e6d5f445f0418a9739af2</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/129%20-%20A%20Galactic%20Quantum%20Attack%20On%20Lattice%20Cryptography.m4a" length="15012303" type="audio/mp4" />
+      <pubDate>Tue, 01 Dec 2026 07:21:28 +0000</pubDate>
+      <itunes:episode>129</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/129%20-%20A%20Galactic%20Quantum%20Attack%20On%20Lattice%20Cryptography.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
