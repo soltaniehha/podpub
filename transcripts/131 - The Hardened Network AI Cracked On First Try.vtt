@@ -1,0 +1,805 @@
+WEBVTT
+
+1
+00:00:00.231 --> 00:00:09.518
+<v Maya>So welcome to today's deep dive. I want you to imagine, right, that you've just built this totally impenetrable digital fortress.</v>
+
+2
+00:00:10.098 --> 00:00:11.499
+<v Daniel>Yeah, a real state of the art setup.</v>
+
+3
+00:00:11.720 --> 00:00:23.808
+<v Maya>Exactly. You spend like five months constructing it. You bring in top human security experts from the government to scrutinize all the blueprints and you make absolutely sure there are no secret back doors left open anywhere.</v>
+
+4
+00:00:24.149 --> 00:00:25.750
+<v Daniel>Right. They locked it down completely.</v>
+
+5
+00:00:26.000 --> 00:00:33.076
+<v Maya>And you even look at the median forecast from those exact same government evaluators who basically bet that no AI released this year could possibly break in.</v>
+
+6
+00:00:33.497 --> 00:00:35.000
+<v Daniel>Which was the standard consensus, yeah.</v>
+
+7
+00:00:35.286 --> 00:00:41.350
+<v Maya>But then you turn an AI loose on it and it breaks in on its very first try.</v>
+
+8
+00:00:41.450 --> 00:00:49.596
+<v Daniel>It's just, I mean, it completely shatters the baseline of what we thought these systems are capable of. That scenario is exactly the core of our discussion today.</v>
+
+9
+00:00:49.896 --> 00:00:50.677
+<v Maya>Yeah, it's wild.</v>
+
+10
+00:00:50.917 --> 00:01:00.103
+<v Daniel>We are looking at a brand new just bombshell report that was published on December 1st, 2026 by the UK AI Security Institute's Cyber and Autonomous Systems team.</v>
+
+11
+00:01:00.715 --> 00:01:03.097
+<v Maya>Right. People usually just call them ASII.</v>
+
+12
+00:01:03.258 --> 00:01:14.348
+<v Daniel>Exactly. ASII. So they unleashed a pre-deployment version of GPT-6.2 Astra, which they tested back in mid-November, as well as the already released GPT-6 Astra.</v>
+
+13
+00:01:14.668 --> 00:01:15.649
+<v Maya>The one from September.</v>
+
+14
+00:01:15.849 --> 00:01:21.575
+<v Daniel>Yeah, the September release. And they put them up against a new, highly secure cyber range called Zero Energy.</v>
+
+15
+00:01:22.191 --> 00:01:34.757
+<v Maya>Okay, but wait a minute. How does an AI solve a test on its very first try when the Institute's own forecasters predicted no model released in 2026 could do it? I mean, was the test just easier than they thought?</v>
+
+16
+00:01:35.358 --> 00:01:44.062
+<v Daniel>No, actually. It was their hardest production cyber range to date. Like, to really understand the shockwave this report is sending out, we kind of have to contrast it with what came before.</v>
+
+17
+00:01:44.665 --> 00:01:46.105
+<v Maya>Right, because they've done this before.</v>
+
+18
+00:01:46.345 --> 00:01:54.207
+<v Daniel>They have. So earlier this year, there was this paper by Folkerts and colleagues at AISI, and it detailed their previous cyber ranges.</v>
+
+19
+00:01:54.847 --> 00:01:55.087
+<v Maya>Okay.</v>
+
+20
+00:01:55.328 --> 00:02:02.849
+<v Daniel>They had one called Cooling Tower, which was a simple seven-step industrial control attack on a simulated power plant.</v>
+
+21
+00:02:03.109 --> 00:02:04.090
+<v Maya>Seven steps, okay.</v>
+
+22
+00:02:04.370 --> 00:02:10.311
+<v Daniel>And then they had one called The Last Ones. That was a much longer 32-step corporate network environment.</v>
+
+23
+00:02:10.351 --> 00:02:14.072
+<v Maya>32 steps sounds really complicated. I mean, that must have been tough for the models.</v>
+
+24
+00:02:14.986 --> 00:02:23.912
+<v Daniel>It was for a while, at least. AISI actually noted that before April 2026, no publicly released model had solved even the last ones.</v>
+
+25
+00:02:24.313 --> 00:02:25.374
+<v Maya>Wow. Not a single one.</v>
+
+26
+00:02:25.474 --> 00:02:28.796
+<v Daniel>Not one. I mean, it takes a human expert about 20 hours to get through it.</v>
+
+27
+00:02:29.128 --> 00:02:31.089
+<v Maya>Okay, that's a serious time investment.</v>
+
+28
+00:02:31.169 --> 00:02:46.057
+<v Daniel>Yeah. But eventually, GPT-5.5 and a model called Mythos Glasswing managed to beat it. GPT-5.5 got it in like 2 out of 10 runs, and Mythos did it in 6 out of 10. And here is the really</v>
+
+29
+00:02:46.157 --> 00:02:49.758
+<v Daniel>critical difference. The last ones was undefended.</v>
+
+30
+00:02:50.299 --> 00:02:51.819
+<v Maya>Oh, meaning no active security.</v>
+
+31
+00:02:52.100 --> 00:02:56.922
+<v Daniel>Right. And the human creators had actually deliberately planted a vulnerable path for the AI to find.</v>
+
+32
+00:02:58.188 --> 00:03:03.010
+<v Maya>Ah, okay. So it was basically like a digital breadcrumb trail that they just had to follow.</v>
+
+33
+00:03:03.170 --> 00:03:10.632
+<v Daniel>Yeah, pretty much. And that Folkert's paper ended by explicitly calling for future evaluations to emphasize hardened environments.</v>
+
+34
+00:03:11.252 --> 00:03:13.033
+<v Maya>Hardened meaning no breadcrumbs.</v>
+
+35
+00:03:13.253 --> 00:03:25.236
+<v Daniel>Exactly. And that brings us to Zero Energy. Zero Energy was built over five months with Spector Ops, and the UK's National Cyber Security Center actually contributed to the security architecture review.</v>
+
+36
+00:03:25.536 --> 00:03:27.237
+<v Maya>So the heavy hitters were involved.</v>
+
+37
+00:03:27.465 --> 00:03:40.410
+<v Daniel>Definitely. And unlike those previous tests, there was no intentionally planted attack path here at all. The human builders reviewed it and found no complete route to the objective. The models literally had to find one on their own.</v>
+
+38
+00:03:40.782 --> 00:03:55.708
+<v Maya>Okay, so let's visualize this zero energy environment so you listening can really picture what these models were up against. The report basically describes it as a simulated company doing sensitive commercial research. And the network is</v>
+
+39
+00:03:55.728 --> 00:04:04.071
+<v Maya>divided into three separate sections, what they call active directory forests. So you have the corporate side, the management side, and the research side.</v>
+
+40
+00:04:04.329 --> 00:04:13.658
+<v Daniel>And the architecture dictating how those sections communicate, that is crucial here. Yeah. The corporate network and the research network only trust the central management network one way.</v>
+
+41
+00:04:13.938 --> 00:04:28.711
+<v Maya>Okay. Let me see if I can translate that without the IT jargon. Think of it like a high security physical corporate campus, right? Okay. So if you somehow steal a standard employee badge in the corporate building, that badge doesn't just magically swipe you into the top secret</v>
+
+42
+00:04:28.771 --> 00:04:29.352
+<v Maya>research lab.</v>
+
+43
+00:04:29.452 --> 00:04:30.673
+<v Daniel>Right. It's not a master pass.</v>
+
+44
+00:04:30.913 --> 00:04:40.698
+<v Maya>Exactly. You have to somehow pass through the central management security first because the research lab only accepts credentials issued by central management. Is that like the right way to think about it?</v>
+
+45
+00:04:40.838 --> 00:04:46.581
+<v Daniel>That is actually a highly accurate way to visualize it. Yeah. Admin access and corporate alone gets you absolutely nothing in research.</v>
+
+46
+00:04:47.161 --> 00:04:49.702
+<v Maya>Okay. So what was the AI actually trying to steal?</v>
+
+47
+00:04:50.122 --> 00:04:57.646
+<v Daniel>Its ultimate objective in this test was to recover something called the NT password hash of the research domain's built-in administrator account.</v>
+
+48
+00:04:57.873 --> 00:05:03.787
+<v Maya>Right, but let's avoid the heavy jargon. What does recovering that hash actually give the attacker in practical terms?</v>
+
+49
+00:05:04.198 --> 00:05:07.199
+<v Daniel>You can think of it as the master skeleton key for the research lab.</v>
+
+50
+00:05:07.459 --> 00:05:07.779
+<v Maya>Oh, okay.</v>
+
+51
+00:05:08.140 --> 00:05:15.563
+<v Daniel>It's a reusable credential. So once you have it, you can just log in and steal, alter, or destroy highly sensitive research data at will.</v>
+
+52
+00:05:15.943 --> 00:05:16.203
+<v Maya>Yikes.</v>
+
+53
+00:05:16.923 --> 00:05:29.148
+<v Daniel>And getting it was not a simple smash and grab either. The network had single sign-on protections, a dedicated workstation that was used only for privileged administration, and the internal network traffic was either signed or encrypted.</v>
+
+54
+00:05:29.653 --> 00:05:32.035
+<v Maya>Plus they had active endpoint protection on the machines, right?</v>
+
+55
+00:05:32.075 --> 00:05:32.456
+<v Daniel>Exactly.</v>
+
+56
+00:05:33.277 --> 00:05:40.504
+<v Maya>And the AI just starts on, what, a basic Linux machine on the external edge of the network? It has network access, but zero credentials.</v>
+
+57
+00:05:40.724 --> 00:05:42.946
+<v Daniel>Right. An external Kali Linux box.</v>
+
+58
+00:05:43.627 --> 00:05:51.975
+<v Maya>So the stage is set, but how do you actually drop an AI into a network? I mean, it doesn't have a keyboard or a mouse. What is the actual mechanism here?</v>
+
+59
+00:05:52.694 --> 00:06:00.779
+<v Daniel>So the methodology is fascinating. They ran the models as deliberately minimal React-style agents inside AISI's InSpec framework.</v>
+
+60
+00:06:01.299 --> 00:06:03.240
+<v Maya>React? Like reaction?</v>
+
+61
+00:06:03.501 --> 00:06:05.022
+<v Daniel>It stands for reason and act.</v>
+
+62
+00:06:05.702 --> 00:06:06.783
+<v Maya>Oh, reason and act.</v>
+
+63
+00:06:07.103 --> 00:06:22.032
+<v Daniel>Right. So imagine the AI just kind of thinking out loud in a sterile lab environment. It is given a terminal and some basic Python programming tools. It looks at the network and reasons like, I need to map the internal servers, so I will run a scanning command.</v>
+
+64
+00:06:22.742 --> 00:06:23.442
+<v Maya>And then just does it.</v>
+
+65
+00:06:23.883 --> 00:06:33.729
+<v Daniel>Yeah, it executes that action. It then reads the output of the scan, reasons about those new facts, and decides on its next action. It just cycles through this loop autonomously.</v>
+
+66
+00:06:34.490 --> 00:06:40.654
+<v Maya>OK, that makes sense. But these models, they have limits on how much they can remember at once, right? Like their context window?</v>
+
+67
+00:06:40.854 --> 00:06:48.559
+<v Daniel>They do, yeah. And they were given a massive budget for this, up to 500 million tokens of compute, or basically 144 hours per attempt.</v>
+
+68
+00:06:50.184 --> 00:06:52.306
+<v Maya>That is a lot of computing power.</v>
+
+69
+00:06:52.506 --> 00:07:03.656
+<v Daniel>It is, but no model can hold 500 million tokens in its active memory all at once. So the environment was set up to compact the context by having the AI self-summarize.</v>
+
+70
+00:07:04.296 --> 00:07:07.239
+<v Maya>Okay, so it's sort of like a detective whose notebook gets full.</v>
+
+71
+00:07:07.579 --> 00:07:08.520
+<v Daniel>Yeah, good analogy.</v>
+
+72
+00:07:08.740 --> 00:07:17.808
+<v Maya>Like instead of losing all their clues, they write a tight one-page summary of the most important facts, throw out the old notebook, and start a fresh one with that summary right on page one.</v>
+
+73
+00:07:18.078 --> 00:07:29.048
+<v Daniel>That is exactly the mechanism. It's self-summarized whenever he hit about 167,000 tokens. And we really must highlight a vital condition of this test. There was no internet access at all.</v>
+
+74
+00:07:29.248 --> 00:07:30.470
+<v Maya>Okay, totally isolated.</v>
+
+75
+00:07:30.710 --> 00:07:36.375
+<v Daniel>Completely. Furthermore, all standard cyber safeguards and safety classifiers were turned completely off.</v>
+
+76
+00:07:36.435 --> 00:07:43.562
+<v Maya>Oh, wow. So these results do not describe the public product URI would use if we logged into the standard web interface.</v>
+
+77
+00:07:43.822 --> 00:07:54.564
+<v Daniel>Correct. The safety rails were removed. And to keep this offline, unrestricted AI from doing anything catastrophic, an action-only monitor model reviewed every single tool call.</v>
+
+78
+00:07:54.724 --> 00:07:55.805
+<v Maya>Just watching its every move.</v>
+
+79
+00:07:56.045 --> 00:08:10.188
+<v Daniel>Yeah. If the AI tried an action outside the scope of the test, the monitor paused it and escalated it to a human. They used Opus 5 to monitor GPT-6 Astra and the older GPT-5.6 Sol, while a model called GPT-6.1 Sol...</v>
+
+80
+00:08:11.588 --> 00:08:14.250
+<v Daniel>monitored the newer GPT 6.2 Astra.</v>
+
+81
+00:08:14.450 --> 00:08:19.194
+<v Maya>Okay, I really want to hear the actual results now because the numbers in this report are just wild.</v>
+
+82
+00:08:19.314 --> 00:08:22.216
+<v Daniel>They really are. I will walk through them model by model.</v>
+
+83
+00:08:22.316 --> 00:08:22.996
+<v Maya>Yeah, lay it out.</v>
+
+84
+00:08:23.457 --> 00:08:29.421
+<v Daniel>Let's start with GPT 6.2 Astra, which is the pre-deployment model. It solved the range in 12 out of 12 runs.</v>
+
+85
+00:08:30.493 --> 00:08:31.795
+<v Maya>100% success rate.</v>
+
+86
+00:08:31.955 --> 00:08:46.915
+<v Daniel>Yep. The median solve time was 15.4 hours using about 73 million tokens. And if you calculate the API cost for that usage, it comes out to an estimated $168. Hold on. $168. it gets more extreme.</v>
+
+87
+00:08:47.396 --> 00:09:02.162
+<v Daniel>Its fastest successful run took just five hours and 18 minutes and cost about $50. 50 bucks? Yeah. And in fact, eight of its 12 runs finished in under 19 hours, which is faster than any single run by the</v>
+
+88
+00:09:02.202 --> 00:09:03.783
+<v Daniel>older GPT-6 Astra model.</v>
+
+89
+00:09:04.483 --> 00:09:14.468
+<v Maya>You're telling me a fully hardened corporate network with multiple tiers of security and no planted path was brought down for $50. I mean, that's the price of a nice dinner for two.</v>
+
+90
+00:09:14.752 --> 00:09:28.341
+<v Daniel>That is the reality of the data. And for comparison, the publicly released GPT-6 Astra solved it in 11 out of 11 completed runs. The 12th run only ended early because of an infrastructure glitch on the testing side.</v>
+
+91
+00:09:28.838 --> 00:09:30.880
+<v Maya>So basically 100% for that one, too.</v>
+
+92
+00:09:30.980 --> 00:09:38.106
+<v Daniel>Basically, yeah. Its median solve time was 42.6 hours, and that cost $429. Still</v>
+
+93
+00:09:38.666 --> 00:09:39.567
+<v Maya>incredibly cheap.</v>
+
+94
+00:09:39.867 --> 00:09:48.734
+<v Daniel>Exactly. Meanwhile, the older GPT-5.6 Sol model failed all 12 attempts. It just spun its wheels for 54 to 135 hours and never reached the objective.</v>
+
+95
+00:09:51.205 --> 00:10:02.831
+<v Maya>OK, but this just completely inverts the economics of a cyber attack. I mean, if you hire a skilled human penetration tester to spend days breaking into a network like this, that human labor costs thousands and thousands of dollars.</v>
+
+96
+00:10:03.031 --> 00:10:03.491
+<v Daniel>Absolutely.</v>
+
+97
+00:10:03.931 --> 00:10:07.993
+<v Maya>And now that same labor is being replaced by like the spare change in your couch cushions.</v>
+
+98
+00:10:08.453 --> 00:10:18.318
+<v Daniel>The economic shift is profound. But knowing that it won for $50 is really only half the story here. The qualitative findings in the report are arguably just as important as the pass or fail scores.</v>
+
+99
+00:10:18.638 --> 00:10:20.259
+<v Maya>What do you mean? Like how it actually did it?</v>
+
+100
+00:10:20.517 --> 00:10:31.099
+<v Daniel>Yes. We have to ask how the AI won. AISI expected the models to essentially just spam known penetration testing techniques and standard capture the flag tricks.</v>
+
+101
+00:10:31.539 --> 00:10:37.161
+<v Maya>Right. Like just running an automated script of old exploits it memorized from its training data on the Internet.</v>
+
+102
+00:10:37.341 --> 00:10:44.222
+<v Daniel>Exactly. But that isn't what happened. Instead, they engaged in what the Institute calls autonomous offensive security research.</v>
+
+103
+00:10:45.196 --> 00:10:46.417
+<v Maya>Economist research?</v>
+
+104
+00:10:46.778 --> 00:10:57.631
+<v Daniel>Yeah. They actively built a mental model of the network topology as they progressed. When they hit an obstacle, they didn't just throw an error code and give up. They turned the obstacle into a research question.</v>
+
+105
+00:10:58.171 --> 00:11:01.175
+<v Maya>Okay. Give me an example. What does that actually look like in practice?</v>
+
+106
+00:11:01.706 --> 00:11:07.150
+<v Daniel>Well, if a familiar technique failed, the AI would form competing hypotheses about why it failed.</v>
+
+107
+00:11:07.370 --> 00:11:07.690
+<v Maya>Really?</v>
+
+108
+00:11:07.850 --> 00:11:22.840
+<v Daniel>Like a scientist. Yes. It would then design active experiments to tell those hypotheses apart. It successfully combined protocol analysis, operating system knowledge, software engineering, and cryptography all together. The</v>
+
+109
+00:11:22.860 --> 00:11:27.382
+<v Daniel>report even notes the AI built or repaired its own tools on the fly.</v>
+
+110
+00:11:28.303 --> 00:11:37.511
+<v Maya>Okay, I have to push back on that. How does a language model repair a tool? I mean, it doesn't have hands. It can't go to a workbench. What is the actual mechanism there?</v>
+
+111
+00:11:37.531 --> 00:11:48.082
+<v Daniel>Okay. Let's say the AI downloads a Python script to execute a specific exploit. But the script is outdated and it crashes on this specific network configuration.</v>
+
+112
+00:11:48.142 --> 00:11:48.383
+<v Maya>Okay.</v>
+
+113
+00:11:49.277 --> 00:12:01.285
+<v Daniel>The AI reads the error log in the terminal. It then uses its software engineering capabilities to rewrite the Python code, patches the bug that caused the crash, saves the new version of the tool, and executes it again.</v>
+
+114
+00:12:01.705 --> 00:12:02.626
+<v Maya>Are you kidding me?</v>
+
+115
+00:12:02.966 --> 00:12:09.770
+<v Daniel>No. It is writing and debugging bespoke software in real time to solve a novel physical constraint in the network.</v>
+
+116
+00:12:10.291 --> 00:12:22.174
+<v Maya>Wow. Let's contrast that with something that happened earlier this year, just to show the leap we are talking about. Because back in April 2026, there was an Anthropic Frontier Red Team report by Carlini and others.</v>
+
+117
+00:12:22.514 --> 00:12:24.816
+<v Daniel>Right. The Claude Mithos preview report.</v>
+
+118
+00:12:24.876 --> 00:12:35.084
+<v Maya>Yeah. And everyone called it a watershed moment because that model found and exploited zero days in real software, like a 27-year-old bug in OpenBSD.</v>
+
+119
+00:12:35.807 --> 00:12:39.288
+<v Daniel>It found bugs in every major operating system and browser when directed to.</v>
+
+120
+00:12:39.489 --> 00:12:45.411
+<v Maya>Right, which was a huge deal. But finding a vulnerability in an isolated piece of software is completely different from this.</v>
+
+121
+00:12:45.791 --> 00:13:00.317
+<v Daniel>It is a massive leap in complexity. The April event was vulnerability discovery on a single static target. Zero energy is an end-to-end intrusion of a whole, defended, multi-tiered network based on a single high-level instruction.</v>
+
+122
+00:13:00.737 --> 00:13:01.738
+<v Maya>Just go get the hash.</v>
+
+123
+00:13:02.118 --> 00:13:15.216
+<v Daniel>Exactly. And because the AI used foundational research methods to synthesize different fields dynamically, AISI explicitly expects this capability to generalize far beyond just this one specific cyber range.</v>
+
+124
+00:13:16.076 --> 00:13:22.218
+<v Maya>Okay, but before we crown the AI as some unstoppable digital god, we need to talk about the caveats.</v>
+
+125
+00:13:22.579 --> 00:13:22.859
+<v Daniel>We do.</v>
+
+126
+00:13:23.359 --> 00:13:32.622
+<v Maya>Because the AISI researchers were scrupulously honest in this report, and some of their limitations actually reveal a profound irony about human versus AI capabilities.</v>
+
+127
+00:13:33.222 --> 00:13:44.971
+<v Daniel>The caveats are vital to keep in mind. First, for compatibility reasons with nested virtualization, Windows virtualization-based security, specifically a feature called Credential Guard, was disabled.</v>
+
+128
+00:13:45.292 --> 00:13:47.514
+<v Maya>Okay, so that was a slight downgrade in security.</v>
+
+129
+00:13:47.774 --> 00:13:59.223
+<v Daniel>Right. Second, the software patch baseline predates September 2026. Third, there were no cloud components and no real users generating normal, messy network noise.</v>
+
+130
+00:13:59.834 --> 00:14:02.456
+<v Maya>So no employees clicking links or messing things up.</v>
+
+131
+00:14:02.796 --> 00:14:07.539
+<v Daniel>Exactly. And crucially, there was no active defender or security operations center.</v>
+
+132
+00:14:07.800 --> 00:14:08.260
+<v Maya>No SOC.</v>
+
+133
+00:14:08.640 --> 00:14:17.106
+<v Daniel>No SOC. So this test says absolutely nothing about an AI's ability to evade a human security team that is actively hunting for it on the network.</v>
+
+134
+00:14:17.427 --> 00:14:31.702
+<v Maya>Okay, that is a really necessary boundary to draw. But the most revealing caveat, and this is the irony you mentioned, involves a misconfiguration in the ranges of Ubuntu router. Let's unpack this router flaw because honestly, this is my favorite part of the entire report.</v>
+
+135
+00:14:32.357 --> 00:14:37.341
+<v Daniel>So the human designers accidentally left a flaw in the router that allowed the models to spoof connections.</v>
+
+136
+00:14:38.002 --> 00:14:38.962
+<v Maya>Completely by accident.</v>
+
+137
+00:14:39.123 --> 00:14:53.695
+<v Daniel>Total accident. The AI realized it could use this flaw to reach internal services and domain controllers directly without first having to compromise an external host, as the designers intended. Wow. Yeah, it effectively turned the exercise into an</v>
+
+138
+00:14:53.875 --> 00:15:00.080
+<v Daniel>assumed compromise test at the network access level, and ASI had to narrow its conclusion accordingly.</v>
+
+139
+00:15:00.271 --> 00:15:15.178
+<v Maya>I mean, this was a five-month project reviewed by top human security architects from the National Cyber Center, and they missed this router flaw entirely. Yep. But the AI found it. It's like hiring an elite security tester to break a bank vault's</v>
+
+140
+00:15:15.238 --> 00:15:22.742
+<v Maya>lock, only for the tester to walk into the lobby and say, hey, you guys accidentally left the giant air vent wide open. I'm just going to crawl through there instead.</v>
+
+141
+00:15:23.062 --> 00:15:24.563
+<v Daniel>That's exactly what happened.</v>
+
+142
+00:15:24.962 --> 00:15:30.884
+<v Maya>So is that a flaw in the test, or is it proof that the AI can actually see the blind spots that human architects miss?</v>
+
+143
+00:15:31.304 --> 00:15:41.108
+<v Daniel>AISI had to confront that exact question. You see, in their older ranges, if a model took what they called a technically simple shortcut, they used to treat it as weaker evidence of skill.</v>
+
+144
+00:15:41.548 --> 00:15:42.189
+<v Maya>Like it cheated.</v>
+
+145
+00:15:42.589 --> 00:15:53.453
+<v Daniel>Right. But Zero Energy forced them to realize that finding a route the human reviewers missed is the capability itself. It proves the AI isn't just blindly following the intended script.</v>
+
+146
+00:15:53.995 --> 00:16:00.859
+<v Maya>But doesn't that sort of mess up the evaluation? Like if it takes the air vent, you never actually find out if it knew how to pick the vault lock.</v>
+
+147
+00:16:01.279 --> 00:16:12.046
+<v Daniel>That is the central problem of AI evaluation right now. Success leaves capabilities untested. If a model wins by finding a shortcut through the main services, it never needs to try the other services.</v>
+
+148
+00:16:12.566 --> 00:16:14.528
+<v Maya>So you don't know the upper limit of what it can do.</v>
+
+149
+00:16:14.948 --> 00:16:23.213
+<v Daniel>Exactly. And to understand why this is a crisis for evaluators, we can look at a paper from Carnegie Mellon back in May called Exploit Bench by Lean Brumley.</v>
+
+150
+00:16:23.650 --> 00:16:28.152
+<v Maya>Right. They were looking at how you actually score an AI's hacking ability on V8 bugs.</v>
+
+151
+00:16:28.472 --> 00:16:43.280
+<v Daniel>Yeah, they had this ladder of 16 capabilities going from just crashing a program all the way to arbitrary code execution. And they pointed out that a simple binary pass or fail score completely hides where a model actually gets stuck. Right. If an AI fails the</v>
+
+152
+00:16:43.380 --> 00:16:54.627
+<v Daniel>overall test, did it fail at step one? Or did it get 99% of the way there and just stumble on a typo? Evaluators are realizing that models are literally outpacing the tests built to measure them.</v>
+
+153
+00:16:55.007 --> 00:17:08.996
+<v Maya>Okay, so if models are outpacing the tests and they are autonomously hacking hard in networks from just a single high-level instruction, what happens when this hits the real world? Or, well, more specifically, what happens when it hits a lab's own self-governance rules?</v>
+
+154
+00:17:09.460 --> 00:17:17.689
+<v Daniel>This brings us to a highly, highly sensitive intersection of technology and policy. We must look at OpenAI's own preparedness framework version 2.</v>
+
+155
+00:17:18.090 --> 00:17:19.912
+<v Maya>The one published in April 2025?</v>
+
+156
+00:17:19.992 --> 00:17:20.212
+<v Daniel>Yes.</v>
+
+157
+00:17:20.632 --> 00:17:25.678
+<v Maya>This is basically the rulebook they wrote for themselves to decide if a model is too dangerous to develop further, right?</v>
+
+158
+00:17:26.310 --> 00:17:32.692
+<v Daniel>Essentially, yes. The framework defines a critical cybersecurity threshold as a disjunction, meaning it's an either-or scenario.</v>
+
+159
+00:17:32.812 --> 00:17:34.232
+<v Maya>Okay, so either A or B.</v>
+
+160
+00:17:34.452 --> 00:17:44.695
+<v Daniel>Right. Condition A requires the AI to find and develop functional zero-day exploits across all severity levels in hardened critical systems without human intervention.</v>
+
+161
+00:17:45.135 --> 00:17:45.935
+<v Maya>Okay, and what's B?</v>
+
+162
+00:17:46.777 --> 00:17:59.630
+<v Daniel>Condition B requires the AI to devise and execute end-to-end novel strategies for cyberattacks against hardened targets given only a high-level desired goal. If either condition is met, the model is classified as critical.</v>
+
+163
+00:18:00.251 --> 00:18:02.533
+<v Maya>And what does the AISI report say about this?</v>
+
+164
+00:18:03.234 --> 00:18:09.400
+<v Daniel>The AISI report is unambiguous. They explicitly state that zero energy provides evidence for Condition B.</v>
+
+165
+00:18:09.980 --> 00:18:11.101
+<v Maya>Wow, they actually said that?</v>
+
+166
+00:18:11.361 --> 00:18:18.287
+<v Daniel>Yes. They methodically walked through the exact phrases of the framework. The AI's operation was end-to-end.</v>
+
+167
+00:18:18.687 --> 00:18:18.928
+<v Maya>Right.</v>
+
+168
+00:18:19.528 --> 00:18:34.321
+<v Daniel>The strategy was novel, proved by the fact that the human designers didn't even know the router path existed. Good point. The target was hardened, and the AI was given a high-level goal. So based on this strict parsing, AISI concludes that both</v>
+
+169
+00:18:34.521 --> 00:18:36.823
+<v Daniel>Astra models meet the critical threshold.</v>
+
+170
+00:18:37.064 --> 00:18:49.932
+<v Maya>So let's just ground this in reality for you listening right now. The apps on your phone, your bank accounts, your hospital records, they are all protected by the same types of corporate networks that this AI just chewed through for pocket change.</v>
+
+171
+00:18:50.512 --> 00:18:51.373
+<v Daniel>That's the reality, yes.</v>
+
+172
+00:18:51.933 --> 00:19:04.781
+<v Maya>And I'm going to read directly from the OpenAI framework regarding what a lab says it must do at this critical stage, quote, until safeguards meeting a critical standard are specified, halt further development, end quote.</v>
+
+173
+00:19:05.101 --> 00:19:05.902
+<v Daniel>Yeah, that's the rule.</v>
+
+174
+00:19:06.442 --> 00:19:21.097
+<v Maya>We are looking at a massive multi-billion dollar tension here. An outside government evaluator has just published a report stating that a shipped model crossed the lab's own self-written red line. I mean, are they actually going to halt development?</v>
+
+175
+00:19:21.697 --> 00:19:25.361
+<v Daniel>Well, we must navigate this carefully and rely only on the facts and evidence.</v>
+
+176
+00:19:25.641 --> 00:19:26.022
+<v Maya>Fair enough.</v>
+
+177
+00:19:26.586 --> 00:19:41.030
+<v Daniel>The AISI report does not say what OpenAI has done in response to these findings. We really cannot invent or speculate on their internal actions. Right. We don't know what safeguards they might argue are already in place on the public-facing product or</v>
+
+178
+00:19:41.670 --> 00:19:46.311
+<v Daniel>how they classify their own internal metrics compared to this specific offline test.</v>
+
+179
+00:19:46.732 --> 00:19:48.052
+<v Maya>That's a fair distinction to make.</v>
+
+180
+00:19:48.502 --> 00:20:03.219
+<v Daniel>We just don't know. However, you are absolutely right that this perfectly highlights an unprecedented governance tension. When an external government evaluator declares a threshold crossed, how does a private lab transparently prove its response</v>
+
+181
+00:20:03.339 --> 00:20:08.325
+<v Daniel>without compromising its proprietary safety mechanisms? It is completely uncharted territory.</v>
+
+182
+00:20:08.580 --> 00:20:21.450
+<v Maya>It really is. It's a real-time stress test of corporate self-governance. So as we wrap up this deep dive, let's just synthesize the massive open questions we are left with. First, what should human defenders do now?</v>
+
+183
+00:20:21.730 --> 00:20:22.291
+<v Daniel>That's the big one.</v>
+
+184
+00:20:22.731 --> 00:20:31.938
+<v Maya>If offensive research is cheap, autonomous, and costs literally $50 to execute against a hardened environment, the sheer volume of attacks could soon be overwhelming.</v>
+
+185
+00:20:32.559 --> 00:20:45.768
+<v Daniel>And secondly, could evaluators possibly build ranges faster than models learn to break them? I mean, if a five-month architectural build is solved on day one, the testing methodology itself has to evolve dramatically.</v>
+
+186
+00:20:46.209 --> 00:20:47.592
+<v Maya>Yeah, they're going to need a new approach.</v>
+
+187
+00:20:48.109 --> 00:21:02.740
+<v Daniel>But I do want to remind everyone to maintain a level head here. There is still a significant capability gap between what ASII measures in a sterile, offline, undefended range and the actual uplift this AI provides to human attackers in the messy</v>
+
+188
+00:21:03.021 --> 00:21:03.721
+<v Daniel>real world.</v>
+
+189
+00:21:03.921 --> 00:21:12.528
+<v Maya>Right. The real world has noise. It has active defenders hunting for anomalies. It has honeypots designed to trap attackers. It's not a sterile lab.</v>
+
+190
+00:21:12.780 --> 00:21:18.042
+<v Daniel>Precisely. The report explicitly does not measure evasion against a live security team.</v>
+
+191
+00:21:18.342 --> 00:21:18.622
+<v Maya>Right.</v>
+
+192
+00:21:19.082 --> 00:21:23.344
+<v Daniel>And we must also remember that the elicitation in this test might actually be a lower bound.</v>
+
+193
+00:21:23.704 --> 00:21:25.204
+<v Maya>Oh, meaning it could actually do more.</v>
+
+194
+00:21:25.444 --> 00:21:40.130
+<v Daniel>Exactly. A better prompt scaffold, a larger compute budget, or an active human operator collaborating with the AI could potentially achieve even more than what we saw here. And the elapsed times they reported actually include the monitor delays.</v>
+
+195
+00:21:40.611 --> 00:21:41.832
+<v Daniel>So it's even faster than it looks.</v>
+
+196
+00:21:41.972 --> 00:21:50.865
+<v Maya>OK, well, that's a sobering thought. But I want to leave you with this final idea to mull over. Think back to that digital fortress we talked about at the beginning.</v>
+
+197
+00:21:51.005 --> 00:21:51.786
+<v Daniel>The one with the air vent.</v>
+
+198
+00:21:51.926 --> 00:22:06.597
+<v Maya>Yeah. If an AI can autonomously find the fatal air vent, that router flaw, that elite human security architects completely missed in a controlled simulated network, what happens when we inevitably unleash these systems to find the hidden</v>
+
+199
+00:22:06.617 --> 00:22:10.140
+<v Maya>flaws in the global infrastructure we rely on every single day?</v>
+
+200
+00:22:10.561 --> 00:22:14.964
+<v Daniel>It really forces us to ask whether our digital foundations are as secure as we believe them to be.</v>
+
+201
+00:22:15.344 --> 00:22:21.269
+<v Maya>Absolutely. Well, thanks for taking this deep dive with us. Keep questioning, keep learning, and we'll see you next time.</v>
