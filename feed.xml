@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:43:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:43:12 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2506,5 +2506,24 @@ Reference: Lee, S., &amp; Brumley, D. (2026). ExploitBench: A Capability Ladder 
       <pubDate>Thu, 03 Dec 2026 07:18:32 +0000</pubDate>
       <itunes:episode>131</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/131%20-%20The%20Hardened%20Network%20AI%20Cracked%20On%20First%20Try.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>132 - An AI Says No To The Invariant Subspace Problem</title>
+      <description>A Counterexample to the Invariant Subspace Problem on ℓ² (December 2026)
+
+In this episode we unpack a five page paper credited to Claude that Anthropic posted to its public formal-math repository on 2 December 2026, together with a complete Lean 4 formalization. The paper says an internal Claude research model produced the proof in November and that Anthropic researchers read and confirmed it. Its claim is a negative answer to the invariant subspace problem, one of the best known open questions in operator theory: it constructs a bounded operator on the Hilbert space ℓ² whose only closed invariant subspaces are the zero space and the whole space. The result is not yet peer reviewed.
+
+We walk through the construction, a tower of finite-dimensional nilpotent blocks in which each level is an orthogonal sum of copies of the last and the operator is a small perturbation acting in every copy, and the proof by contradiction in three steps the paper calls Fibers, Splitting and Limit. We look at the verification: no sorry, only Lean's three standard axioms, independent kernel checkers, and a list of deviations between the Lean route and the paper. We set it against Per Enflo's and Charles Neville's 2023 preprints, which claimed the opposite answer, against Enflo's and Read's Banach-space counterexamples and the Argyros-Haydon space where every operator does have an invariant subspace, and against OpenAI's September 2026 hyperinvariant subspace construction, which the paper says Claude read through Ying Xie's survey and took inspiration from. We close on how mathematicians will check a machine-verified proof that few humans have yet read, and on what it means when an AI system answers a famous question by contradicting human claims.
+
+Reference: Claude (Anthropic). (2026). A counterexample to the invariant subspace problem on ℓ². Anthropic formal-math repository, 2 December 2026. https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces
+Reference: Enflo, P. H. (2023). On the invariant subspace problem in Hilbert spaces. arXiv:2305.15442. https://arxiv.org/abs/2305.15442
+Reference: Neville, C. W. (2023). A proof of the invariant subspace conjecture for separable Hilbert spaces. arXiv:2307.08176. https://arxiv.org/abs/2307.08176
+Reference: Argyros, S. A., &amp; Haydon, R. G. (2011). A hereditarily indecomposable L∞-space that solves the scalar-plus-compact problem. Acta Mathematica, 206, 1–54. arXiv:0903.3921. https://arxiv.org/abs/0903.3921
+Reference: OpenAI. (2026). Backward intertwiners and a transitive commutant. OpenAI Math Release preprint, 27 September 2026. https://github.com/openai/math/tree/main/preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026
+Reference: Xie, Y. (2026). What the machine invented: Mining new mathematical instruments from OpenAI's October 2026 release of AI-generated mathematics. arXiv:2610.17090. https://arxiv.org/abs/2610.17090</description>
+      <guid isPermaLink="false">b2418d00ce316eeee8cdd518aadfa7ae8d6f33e0</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/132%20-%20An%20AI%20Says%20No%20To%20The%20Invariant%20Subspace%20Problem.m4a" length="15098846" type="audio/mp4" />
+      <pubDate>Fri, 04 Dec 2026 07:19:29 +0000</pubDate>
+      <itunes:episode>132</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/132%20-%20An%20AI%20Says%20No%20To%20The%20Invariant%20Subspace%20Problem.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
