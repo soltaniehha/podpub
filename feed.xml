@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:43:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:23:15 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2525,5 +2525,24 @@ Reference: Xie, Y. (2026). What the machine invented: Mining new mathematical in
       <pubDate>Fri, 04 Dec 2026 07:19:29 +0000</pubDate>
       <itunes:episode>132</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/132%20-%20An%20AI%20Says%20No%20To%20The%20Invariant%20Subspace%20Problem.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>133 - When AI Labs Argue Over The Speed Limit</title>
+      <description>Measuring Model Capabilities for Pacing the Frontier (December 2026)
+
+In this episode we unpack a new essay from Jared Kaplan, Anthropic's co-founder and Chief Science Officer, published on 4 December 2026 as a direct reply to OpenAI Chief Scientist Jakub Pachocki. Pachocki had published OpenAI's pretraining loss going back to GPT-3.5 and proposed that labs adopt common limits based on that number. Kaplan answers in kind with Anthropic's own pretraining loss curve, something frontier labs almost never share, and argues that loss alone is the wrong speed limit for AI because it misses the gains from reinforcement learning, is cheap to game, and would push labs toward more RL, which he suspects is the riskier path.
+
+We walk through the two labs' loss curves and Anthropic's internal version of the Epoch Capabilities Index (AECI), including the cases where loss barely moves while capability jumps: GPT-4o, o1 and o3 at nearly identical loss but AECI scores of 127, 142.5 and 149, and GPT-4.5 at lower loss than o3 but a score of only 137. We cover Kaplan's disclosure that most Claude models released this year were trained with under 1e26 FLOPs, the Goodhart problem with training schedules, auxiliary objectives and distribution shifts, the evidence that larger pretrained models came out better aligned in Anthropic's audits (Haiku 5.5 at 3.19 down to Fable 5.2 at 2.67), and the counterargument about chain-of-thought monitorability. We set it against Pachocki's case for perplexity as a shared metric, METR's analysis of a 4 to 10 times acceleration in OpenAI's loss since early 2026, Dario Amodei's two "We Must Pace the Frontier" essays with embedded evaluators and a 14-day waiting period before a frontier model works on AI research, and the 2020 scaling laws paper Kaplan co-wrote, and close on what a workable pacing regime would actually have to measure, including how much AI is already speeding up AI research.
+
+Reference: Kaplan, J. (2026). Measuring model capabilities for pacing the frontier. Anthropic. https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+Reference: Pachocki, J. (2026). Perplexity and Intelligence. OpenAI. https://openai.com/index/perplexity-and-intelligence/
+Reference: Cotra, A., Denain, J.-S., &amp; Cunningham, T. (2026). Interpreting a recent acceleration in pretraining loss. METR. https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+Reference: Amodei, D. (2026). We Must Pace the Frontier. https://darioamodei.com/post/we-must-pace-the-frontier
+Reference: Amodei, D. (2026). We Must Pace the Frontier, Part 2. https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+Reference: Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Child, R., Gray, S., Radford, A., Wu, J., &amp; Amodei, D. (2020). Scaling Laws for Neural Language Models. arXiv:2001.08361. https://arxiv.org/abs/2001.08361</description>
+      <guid isPermaLink="false">2b4c37f5c445502fc6392a4f4c80a78885d11465</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/133%20-%20When%20AI%20Labs%20Argue%20Over%20The%20Speed%20Limit.m4a" length="12427403" type="audio/mp4" />
+      <pubDate>Sat, 05 Dec 2026 07:21:59 +0000</pubDate>
+      <itunes:episode>133</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/133%20-%20When%20AI%20Labs%20Argue%20Over%20The%20Speed%20Limit.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
