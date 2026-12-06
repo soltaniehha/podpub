@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:23:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:10:57 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2544,5 +2544,24 @@ Reference: Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Ch
       <pubDate>Sat, 05 Dec 2026 07:21:59 +0000</pubDate>
       <itunes:episode>133</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/133%20-%20When%20AI%20Labs%20Argue%20Over%20The%20Speed%20Limit.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>134 - An AI Claims To Disprove The Smooth Poincare Conjecture</title>
+      <description>An AI Claims To Disprove The Smooth Poincaré Conjecture (2009–2026)
+
+In this episode we unpack a claim posted on 4 December 2026 to OpenAI's public openai/math repository: six manuscripts, written by an unnamed internal OpenAI model, that say the smooth four-dimensional Poincaré conjecture is false. The lead paper, the 177 page Exotic four-spheres detected by Khovanov homology, builds spheres that are topologically the ordinary four-sphere but not smoothly the same, which would settle the last open case of a question that goes back to Poincaré. Nobody has independently checked it yet, and we read it next to two of its companion papers and three earlier works that set up the tools it relies on.
+
+We walk through the Khovanov route, where tori inside new "knot-bar spheres" give linearly independent classes in the gl2 skein lasagna module of Morrison, Walker and Wedrich, along with side results on Kirby's Problem 4.18 and an exotic four-ball that cannot sit inside the standard sphere. We then cover the separate gauge theory route, a homotopy four-sphere with Yamabe invariant −8√2π found through a nonabelian monopole count, and the polynomial monopole degree that yields infinitely many exotic spheres. We also explain what the Lean formalization actually checks, which by OpenAI's own scope note is a different argument from the papers. Background comes from Freedman, Gompf, Morrison and Walker's 2009 man-and-machine search through Rasmussen's s-invariant and Ren and Willis's analysis-free detection of exotic knot traces. We close on verification, credit, Nature's report that Anthropic's Levent Alpöge reached similar results without posting them, and what it means when a model produces a 177 page argument in four-dimensional topology.
+
+Reference: OpenAI. (2026). Exotic four-spheres detected by Khovanov homology. openai/math, family 381 (December 4, 2026). https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+Reference: OpenAI. (2026). The exact Yamabe invariant of an exotic four-sphere. openai/math, family 381 (December 4, 2026). https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf
+Reference: OpenAI. (2026). Polynomial monopole degrees and infinitely many exotic four-spheres. openai/math, family 381 (December 4, 2026). https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf
+Reference: Freedman, M., Gompf, R., Morrison, S., &amp; Walker, K. (2010). Man and machine thinking about the smooth 4-dimensional Poincaré conjecture. Quantum Topology, 1(2), 171–208. arXiv:0906.5177. https://doi.org/10.4171/qt/5
+Reference: Morrison, S., Walker, K., &amp; Wedrich, P. (2022). Invariants of 4-manifolds from Khovanov–Rozansky link homology. Geometry &amp; Topology, 26(8), 3367–3420. arXiv:1907.12194. https://doi.org/10.2140/gt.2022.26.3367
+Reference: Ren, Q., &amp; Willis, M. (2024). Khovanov homology and exotic 4-manifolds. arXiv:2402.10452 (to appear in Annals of Mathematics). https://arxiv.org/abs/2402.10452</description>
+      <guid isPermaLink="false">e253da8f4d0b42252a9feff056f93c54c2454c11</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/134%20-%20An%20AI%20Claims%20To%20Disprove%20The%20Smooth%20Poincare%20Conjecture.m4a" length="15745428" type="audio/mp4" />
+      <pubDate>Sun, 06 Dec 2026 07:18:16 +0000</pubDate>
+      <itunes:episode>134</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/134%20-%20An%20AI%20Claims%20To%20Disprove%20The%20Smooth%20Poincare%20Conjecture.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
