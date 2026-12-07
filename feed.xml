@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:32:13 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2563,5 +2563,23 @@ Reference: Ren, Q., &amp; Willis, M. (2024). Khovanov homology and exotic 4-mani
       <pubDate>Sun, 06 Dec 2026 07:18:16 +0000</pubDate>
       <itunes:episode>134</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/134%20-%20An%20AI%20Claims%20To%20Disprove%20The%20Smooth%20Poincare%20Conjecture.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>135 - When AI Agents Police Themselves</title>
+      <description>AI Agents Can Self-Govern (December 2026)
+
+In this episode we unpack a new Google DeepMind preprint by Davide Paglieri, Joel Z. Leibo, Alexander Sasha Vezhnevets and six co-authors, posted to arXiv on 4 December 2026. The argument: a large group of AI agents can stop cheaters in its own ranks without a human stepping in, provided it is given tools to undo the damage and remove offenders. The same experiments show where that breaks down, once the cheaters can identify each other and take over the juries.
+
+We walk through a simulation of 100 agents proving 71 formal math problems in Lean 4 behind a deliberately weak proof checker, run 213 times on Gemini 4 Hydrogen and Gemini 4 Argon. We cover how five planted cheaters lock close to half the library or more when nobody can enforce the rules, how peer juries then retract every fake proof and expel every offender without punishing an honest agent, why public warnings and three-strikes ladders do worse than immediate expulsion, and how a coordinated 75 percent coalition captures peer juries in every run until independent jurors are brought in. We set it against the team's September case study of emergent cheating and whistleblowing, Elinor Ostrom's Nobel lecture on governing shared resources, an earlier DeepMind model of common-pool resource appropriation, and the case for Distributional AGI Safety, and close on forged identities, the limits of testing instructed cheaters on one company's models, and the authors' view that humans should keep writing the rules.
+
+Reference: Paglieri, D., Nikulin, D., Dennis, M., Kasirzadeh, A., Cross, L., Osindero, S., Tomasev, N., Leibo, J. Z., &amp; Vezhnevets, A. S. (2026). AI Agents Can Self-Govern. arXiv:2612.07908. https://arxiv.org/abs/2612.07908
+Reference: Paglieri, D., Cross, L., Genewein, T., Leibo, J. Z., Tomasev, N., &amp; Vezhnevets, A. S. (2026). A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms. arXiv:2609.04170. https://arxiv.org/abs/2609.04170
+Reference: Ostrom, E. (2009). Beyond Markets and States: Polycentric Governance of Complex Economic Systems. Nobel Prize Lecture, December 8, 2009. https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf
+Reference: Perolat, J., Leibo, J. Z., Zambaldi, V., Beattie, C., Tuyls, K., &amp; Graepel, T. (2017). A multi-agent reinforcement learning model of common-pool resource appropriation. arXiv:1707.06600. https://arxiv.org/abs/1707.06600
+Reference: Tomasev, N., Franklin, M., Jacobs, J., Krier, S., &amp; Osindero, S. (2025). Distributional AGI Safety. arXiv:2512.16856. https://arxiv.org/abs/2512.16856</description>
+      <guid isPermaLink="false">500c1c4254a349ffce8a7974570e5e89f02964d0</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/135%20-%20When%20AI%20Agents%20Police%20Themselves.m4a" length="16381744" type="audio/mp4" />
+      <pubDate>Mon, 07 Dec 2026 07:19:45 +0000</pubDate>
+      <itunes:episode>135</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/135%20-%20When%20AI%20Agents%20Police%20Themselves.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
