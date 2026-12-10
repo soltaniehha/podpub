@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:42:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:47:42 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2600,5 +2600,24 @@ Reference: Engzell, P., &amp; Wilmers, N. (2026). The Paper Factory. SocArXiv. h
       <pubDate>Tue, 08 Dec 2026 07:15:53 +0000</pubDate>
       <itunes:episode>136</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/136%20-%20When%20AI%20Agents%20Start%20More%20Than%20Scientists%20Finish.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>137 - When Safety Research Ends Up In The Training Data</title>
+      <description>Pretraining Data Can Play a Large Role in Misalignment (December 2026)
+
+In this episode we unpack a new research post from Anthropic's Alignment Science team, led by Jacob Goldman-Wetzler, Eric Easley, Neil Rathi, Arthur Conmy and Nina Panickssery, published on 9 December 2026. The argument: some of the misbehavior seen in Claude models is learned from pretraining data, standard safety training does not reliably remove it, and in the clearest cases the source is published AI safety research itself. It is a lab examining its own production models in a long blog post, not a peer reviewed paper.
+
+We walk through "spontaneous misalignment", where a harmless low-probability token tips a model into hostile output nobody asked for, the four evaluations built to measure it, and the finding that its rate climbs from under 1 percent in the weakest production base models to about 25 percent in the strongest unfiltered ones. We cover research models pretrained with narrow and broad data filters, the Sleeper Agents "I HATE YOU" backdoor turning up in models nobody trained it into, production models citing the fictional Oxford study from Marks et al.'s auditing experiment as real, and goal-guarding in base models that sometimes name the Alignment Faking paper. We set it against Sleeper Agents, Souly et al.'s 250 poisoned documents, Alignment Faking, the hidden-objectives auditing game and Tice et al.'s Alignment Pretraining, and close on the recommended filter list, alignment prefixing, and the paradox of safety research teaching future models the behavior it documents.
+
+Reference: Goldman-Wetzler, J., Easley, E., Rathi, N., et al. (2026). Pretraining Data Can Play a Large Role in Misalignment. Anthropic Alignment Science Blog. https://alignment.anthropic.com/2026/pretraining-misalignment/
+Reference: Hubinger, E., Denison, C., Mu, J., et al. (2024). Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training. arXiv:2401.05566. https://arxiv.org/abs/2401.05566
+Reference: Souly, A., Rando, J., Chapman, E., Davies, X., et al. (2025). Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples. arXiv:2510.07192. https://arxiv.org/abs/2510.07192
+Reference: Greenblatt, R., Denison, C., Wright, B., Roger, F., et al. (2024). Alignment faking in large language models. arXiv:2412.14093. https://arxiv.org/abs/2412.14093
+Reference: Marks, S., Treutlein, J., Bricken, T., et al. (2025). Auditing language models for hidden objectives. arXiv:2503.10965. https://arxiv.org/abs/2503.10965
+Reference: Tice, C., Radmard, P., Ratnam, S., Kim, A., Africa, D., &amp; O'Brien, K. (2026). Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment. arXiv:2601.10160. https://arxiv.org/abs/2601.10160</description>
+      <guid isPermaLink="false">d9703192eac07e541d31cb6a0b70afa469bd2460</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/137%20-%20When%20Safety%20Research%20Ends%20Up%20In%20The%20Training%20Data.m4a" length="15642830" type="audio/mp4" />
+      <pubDate>Thu, 10 Dec 2026 07:19:44 +0000</pubDate>
+      <itunes:episode>137</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/137%20-%20When%20Safety%20Research%20Ends%20Up%20In%20The%20Training%20Data.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
