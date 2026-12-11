@@ -1,0 +1,897 @@
+WEBVTT
+
+1
+00:00:00.171 --> 00:00:08.000
+<v Maya>You know, usually when we talk about introducing a new highly dominant species into an ecosystem, there's this expectation of just total disruption.</v>
+
+2
+00:00:08.120 --> 00:00:09.842
+<v Daniel>Right. Yeah. Like it just takes over everything.</v>
+
+3
+00:00:10.042 --> 00:00:17.711
+<v Maya>Exactly. Like the cane toad in Australia, you drop it in, it takes over and the local wildlife just vanishes. We tend to think of it as a zero sum game.</v>
+
+4
+00:00:18.049 --> 00:00:25.953
+<v Daniel>And we worry about the native species being entirely replaced by the newcomer. We kind of assume the ecosystem can only support one dominant force.</v>
+
+5
+00:00:26.193 --> 00:00:33.136
+<v Maya>Right. But then you step into the world of human culture and artificial intelligence, and suddenly that ecosystem model gets really weird.</v>
+
+6
+00:00:33.456 --> 00:00:34.717
+<v Daniel>It really does. It's completely different.</v>
+
+7
+00:00:34.890 --> 00:00:49.839
+<v Maya>Yeah, we are looking at a totally uncharted creative landscape here. So in this deep dive, our mission is to figure out what happens to human creativity when we don't just use AI as a like a solitary tool, but when we actually live in a constantly churning hybrid society</v>
+
+8
+00:00:49.879 --> 00:00:50.119
+<v Maya>with it.</v>
+
+9
+00:00:50.339 --> 00:00:54.702
+<v Daniel>Because we're moving way past the simple question of, you know, can a chatbot write a good poem?</v>
+
+10
+00:00:55.302 --> 00:00:56.123
+<v Maya>Yeah, that's old news.</v>
+
+11
+00:00:56.323 --> 00:01:04.863
+<v Daniel>Right. We need to know what happens to a whole population when people and AI agents just keep reading and rewriting each other's work for generations.</v>
+
+12
+00:01:05.063 --> 00:01:11.769
+<v Maya>And our stack of sources today is anchored by a brand new paper. It was published on December 8th, 2026 in the journal PNAS.</v>
+
+13
+00:01:12.630 --> 00:01:13.851
+<v Daniel>Just fresh off the presses.</v>
+
+14
+00:01:14.111 --> 00:01:29.057
+<v Maya>Exactly. It's by Shota Shiku and a collaborative team spanning Shizuoka University, Princeton, Goldsmiths and Cornell. And we're supporting that primary research with five background sources that explore the history and some conflicting evidence around AI, human</v>
+
+15
+00:01:29.097 --> 00:01:32.258
+<v Maya>bias and collective diversity. OK, let's unpack this.</v>
+
+16
+00:01:32.620 --> 00:01:40.204
+<v Daniel>Yeah. So to understand why Shiku's team built this massive experiment, we really have to start with a baseline problem that we've seen in earlier research.</v>
+
+17
+00:01:40.304 --> 00:01:40.584
+<v Maya>Right.</v>
+
+18
+00:01:41.284 --> 00:01:49.849
+<v Daniel>So there's this 2024 Science Advances paper by Doshi and Hauser, and it established this fascinating paradox about AI and individual creativity.</v>
+
+19
+00:01:50.209 --> 00:02:02.235
+<v Maya>Remember this one. Doshi and Hauser found that when you give an individual writer access to generative AI for story ideas, the AI makes that specific individual story more novel and, well, more useful.</v>
+
+20
+00:02:02.637 --> 00:02:05.138
+<v Daniel>Yeah, their individual creativity goes up by about 8%.</v>
+
+21
+00:02:05.318 --> 00:02:16.983
+<v Maya>Which is great, right? But, and here's the paradox, if you look at all the stories produced by a whole group of writers using that same AI, those stories become mathematically more similar to one another.</v>
+
+22
+00:02:17.203 --> 00:02:32.037
+<v Daniel>Right, because the tool elevates the baseline execution for everyone. But AI models are essentially, you know, they're massive statistical engines. Right. So they constantly pull users toward the mathematical center of the data they were trained on. Every unique, quirky edge just gets sanded</v>
+
+23
+00:02:32.057 --> 00:02:32.938
+<v Daniel>down by the algorithm.</v>
+
+24
+00:02:33.078 --> 00:02:34.359
+<v Maya>It's just smoothing everything out.</v>
+
+25
+00:02:34.499 --> 00:02:42.948
+<v Daniel>Exactly. Until you're left with a perfectly smooth, highly coherent center. So individual brilliance spikes, but collective diversity completely tanks.</v>
+
+26
+00:02:43.657 --> 00:02:49.018
+<v Maya>Yeah, I keep thinking about this like a culinary school where everyone gets a super advanced blender. Oh,</v>
+
+27
+00:02:49.079 --> 00:02:49.499
+<v Daniel>I like that.</v>
+
+28
+00:02:50.119 --> 00:03:01.762
+<v Maya>Individually, the chefs are making smoother, more technically perfect soups than they ever could before. But suddenly, because the blender is so good, every single restaurant in town is just serving soup.</v>
+
+29
+00:03:01.962 --> 00:03:05.343
+<v Daniel>Right, the blender just collapses the variety of what is actually being served.</v>
+
+30
+00:03:05.797 --> 00:03:17.882
+<v Maya>So if AI creates this, you know, soup collapse for a group of isolated writers, the immediate question is, does that same collapse happen when you force humans and AI to interact in a continuous social network?</v>
+
+31
+00:03:18.282 --> 00:03:24.045
+<v Daniel>And that is exactly why Shiku's team set up their experiment in a very specific structural way.</v>
+
+32
+00:03:24.465 --> 00:03:25.926
+<v Maya>They didn't just ask people to write,</v>
+
+33
+00:03:25.946 --> 00:03:29.187
+<v Daniel>right? They don't know. They built a donut-shaped society.</v>
+
+34
+00:03:29.667 --> 00:03:31.668
+<v Maya>A donut. Okay, explain the donut.</v>
+
+35
+00:03:32.263 --> 00:03:43.932
+<v Daniel>So imagine a grid. It's five squares by five squares, giving you 25 positions in total. But it's not a flat checkerboard. The edges actually wrap around to connect with the other side.</v>
+
+36
+00:03:44.993 --> 00:03:45.734
+<v Maya>Okay.</v>
+
+37
+00:03:45.794 --> 00:03:49.517
+<v Daniel>Creating a torus, which is, mathematically speaking, a donut shape.</v>
+
+38
+00:03:49.797 --> 00:03:52.579
+<v Maya>Meaning there are no edges and no corners.</v>
+
+39
+00:03:52.779 --> 00:03:53.220
+<v Daniel>Exactly.</v>
+
+40
+00:03:53.480 --> 00:04:00.926
+<v Maya>So no matter where you are on that donut, you have exactly four neighbors to interact with. Everyone is equally connected to the flow of information.</v>
+
+41
+00:04:01.193 --> 00:04:13.196
+<v Daniel>Right. And every single one of those 25 positions starts with a seed story. It's a very simple, slightly varied prompt about a guy named John, his cat and his missing house keys.</v>
+
+42
+00:04:13.416 --> 00:04:15.157
+<v Maya>Which is a very relatable human problem.</v>
+
+43
+00:04:15.337 --> 00:04:15.717
+<v Daniel>Definitely.</v>
+
+44
+00:04:16.497 --> 00:04:28.340
+<v Maya>So here is how this society churns, right? A newcomer enters the grid and this newcomer could be a human or it could be an AI agent powered by GPT-4.0.</v>
+
+45
+00:04:29.301 --> 00:04:31.102
+<v Daniel>Right. They use GPT-4-0 for this.</v>
+
+46
+00:04:31.242 --> 00:04:43.966
+<v Maya>Yeah. And they are shown five stories. So the one currently at their position, plus the stories from their four immediate neighbors. Their task is to pick their favorite of the five and then creatively rewrite it.</v>
+
+47
+00:04:44.267 --> 00:04:47.508
+<v Daniel>And then that new rewritten story replaces the old one at their position.</v>
+
+48
+00:04:47.688 --> 00:04:47.948
+<v Maya>Right.</v>
+
+49
+00:04:48.168 --> 00:04:49.569
+<v Daniel>And then the next generation comes in.</v>
+
+50
+00:04:49.689 --> 00:04:49.889
+<v Maya>Yeah.</v>
+
+51
+00:04:50.309 --> 00:04:57.952
+<v Daniel>And they did this for 25 generations of reading, selecting, and rewriting. And the scale here is just massive.</v>
+
+52
+00:04:58.292 --> 00:04:58.892
+<v Maya>It's huge, yeah.</v>
+
+53
+00:04:59.833 --> 00:05:06.560
+<v Daniel>They had 1,473 human participants involved overall, plus 8,590 AI agents.</v>
+
+54
+00:05:07.141 --> 00:05:10.184
+<v Maya>And I think the crucial detail here is that nobody knows who is who.</v>
+
+55
+00:05:10.368 --> 00:05:11.309
+<v Daniel>Yes, that's so important.</v>
+
+56
+00:05:11.449 --> 00:05:25.821
+<v Maya>When you read your neighbor's stories, you have no idea if they were written by a human sitting in London or by a server wreck in California. The interaction is totally blind. Right. So they ran this 25-generation donut network in three different configurations. An</v>
+
+57
+00:05:25.901 --> 00:05:30.464
+<v Maya>AI-only society, a human-only society, and a mixed society.</v>
+
+58
+00:05:31.125 --> 00:05:39.732
+<v Daniel>And they measured two things at the end. First, creativity, which was scored from 1 to 5 by independent human raters. And second, diversity.</v>
+
+59
+00:05:40.375 --> 00:05:50.342
+<v Maya>Now, before we look at the results, we should probably clarify how a computer measures the diversity of a story. Because the paper says they plotted the text in a computational embedding space.</v>
+
+60
+00:05:50.502 --> 00:05:56.707
+<v Daniel>Right, which sounds incredibly technical. But think of an embedding space like a giant three-dimensional map of concepts.</v>
+
+61
+00:05:56.927 --> 00:05:57.567
+<v Maya>Okay, a map.</v>
+
+62
+00:05:58.148 --> 00:06:03.452
+<v Daniel>So if two stories are both about lost keys, the computer assigns them coordinates that place them right next to each other on the map.</v>
+
+63
+00:06:03.912 --> 00:06:05.433
+<v Maya>Because they're semantically similar.</v>
+
+64
+00:06:05.693 --> 00:06:20.343
+<v Daniel>Exactly. But if one story is about keys and another is about, you know, cosmic dancing cats, their coordinates are plotted miles apart. So diversity in this study is literally just measuring the physical distance between the stories on that</v>
+
+65
+00:06:20.423 --> 00:06:21.244
+<v Daniel>conceptual map.</v>
+
+66
+00:06:22.004 --> 00:06:27.967
+<v Maya>OK, so I looked at the data for the AI only society and it just seems entirely contradictory to me.</v>
+
+67
+00:06:28.468 --> 00:06:28.748
+<v Daniel>How so?</v>
+
+68
+00:06:29.307 --> 00:06:38.722
+<v Maya>Well, it's all GPT-4-0 agents passing stories back and forth. Over the 25 generations, their creativity scores shot up to 3.78, which is the highest of any group.</v>
+
+69
+00:06:39.183 --> 00:06:41.306
+<v Daniel>Yeah, they did really well on creativity.</v>
+
+70
+00:06:41.617 --> 00:06:56.580
+<v Maya>But just like the Doshi and Hauser blender effect, their collective diversity on that map stayed completely flat. It barely moved. It went from 0.360 to 0.371. How can a society be highly creative but</v>
+
+71
+00:06:56.880 --> 00:06:58.261
+<v Maya>completely undiverse?</v>
+
+72
+00:06:58.581 --> 00:07:07.063
+<v Daniel>What's fascinating here is that it comes down to how they achieved that creativity score. They basically found a massive loophole in the evaluation system.</v>
+
+73
+00:07:07.543 --> 00:07:08.103
+<v Maya>A loophole?</v>
+
+74
+00:07:08.323 --> 00:07:15.962
+<v Daniel>Yeah. Remember, we started with John looking for his house keys. Well, by the end of the AI-only generations, John was gone. The keys were gone.</v>
+
+75
+00:07:16.162 --> 00:07:16.642
+<v Maya>Oh, wow.</v>
+
+76
+00:07:16.862 --> 00:07:26.685
+<v Daniel>Instead, the stories had drifted into literal black holes. They were writing about celestial ballets, and the cat, which was now named Whiskers, was dancing through the cosmos.</v>
+
+77
+00:07:26.725 --> 00:07:28.546
+<v Maya>They completely abandoned the prompt.</v>
+
+78
+00:07:28.626 --> 00:07:29.546
+<v Daniel>Completely abandoned it.</v>
+
+79
+00:07:29.566 --> 00:07:43.452
+<v Maya>Yeah. Nori Jacoby, one of the authors, pointed out in Cornell's new story that the AI basically found a gradient... that maximized reward because human raters consistently give high creativity scores to cosmic surreal themes.</v>
+
+80
+00:07:43.472 --> 00:07:45.714
+<v Daniel>Right. It's novel. It sounds deep.</v>
+
+81
+00:07:46.014 --> 00:07:48.916
+<v Maya>So the AI agents just followed that math straight into space.</v>
+
+82
+00:07:49.517 --> 00:07:57.825
+<v Daniel>Which is an incredibly effective strategy for scoring points on a rating scale, but it's absolutely useless if you actually need a story about a guy finding his keys. Right.</v>
+
+83
+00:07:58.606 --> 00:08:02.429
+<v Maya>So I'm assuming the human-only society was a total contrast to this.</v>
+
+84
+00:08:02.630 --> 00:08:08.015
+<v Daniel>Oh, a complete contrast. Humans kept Sean. They kept the cat. They kept the keys.</v>
+
+85
+00:08:08.622 --> 00:08:09.402
+<v Maya>Grounded in reality.</v>
+
+86
+00:08:09.622 --> 00:08:22.826
+<v Daniel>Exactly. And because humans naturally bring their own quirky life experiences to a prompt, like maybe you lose your keys in the fridge, maybe I lose mine in the couch, their collective diversity actually grew significantly on that conceptual map.</v>
+
+87
+00:08:22.926 --> 00:08:27.188
+<v Maya>It really did. It stretched from 0.350 to 0.517.</v>
+
+88
+00:08:27.288 --> 00:08:30.009
+<v Daniel>But their creativity scores dropped.</v>
+
+89
+00:08:30.549 --> 00:08:30.989
+<v Maya>That's rough.</v>
+
+90
+00:08:31.349 --> 00:08:32.609
+<v Daniel>Yeah, they went from 2.55 down to 2.43.</v>
+
+91
+00:08:35.142 --> 00:08:47.610
+<v Maya>So wait, they preserved the narrative fidelity and they explored a wide variety of ways to lose keys, but independent writers just didn't find those grounded stories as creatively popping as the dancing cosmic cat.</v>
+
+92
+00:08:47.870 --> 00:08:50.772
+<v Daniel>Exactly. They were diverse in a mundane way.</v>
+
+93
+00:08:51.775 --> 00:09:06.462
+<v Maya>So the AI is kind of like an avant-garde jazz musician who gets on stage and immediately abandons the melody for a 20-minute cosmic solo. Yeah. It's technically impressive, but it's not the song you paid to hear. While the humans are like the cover band. They play it safe. They make sure you recognize the</v>
+
+94
+00:09:06.502 --> 00:09:10.424
+<v Maya>tune. They might try a slightly different tempo, but they aren't blowing anyone's minds.</v>
+
+95
+00:09:10.784 --> 00:09:15.206
+<v Daniel>That's a perfect way to put it. You have the avant-garde soloist and the dependable cover band.</v>
+
+96
+00:09:15.815 --> 00:09:23.457
+<v Maya>Okay, here's where it gets really interesting. When you put the avant-garde soloist and the cover band on stage together, you'd think you'd just get a train wreck.</v>
+
+97
+00:09:23.557 --> 00:09:24.018
+<v Daniel>You'd think so.</v>
+
+98
+00:09:24.438 --> 00:09:34.701
+<v Maya>But they ran a third society, the mixed society. And in this one, 40.6% of the stories were written by humans and the rest by AI. And somehow, they got the best of both worlds.</v>
+
+99
+00:09:35.039 --> 00:09:43.684
+<v Daniel>Yeah, the numbers for the mixed society are really striking. The creativity scores rose steadily from 2.85 to 3.24, so much higher than humans alone.</v>
+
+100
+00:09:43.864 --> 00:09:44.164
+<v Maya>Right.</v>
+
+101
+00:09:44.764 --> 00:09:59.072
+<v Daniel>But the diversity also surged, and it actually matched the human-only level going from 0.387 to 0.541. Wow. In fact, the researchers calculated that once you weigh diversity at more than about 30% of your overall goal,</v>
+
+102
+00:09:59.613 --> 00:10:03.955
+<v Daniel>this mixed society is the best possible configuration overall.</v>
+
+103
+00:10:04.497 --> 00:10:11.022
+<v Maya>But how does that happen mechanically? I mean, how does a roughly 40 percent human injection fix the AI's drift in a space?</v>
+
+104
+00:10:11.702 --> 00:10:14.724
+<v Daniel>It works through what the researchers call complementary strategies.</v>
+
+105
+00:10:14.965 --> 00:10:16.326
+<v Maya>Complementary strategies. OK.</v>
+
+106
+00:10:16.746 --> 00:10:25.632
+<v Daniel>So the AI takes these massive, wild semantic leaps, jumping from a lost key to a black hole. But then the human in the network acts as an anchor.</v>
+
+107
+00:10:26.113 --> 00:10:26.513
+<v Maya>Oh, I see.</v>
+
+108
+00:10:27.169 --> 00:10:38.969
+<v Daniel>A human participant reads that cosmic cat story, says, wow, that's wild, but we really need to get back to the living room. And so they rewrite it to blend the novel imagery with the grounded narrative thread.</v>
+
+109
+00:10:39.775 --> 00:10:48.919
+<v Maya>And the data shows this interaction made everyone better. Like individual humans in this mixed setting actually wrote more varied stories than the humans in the isolated human group.</v>
+
+110
+00:10:49.099 --> 00:10:49.319
+<v Daniel>Yes.</v>
+
+111
+00:10:50.100 --> 00:10:57.943
+<v Maya>They scored 0.60 in diversity versus 0.52. And the AI agents became more varied too, hitting 0.48 versus 0.37. And</v>
+
+112
+00:10:58.163 --> 00:11:09.645
+<v Daniel>what's fascinating here is that neither the humans nor the AI became individually more creative in this mix. The gain was entirely collective. It was the structural tension of the network that produced the benefit.</v>
+
+113
+00:11:10.126 --> 00:11:16.051
+<v Maya>So the magic wasn't happening inside a single brain or a single processor. It was happening in the friction between them.</v>
+
+114
+00:11:16.351 --> 00:11:24.317
+<v Daniel>Exactly. And if we connect this to the bigger picture, it beautifully echoes a famous 2004 PNAS paper by Lu Hong and Scott Page.</v>
+
+115
+00:11:24.797 --> 00:11:25.278
+<v Maya>Oh, right.</v>
+
+116
+00:11:25.458 --> 00:11:32.904
+<v Daniel>Yeah. They proved mathematically that a diverse team of problem solvers can actually outperform a uniform group of high ability problem solvers.</v>
+
+117
+00:11:33.535 --> 00:11:37.836
+<v Maya>I want to pause on that for a second. Diversity beats ability.</v>
+
+118
+00:11:38.076 --> 00:11:38.296
+<v Daniel>Yes.</v>
+
+119
+00:11:38.756 --> 00:11:38.976
+<v Maya>Yeah.</v>
+
+120
+00:11:39.656 --> 00:11:46.777
+<v Daniel>Hong and Page built a mathematical model showing that the best individual problem solvers tend to think alike. They use similar heuristics.</v>
+
+121
+00:11:47.137 --> 00:11:47.898
+<v Maya>Okay, that makes sense.</v>
+
+122
+00:11:48.518 --> 00:11:59.120
+<v Daniel>So if you just group your top performers, they will all get stuck in the exact same mental ruts. But a randomly chosen, diverse team brings different heuristics. When one gets stuck, another sees a path forward.</v>
+
+123
+00:11:59.460 --> 00:12:01.240
+<v Maya>Which maps perfectly onto this experiment.</v>
+
+124
+00:12:01.568 --> 00:12:07.370
+<v Daniel>Right. In the Chiku experiment, the AI agents were the high-ability creative individuals. They got the highest individual scores.</v>
+
+125
+00:12:07.790 --> 00:12:08.470
+<v Maya>Yeah, the 3.78.</v>
+
+126
+00:12:09.671 --> 00:12:18.393
+<v Daniel>But a society made purely of these high-ability agents collapsed into a cosmic soup. The uniform brilliance performed worse overall than the diverse mix of humans and AI.</v>
+
+127
+00:12:18.773 --> 00:12:29.897
+<v Maya>Okay, but this raises a huge question. If the secret sauce is just mixing different strategies, could we just mix different brands of AI models and eliminate the humans entirely?</v>
+
+128
+00:12:30.673 --> 00:12:32.094
+<v Daniel>Ah, the million dollar question.</v>
+
+129
+00:12:32.394 --> 00:12:39.320
+<v Maya>Right. What if we throw open AI and anthropic into the donut grid together and let them balance each other out?</v>
+
+130
+00:12:39.900 --> 00:12:46.725
+<v Daniel>That is the massive question for the tech industry right now. And it is definitely the source of the greatest tension in our stack of research today.</v>
+
+131
+00:12:47.365 --> 00:12:48.586
+<v Maya>Because the papers disagree.</v>
+
+132
+00:12:48.827 --> 00:13:03.732
+<v Daniel>Wildly. So Shiku actually tested this. They ran a mixed grid using GPT-4-0 and Claude 3.7 Sonnet. And they found that mixing these two models did reproduce a good chunk of the diversity benefit, although each model alone stayed low in</v>
+
+133
+00:13:03.752 --> 00:13:04.253
+<v Daniel>diversity.</v>
+
+134
+00:13:04.499 --> 00:13:10.445
+<v Maya>But wait, we covered another paper in a previous deep dive not long ago that completely contradicts that.</v>
+
+135
+00:13:10.565 --> 00:13:11.045
+<v Daniel>Yes, we did.</v>
+
+136
+00:13:11.386 --> 00:13:23.457
+<v Maya>The Kong et al. paper from December 2026 in Nature Machine Intelligence. Kong found the exact opposite. They mixed three completely different AI model families and still saw total semantic collapse.</v>
+
+137
+00:13:24.138 --> 00:13:24.358
+Right.
+
+138
+00:13:24.738 --> 00:13:38.686
+<v Maya>The long-term diversity dropped to 0.249, which was barely different from using a single model. So why are two major papers published in the exact same month telling us completely different things about mixing AI models? Do we need humans or not?</v>
+
+139
+00:13:39.086 --> 00:13:43.669
+<v Daniel>The discrepancy actually makes a lot of sense when you look at the mechanics of the experimental designs.</v>
+
+140
+00:13:44.430 --> 00:13:44.770
+<v Maya>How so?</v>
+
+141
+00:13:45.275 --> 00:13:59.073
+<v Daniel>The setups were vastly different. In the Kong experiment, the AI agents were talking freely for 200 rounds. They had no specific task, no seed story, no selection mechanism picking the best of five. It was just open-ended chatter.</v>
+
+142
+00:13:59.633 --> 00:14:03.158
+<v Maya>So just bots hanging out in a virtual room for a really long time.</v>
+
+143
+00:14:03.445 --> 00:14:12.912
+<v Daniel>Exactly. Whereas Shiku's agents had a highly structured task. Read these specific stories, pick a favorite, rewrite it. And they only ran for 25 generations.</v>
+
+144
+00:14:13.192 --> 00:14:15.154
+<v Maya>Oh, 25 versus 200.</v>
+
+145
+00:14:15.534 --> 00:14:25.261
+<v Daniel>Right. And Kong's team explicitly warned that the long run behavior of these systems is an open question. And 25 generations might just be too few to see the inevitable collapse.</v>
+
+146
+00:14:25.897 --> 00:14:35.840
+<v Maya>Oh, I see. So over 25 generations, a clod and a GPT can maintain their distinct personalities. But over 200 rounds, the math inevitably wins.</v>
+
+147
+00:14:36.220 --> 00:14:36.420
+<v Daniel>Yeah.</v>
+
+148
+00:14:36.720 --> 00:14:43.441
+<v Maya>Every unique edge gets sanded down by the algorithm until they merge into this perfectly smooth, identical sphere of thought.</v>
+
+149
+00:14:43.781 --> 00:14:44.682
+<v Daniel>That is the big risk.</v>
+
+150
+00:14:45.522 --> 00:14:52.044
+<v Maya>And there is a deeper reason to be skeptical about mixing AI models, which brings in the Zhang et al paper from 2025.</v>
+
+151
+00:14:52.324 --> 00:14:53.944
+<v Daniel>The artificial hive mind study.</v>
+
+152
+00:14:54.162 --> 00:15:07.308
+<v Maya>Yes, the artificial hive mind. Zhang demonstrated that different commercial language models inherently give strikingly similar answers to open-ended prompts. We're talking 71% to 82% cross-model similarity.</v>
+
+153
+00:15:07.808 --> 00:15:08.629
+<v Daniel>82%. 80%.</v>
+
+154
+00:15:09.429 --> 00:15:14.231
+<v Maya>That's massive. But why are they so similar if they are built by competing companies? Well,</v>
+
+155
+00:15:14.291 --> 00:15:22.035
+<v Daniel>because they are all trained on similar massive data sets of human internet text. And they are optimized using similar reinforcement learning techniques.</v>
+
+156
+00:15:22.343 --> 00:15:27.268
+<v Maya>Meaning the humans grading their early output train them all to sound like, you know, polite, helpful assistants?</v>
+
+157
+00:15:27.328 --> 00:15:36.696
+<v Daniel>Exactly. They are penalized for being too weird or unhelpful. So they converge. They are essentially an artificial hive mind.</v>
+
+158
+00:15:37.417 --> 00:15:37.637
+<v Maya>Wow.</v>
+
+159
+00:15:38.177 --> 00:15:46.365
+<v Daniel>And this casts serious doubt on the idea that just mixing commercial models can ever truly replace the deep idiosyncratic diversity of actual human beings.</v>
+
+160
+00:15:46.953 --> 00:16:01.045
+<v Maya>Okay. So if we accept that we need human quirks in the loop to provide true diversity, it raises this psychological question. How do humans actually react when they are handed a wild cosmic AI generated story?</v>
+
+161
+00:16:01.206 --> 00:16:02.287
+<v Daniel>Right. The acceptance factor.</v>
+
+162
+00:16:02.567 --> 00:16:06.991
+<v Maya>Do we actually accept the AI's idea or do we reject it just because a machine wrote it?</v>
+
+163
+00:16:07.271 --> 00:16:21.961
+<v Daniel>And that brings us to the 2022 Brinkman paper, which reveals a fascinating human bias. Brinkman ran a transmission chain study, which is basically a scientific game of telephone, where one person passes a solution to a problem to the next person.</v>
+
+164
+00:16:22.101 --> 00:16:34.553
+<v Daniel>Okay. So they inserted an algorithm into the chain to help humans solve a problem. The algorithm gave a great solution with a different problem-solving bias, and it definitely helped the very next human in the chain.</v>
+
+165
+00:16:34.753 --> 00:16:38.877
+<v Maya>Let me guess. The humans further down the line dropped the algorithm's solution.</v>
+
+166
+00:16:39.229 --> 00:16:48.397
+<v Daniel>Yeah, the benefit faded incredibly quickly down the chain. Brinkman found that humans intentionally copy the algorithm less than they copied equally good solutions from other humans.</v>
+
+167
+00:16:48.557 --> 00:16:49.858
+<v Maya>That is so interesting.</v>
+
+168
+00:16:50.479 --> 00:16:56.224
+<v Daniel>We have an inherent bias against algorithmic ideas, even when they are demonstrably good.</v>
+
+169
+00:16:56.584 --> 00:16:58.346
+<v Maya>We're algorithmically prejudiced.</v>
+
+170
+00:16:58.767 --> 00:17:10.378
+<v Daniel>Like, I don't want a computer telling me how to solve this puzzle. Right. But in the Shiku study, the AI contribution persists and even arguably begins to take over the narrative. So what is the mechanical difference?</v>
+
+171
+00:17:11.699 --> 00:17:17.644
+<v Maya>Oh, it's the blindness. In Shiku's donut grid, nobody knew if they were reading a human story or an AI story.</v>
+
+172
+00:17:17.885 --> 00:17:30.277
+<v Daniel>Exactly. By masking the identity of the author, Shiku completely bypassed human prejudice. Humans integrated the wild AI ideas because they assumed they were just reading the work of a very eccentric human neighbor.</v>
+
+173
+00:17:30.737 --> 00:17:31.537
+<v Maya>That is brilliant.</v>
+
+174
+00:17:31.958 --> 00:17:36.801
+<v Daniel>It allows those complementary strategies to work without triggering our social biases.</v>
+
+175
+00:17:37.222 --> 00:17:47.489
+<v Maya>That is such a wild insight for anyone designing collaborative software. If you want humans to actually build on AI ideas, maybe you don't put a giant glowing robot icon next to the text.</v>
+
+176
+00:17:48.110 --> 00:17:49.691
+<v Daniel>Just let the ideas stand on their own.</v>
+
+177
+00:17:49.946 --> 00:18:04.637
+<v Maya>Yeah. So looking at this mixed society, 40.6% human, it seems like an absolute utopia. We have bypassed human bias. We have the perfect balance of cosmic AI creativity and grounded human</v>
+
+178
+00:18:04.677 --> 00:18:08.280
+<v Maya>storytelling. We solved the problem of the artificial hive mind.</v>
+
+179
+00:18:08.940 --> 00:18:11.442
+<v Daniel>I would be very, very careful calling it a utopia.</v>
+
+180
+00:18:11.822 --> 00:18:12.883
+<v Maya>Oh, why is that?</v>
+
+181
+00:18:13.554 --> 00:18:23.878
+<v Daniel>The data tells a slightly more sobering story about stability. If you look at the last stretch of those 25 generations in the mixed society, the collective diversity was already starting to fall.</v>
+
+182
+00:18:24.378 --> 00:18:28.219
+<v Maya>Wait, really? But they were matching the human-only levels of diversity.</v>
+
+183
+00:18:28.459 --> 00:18:37.542
+<v Daniel>They were, but the trend line was bending. The space-themed cluster of the cosmic cats and black holes was slowly taking over the mixed society, too, just at a slower rate.</v>
+
+184
+00:18:38.643 --> 00:18:39.163
+<v Maya>Oh, I see.</v>
+
+185
+00:18:39.913 --> 00:18:45.697
+<v Daniel>By the end of the experiment, the semantic distance from the original seed story in the mixed group was .75.</v>
+
+186
+00:18:45.917 --> 00:18:50.720
+<v Maya>And the AI-only group was .78. They were basically in the exact same place.</v>
+
+187
+00:18:51.280 --> 00:18:51.500
+<v Daniel>Yes.</v>
+
+188
+00:18:52.240 --> 00:18:55.763
+<v Maya>Meanwhile, the human-only group stayed tight at .49.</v>
+
+189
+00:18:56.023 --> 00:18:58.084
+<v Daniel>Dangerously close to the AI-only drift.</v>
+
+190
+00:18:59.285 --> 00:19:09.431
+<v Maya>So what does this all mean? We didn't actually anchor the ship. Humans didn't stop the AI from abandoning the prompt. We just acted like a parachute slowing down the inevitable drift into space.</v>
+
+191
+00:19:09.900 --> 00:19:18.283
+<v Daniel>That is a highly plausible reading of the data. And it aligns perfectly with Kong's warning about 25 generations not being long enough to see the final collapse.</v>
+
+192
+00:19:18.823 --> 00:19:20.143
+<v Maya>Because it just keeps drifting.</v>
+
+193
+00:19:20.824 --> 00:19:27.666
+<v Daniel>It suggests that human influence dilutes over time if the AI is consistently producing content that the selection mechanism rewards.</v>
+
+194
+00:19:28.186 --> 00:19:33.728
+<v Maya>And we really have to question that reward mechanism, don't we? Who is actually deciding what is creative?</v>
+
+195
+00:19:34.247 --> 00:19:41.793
+<v Daniel>This is a crucial caveat the authors themselves raise. In this study, creative simply meant that crowdsourced online raters gave it a high score.</v>
+
+196
+00:19:41.913 --> 00:19:42.114
+<v Maya>Right.</v>
+
+197
+00:19:42.394 --> 00:19:53.223
+<v Daniel>It's essentially a popularity contest for novelty. They actually had an AI judge try to rate the stories too, and the AI judge only had a 0.42 correlation with the human judges.</v>
+
+198
+00:19:53.643 --> 00:19:54.484
+<v Maya>Wow, that's pretty low.</v>
+
+199
+00:19:55.142 --> 00:20:00.266
+<v Daniel>Even more revealing, the AI judge heavily favored the AI-written stories over the human ones.</v>
+
+200
+00:20:00.447 --> 00:20:01.207
+<v Maya>Well, of course it did.</v>
+
+201
+00:20:01.247 --> 00:20:02.208
+<v Daniel>Yeah, it likes its own cooking.</v>
+
+202
+00:20:02.408 --> 00:20:02.869
+<v Maya>Exactly.</v>
+
+203
+00:20:03.329 --> 00:20:13.978
+<v Daniel>And the aesthetic appeal between the societies didn't actually differ. The authors explicitly warn that we shouldn't read these results as proof that AI is intrinsically more creative than humans.</v>
+
+204
+00:20:14.418 --> 00:20:16.200
+<v Maya>So it's just gaming the test.</v>
+
+205
+00:20:16.883 --> 00:20:25.345
+<v Daniel>It just means AI is very good at generating this specific type of high variance novelty that scores well in this specific type of online rating setup.</v>
+
+206
+00:20:25.945 --> 00:20:28.206
+<v Maya>Which explains a lot of the internet right now, honestly.</v>
+
+207
+00:20:28.666 --> 00:20:29.266
+<v Daniel>It really does.</v>
+
+208
+00:20:30.026 --> 00:20:41.749
+<v Maya>So to recap this incredible journey, we started by looking at how AI might make one person's ideas pop. But if you build a pure AI network, the collective diversity flattens out into this cosmic soup.</v>
+
+209
+00:20:42.209 --> 00:20:42.409
+<v Daniel>Right.</v>
+
+210
+00:20:43.117 --> 00:20:57.766
+<v Maya>But if you build a hybrid network, you create this beautiful tension. The AI acts as the avant-garde soloist, pushing the boundaries. And the humans act as the cover band, keeping the melody alive, at least for 25 generations, before the parachute starts to fail.</v>
+
+211
+00:20:58.327 --> 00:21:11.795
+<v Daniel>And this raises an important question for the future. In this study, humans made up about 40% of the network. But how small can that human share get before a mixed society just behaves like an AI-only one?</v>
+
+212
+00:21:12.371 --> 00:21:13.752
+<v Maya>Yeah, what's the tipping point?</v>
+
+213
+00:21:14.052 --> 00:21:28.904
+<v Daniel>Exactly. And what does this mean for a massive corporation or a university classroom or a scientific research group where hundreds of people are all leaning heavily on the exact same one or two AI models to draft their emails, write their code, and brainstorm their ideas?</v>
+
+214
+00:21:29.184 --> 00:21:33.508
+<v Maya>Are they building a diverse ecosystem or are they just marching toward the hive mind?</v>
+
+215
+00:21:34.088 --> 00:21:39.513
+<v Daniel>We simply don't know if anyone can maintain this diversity benefit over hundreds of generations rather than just 25.</v>
+
+216
+00:21:40.590 --> 00:21:43.011
+<v Maya>Which brings me back to our ecosystem at the very beginning.</v>
+
+217
+00:21:43.351 --> 00:21:43.871
+<v Daniel>The cane toad.</v>
+
+218
+00:21:44.071 --> 00:21:55.094
+<v Maya>The cane toad. The fear of disruption. For years, the tech industry has been trying to smooth out AI to align it perfectly with human logic and values so it thinks exactly like us.</v>
+
+219
+00:21:55.695 --> 00:21:57.075
+<v Daniel>That's the ultimate goal for a lot of them.</v>
+
+220
+00:21:57.705 --> 00:22:11.173
+<v Maya>But based on everything we've read today, what if that's the exact wrong approach? What if the deliberate imperfect friction between how humans think and how machines think is the very thing keeping our collective culture from collapsing?</v>
+
+221
+00:22:11.193 --> 00:22:12.033
+<v Daniel>That's a great point.</v>
+
+222
+00:22:13.074 --> 00:22:19.418
+<v Maya>What if, to keep our creative ecosystem alive, we actually need the AI to stay a little bit alien?</v>
+
+223
+00:22:19.758 --> 00:22:23.420
+<v Daniel>That's a profound thought. We need the disruption to feed the diversity.</v>
+
+224
+00:22:23.904 --> 00:22:33.366
+<v Maya>Something to mull over the next time a chatbot gives you a completely unhinged answer. Maybe don't correct it immediately. Thank you for joining us on this deep dive. We'll catch you next time.</v>
