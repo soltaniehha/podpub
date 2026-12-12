@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:43:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:45:47 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2638,5 +2638,24 @@ Reference: Kong, W., Lai, S., Piao, J., &amp; Evans, J. (2026). Multi-large lang
       <pubDate>Fri, 11 Dec 2026 07:19:27 +0000</pubDate>
       <itunes:episode>138</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/138%20-%20When%20Humans%20Keep%20The%20AI%20Stories%20From%20Drifting.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>139 - When AI Progress Starts Feeding On Itself</title>
+      <description>Recursive Self-Improvement and the Pace of AI Progress (December 2026)
+
+In this episode we unpack a new working paper from the Anthropic Institute by the economists Charles I. Jones, Benjamin F. Jones and Anton Korinek, with Johannes Hermle, Peter McCrory and Stanford's Christopher Tonetti. It fits a standard economic model of AI automating its own research to Anthropic's internal capability index, which has doubled its slope since October 2025. The argument: unless the frontier is deliberately paced, AI capabilities are likely to rise by the end of 2028 at least as far above today's models as today's are above GPT-2. Five of the six authors work at Anthropic, the data is Anthropic's own, and the paper is not peer reviewed.
+
+We walk through the four forces in the model (diminishing returns to research inputs, ideas getting harder to find, automation through a rising compute elasticity, and weak-link research tasks such as research taste), and the headline that Anthropic's version of the Epoch Capabilities Index (AECI) passes 300 by the end of 2028 in 69 percent of the scenarios studied: 44 percent with a constant compute elasticity, 94 percent when it rises. We set it against Anthropic's same-day AI R&amp;D Risk Update, which says an internal "Model 7" has crossed its Automated R&amp;D threshold and moves that risk from low to uncertain, and against Garicano and Imas, who read the same spending data and find ideas still getting harder to find. Jones and Tonetti's weak-links work, Bloom and colleagues' research-productivity evidence and Cunningham and colleagues' build-up model of recursive self-improvement supply the theory. We close on pacing: in the model a freeze on research inputs barely slows the explosive cases, while waiting before putting new models to work on AI research buys months.
+
+Reference: Jones, C. I., Hermle, J., Jones, B. F., Korinek, A., Tonetti, C., &amp; McCrory, P. (2026). Recursive Self-Improvement and the Pace of AI Progress. The Anthropic Institute Working Paper 2026-04. https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf
+Reference: Anthropic. (2026). AI R&amp;D Risk Update: December 2026. https://anthropic.com/dec-2026-aird-risk-update
+Reference: Garicano, L., &amp; Imas, A. (2026). Are We Approaching an Intelligence Explosion? Ghosts of Electricity. https://aleximas.substack.com/p/are-we-approaching-an-intelligence
+Reference: Jones, C. I., &amp; Tonetti, C. (2026). Past Automation and Future AI: How Weak Links Tame the Growth Explosion. Working paper, Version 1.0. https://web.stanford.edu/~chadj/JonesTonetti_Automation.pdf
+Reference: Bloom, N., Jones, C. I., Van Reenen, J., &amp; Webb, M. (2020). Are Ideas Getting Harder to Find? American Economic Review, 110(4), 1104–1144. https://doi.org/10.1257/aer.20180338
+Reference: Cunningham, T., Althoff, L., Halperin, B., et al. (2026). The Economics of Recursive Self-Improvement. arXiv:2609.15802. https://arxiv.org/abs/2609.15802</description>
+      <guid isPermaLink="false">7af6c2fb7b0518e15f5aa8cd631f2965e8086239</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/139%20-%20When%20AI%20Progress%20Starts%20Feeding%20On%20Itself.m4a" length="16913041" type="audio/mp4" />
+      <pubDate>Sat, 12 Dec 2026 07:21:32 +0000</pubDate>
+      <itunes:episode>139</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/139%20-%20When%20AI%20Progress%20Starts%20Feeding%20On%20Itself.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
