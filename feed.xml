@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:45:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:42:00 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2657,5 +2657,24 @@ Reference: Cunningham, T., Althoff, L., Halperin, B., et al. (2026). The Economi
       <pubDate>Sat, 12 Dec 2026 07:21:32 +0000</pubDate>
       <itunes:episode>139</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/139%20-%20When%20AI%20Progress%20Starts%20Feeding%20On%20Itself.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>140 - The AI Math Race Reaches Riemann And ABC</title>
+      <description>The AI Math Race Reaches Riemann And abc (December 2026)
+
+In this episode we unpack OpenAI's December 12 release of twelve unreviewed mathematics manuscripts, credited simply to "OpenAI" and posted with Lean formalizations to its public openai/math repository. We focus on three of them: "The extended Riemann hypothesis for Dedekind zeta functions", which claims the Riemann hypothesis for every number field with the classical one as a special case, "The abc conjecture", which claims an explicit, computable form of abc, and "Schanuel's conjecture", which claims that e and pi are algebraically independent. They land five days after Anthropic's Levent Alpöge announced Claude-assisted results on several of the same problems but released only Lean statements, and both OpenAI papers say their work was done independently and claim no priority.
+
+We walk through the Riemann paper's arithmetic version of Stepanov's method, in Bombieri's form, where a tensor stands in for a single determinant, and the new framework OpenAI calls arithmetic tensor geometry that all three papers build on. We cover the abc paper's tower-of-twos bound via an effective truncated Vojta inequality (independent of Mochizuki's disputed theory) and the short Schanuel proof through periods, and we use the Lean scope notes to separate what has been machine-checked from what is still prose. We bring in Scientific American's reporting, with Hector Pasten, David Loeffler, Michael Harris and Nestor Guillen weighing in, and Lin and Belkin's "Proof or Hack?", whose D² Test shows how verifier exploits spread through agent swarms and found no sign of a transferable exploit in Alpöge's November Riemann candidate. We close on what it means if these proofs hold while using almost none of modern number theory, and on whether formal verification can carry claims this large.
+
+Reference: OpenAI. (2026). The extended Riemann hypothesis for Dedekind zeta functions. OpenAI Math Release preprint, December 11, 2026. https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf
+Reference: OpenAI. (2026). The abc conjecture. OpenAI Math Release preprint, December 11, 2026. https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+Reference: OpenAI. (2026). Schanuel's conjecture. OpenAI Math Release preprint, December 11, 2026. https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf
+Reference: OpenAI. (2026). Lean formalization scope notes for result families 382, 383 and 384. openai/math repository. https://github.com/openai/math/tree/main/lean/docs
+Reference: Lin, H., &amp; Belkin, M. (2026). Proof or Hack? Hacks are Contagious, Intelligence is Less So. arXiv:2612.15466. https://arxiv.org/abs/2612.15466
+Reference: Howlett, J. (2026, December 12). Math war erupts as OpenAI undercuts Anthropic proof claims. Scientific American. https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/</description>
+      <guid isPermaLink="false">ff5406bfb258cbb6f0c2f566e1ecc0161829ad4a</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/140%20-%20The%20AI%20Math%20Race%20Reaches%20Riemann%20And%20ABC.m4a" length="15325512" type="audio/mp4" />
+      <pubDate>Sun, 13 Dec 2026 07:19:57 +0000</pubDate>
+      <itunes:episode>140</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/140%20-%20The%20AI%20Math%20Race%20Reaches%20Riemann%20And%20ABC.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
