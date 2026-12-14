@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:42:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:33:51 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2676,5 +2676,23 @@ Reference: Howlett, J. (2026, December 12). Math war erupts as OpenAI undercuts 
       <pubDate>Sun, 13 Dec 2026 07:19:57 +0000</pubDate>
       <itunes:episode>140</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/140%20-%20The%20AI%20Math%20Race%20Reaches%20Riemann%20And%20ABC.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>141 - When AI Helps The Teacher Instead Of The Student</title>
+      <description>The Effects of Teacher-Facing Generative AI: National K-12 Evidence (December 2026)
+
+In this episode we unpack a new NBER working paper by Christopher Campos and Ryan Lee of Chicago Booth, Eric Chyn of UT Austin, and John Singleton of the University of Rochester. Its claim: when a school district buys an AI platform built for teachers rather than students, student test scores go up, by 0.066 standard deviations two years after adoption and by 0.136 in middle schools, for a license that typically costs a few dollars per student.
+
+We walk through how the authors built the evidence: procurement records gathered through public records requests for 353 adopting districts, linked to school-level achievement across 36 states, a staggered difference-in-differences design with placebo tests, an original survey of principals, and usage records shared by one of the leading platforms, a market led by MagicSchool, Diffit, Brisk and SchoolAI. We dig into the mechanism, where teachers save no more time than in other districts, but adopting districts do more differentiated and small-group instruction and give teachers more AI training. We set that against Bastani et al.'s high school math experiment showing that unguarded student-facing AI can harm learning, Bloom's two sigma problem, Stanford's Tutor CoPilot trial, and a World Bank randomized trial in Peru finding that AI made teachers better rather than faster. We close on what the split between teacher-facing gains and student-facing harms means for school AI policy, and on what a working paper with self-selected adopters can and cannot settle.
+
+Reference: Campos, C., Chyn, E., Lee, R., &amp; Singleton, J. (2026). The Effects of Teacher-Facing Generative AI: National K-12 Evidence. NBER Working Paper 36146. https://www.nber.org/papers/w36146
+Reference: Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., &amp; Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122
+Reference: Bloom, B. S. (1984). The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring. Educational Researcher, 13(6), 4-16. https://doi.org/10.3102/0013189X013006004
+Reference: Wang, R. E., Ribeiro, A. T., Robinson, C. D., Loeb, S., &amp; Demszky, D. (2024). Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise. arXiv:2410.03017. https://arxiv.org/abs/2410.03017
+Reference: Glave, C. Z., Lopez, C., Molina, E., &amp; Zárate, R. A. (2026). Not Faster, but Better: Generative AI and Teacher Skill in Peru. World Bank Policy Research Working Paper 11476. https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf</description>
+      <guid isPermaLink="false">2295073071bebc3082c41492cf8acf2060e5cd4a</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/141%20-%20When%20AI%20Helps%20The%20Teacher%20Instead%20Of%20The%20Student.m4a" length="9787860" type="audio/mp4" />
+      <pubDate>Mon, 14 Dec 2026 07:19:29 +0000</pubDate>
+      <itunes:episode>141</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/141%20-%20When%20AI%20Helps%20The%20Teacher%20Instead%20Of%20The%20Student.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
