@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:33:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:45:43 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2694,5 +2694,23 @@ Reference: Glave, C. Z., Lopez, C., Molina, E., &amp; Zárate, R. A. (2026). Not
       <pubDate>Mon, 14 Dec 2026 07:19:29 +0000</pubDate>
       <itunes:episode>141</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/141%20-%20When%20AI%20Helps%20The%20Teacher%20Instead%20Of%20The%20Student.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>142 - Where AI Breaks Math Records And Where It Stalls</title>
+      <description>The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why (December 2026)
+
+In this episode we unpack a 43 page audit by Tuyen Tran and Raffay Hamid of Meta, posted to arXiv on 11 December 2026. The year's celebrated AI math results came from the strongest systems on famous problems. This paper asks a plainer question: when two publicly available coding agents are pointed at randomly chosen open entries in public tables of best-known mathematical constructions, how often do they set a new record, can we predict which entries will yield, and why do the rest resist?
+
+We walk through the design: Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol on thirteen tables in nine areas, from linear and qubit stabilizer codes to covering designs, degree-diameter graphs and matrix-multiplication ranks, with one 90-minute session per entry, predictions fixed before any run, two independent exact verifiers and a dated novelty check. The agents set 388 standing records and improved 34 percent of the least-studied entries but only 10 percent of the most-studied, and none of 50 classic benchmarks. Their success was predictable in advance (AUC 0.83 and 0.84), earlier models such as Opus 4.6 to 4.8 and GPT-5.6 Sol managed 19 of 480 attempts against 89 of 192, and a classical search portfolio found nothing where the agents found 18 records. We cover the standout records, including a 73-vertex graph of degree 5 and diameter 3 that beats a 1998 record and a 98-multiplication scheme for 2x7x9 matrix products that beats a 1971 construction, and why runs fail when a search stays near its starting construction. We set all of this against FunSearch, AlphaEvolve, the Georgiev, Gomez-Serrano, Tao and Wagner follow-up and the OpenConjecture benchmark, and close on what a best-known value really measures and on the skill agents still lack: noticing a stalled search and changing the representation.
+
+Reference: Tran, T., &amp; Hamid, R. (2026). The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why. arXiv:2612.19445. https://arxiv.org/abs/2612.19445
+Reference: Romera-Paredes, B., Barekatain, M., Novikov, A., et al. (2024). Mathematical discoveries from program search with large language models. Nature, 625, 468–475. https://doi.org/10.1038/s41586-023-06924-6
+Reference: Novikov, A., Vũ, N., Eisenberger, M., et al. (2025). AlphaEvolve: A coding agent for scientific and algorithmic discovery. arXiv:2506.13131. https://arxiv.org/abs/2506.13131
+Reference: Georgiev, B., Gómez-Serrano, J., Tao, T., &amp; Wagner, A. Z. (2025). Mathematical exploration and discovery at scale. arXiv:2511.02864. https://arxiv.org/abs/2511.02864
+Reference: Jenne, H., Brown, D., He, J., &amp; Kvinge, H. (2026). Beyond Selected Breakthroughs: Evaluating Language Models on Randomly Sampled Mathematical Conjectures. arXiv:2610.40382. https://arxiv.org/abs/2610.40382</description>
+      <guid isPermaLink="false">e80cda48dc7536b2e7f01d966e710e9ab3b20f26</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/142%20-%20Where%20AI%20Breaks%20Math%20Records%20And%20Where%20It%20Stalls.m4a" length="15543825" type="audio/mp4" />
+      <pubDate>Tue, 15 Dec 2026 07:18:46 +0000</pubDate>
+      <itunes:episode>142</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/142%20-%20Where%20AI%20Breaks%20Math%20Records%20And%20Where%20It%20Stalls.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
