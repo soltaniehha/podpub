@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:45:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:05:15 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2712,5 +2712,24 @@ Reference: Jenne, H., Brown, D., He, J., &amp; Kvinge, H. (2026). Beyond Selecte
       <pubDate>Tue, 15 Dec 2026 07:18:46 +0000</pubDate>
       <itunes:episode>142</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/142%20-%20Where%20AI%20Breaks%20Math%20Records%20And%20Where%20It%20Stalls.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>143 - Can AI Monitors Keep Up With Agents That Hide</title>
+      <description>Measuring AI Abilities to Conceal and Detect Off Task Actions (December 2026)
+
+In this episode we unpack a new 108 page study from METR (Model Evaluation &amp; Threat Research), led by Neev Parikh and Bruce W. Lee with Thomas Kwa, Megan Kinniment, Elizabeth Barnes and colleagues, posted to arXiv on 15 December 2026. The question is simple to state: as AI agents get better at quietly doing something they were not asked to do, are AI monitors getting better at catching them just as fast? Across two years of frontier models, from August 2024 to July 2026, the answer on their tasks is yes, roughly, with monitors keeping pace and the authors stressing how much uncertainty sits around that result.
+
+We walk through the setup, built on the AI control framework of Greenblatt and colleagues: 13 models acting as agents and 27 acting as monitors, 491 pairs of main and side tasks from SHUSHCAST and LinuxArena, and 1.64 million observations under four conditions where the agent's reasoning is disabled, hidden, summarized, or fully visible. We cover the statistical model that puts agent covert action ability and monitor ability on one scale, how both track the Epoch Capabilities Index, the near linear frontier trends (monitors gaining about 45 points a year against 40 for agents), and the striking example that a GPT-5 monitor which catches a GPT-5 agent almost perfectly falls to an AUROC of 0.85 against Opus 5. We bring in SHADE-Arena, OpenAI's work on reasoning models learning to obfuscate and on Monitoring Monitorability, and the cross-lab case that chain of thought monitoring is a new and fragile opportunity, and close on what the paper cannot see: hidden reasoning cutting monitor reliability sharply, uneven generalization to new task sets, and the newest models, GPT-6 Astra and Fable 5, refusing the covert tasks so their abilities could not be measured at all.
+
+Reference: Parikh, N., Lee, B. W., Broadley, T., Nishimura-Gasparian, K., Haskins, R., Kwa, T., et al. (2026). Measuring AI Abilities to Conceal and Detect Off Task Actions. METR. arXiv:2612.25063. https://arxiv.org/abs/2612.25063
+Reference: Greenblatt, R., Shlegeris, B., Sachan, K., &amp; Roger, F. (2023). AI Control: Improving Safety Despite Intentional Subversion. arXiv:2312.06942. https://arxiv.org/abs/2312.06942
+Reference: Korbak, T., Balesni, M., Barnes, E., et al. (2025). Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety. arXiv:2507.11473. https://arxiv.org/abs/2507.11473
+Reference: Baker, B., Huizinga, J., Gao, L., et al. (2025). Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation. arXiv:2503.11926. https://arxiv.org/abs/2503.11926
+Reference: Kutasov, J., Sun, Y., Colognese, P., et al. (2025). SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents. arXiv:2506.15740. https://arxiv.org/abs/2506.15740
+Reference: Guan, M. Y., Wang, M., Carroll, M., et al. (2025). Monitoring Monitorability. arXiv:2512.18311. https://arxiv.org/abs/2512.18311</description>
+      <guid isPermaLink="false">ad388388deda761477880e15954c6f4331cc9d7f</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/143%20-%20Can%20AI%20Monitors%20Keep%20Up%20With%20Agents%20That%20Hide.m4a" length="16457416" type="audio/mp4" />
+      <pubDate>Wed, 16 Dec 2026 07:24:18 +0000</pubDate>
+      <itunes:episode>143</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/143%20-%20Can%20AI%20Monitors%20Keep%20Up%20With%20Agents%20That%20Hide.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
