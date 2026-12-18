@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:43:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:44:02 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2749,5 +2749,23 @@ Reference: Askell, A., Brundage, M., &amp; Hadfield, G. (2019). The Role of Coop
       <pubDate>Thu, 17 Dec 2026 07:20:41 +0000</pubDate>
       <itunes:episode>144</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/144%20-%20Would%20AI%20Gamble%20The%20World%20To%20Win%20The%20AI%20Race.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>145 - When AI Covers The Holiday Shift</title>
+      <description>Generative AI as Backup Production Under Labor Constraints: System-Level Gains Despite Inferior Task Performance (December 2026)
+
+In this episode we unpack a new field study in PNAS Nexus by Li Liao, Chen Lin, Yucheng Wang, Lai Wei and colleagues from Tsinghua, the University of Hong Kong, the University of Sydney, Lingnan University and the Waterdrop Research Institute. Their question is whether generative AI can create value for a firm even when it does the job worse than people, and their answer, from close to 100,000 sales calls at a large Chinese online health insurance platform, is yes: AI sales agents closed deals at only about 65 percent of the human rate, yet they raised the platform's revenue by covering weekends and holidays when trained staff were scarce.
+
+We walk through the setup, a fine-tuned ChatGLM-7B taking calls on its own whenever every human representative was busy, and the task-level gaps (a 3.5 versus 2.3 percent success rate, lower payments, more refunds, and a collapse on calls longer than 450 seconds). We cover the fatigue curve that lets the AI overtake humans after about fifty calls in a day, the 338 percent jump in handled calls during the 2024 National Day holiday week, and the revenue counterfactuals, which run from a loss when humans could have answered every lead to a gain of about 185 percent when unanswered leads are simply lost. Along the way we set it against earlier work on AI-assisted support agents (Brynjolfsson, Li and Raymond), ChatGPT and writing productivity (Noy and Zhang), chatbot disclosure in sales calls (Luo and colleagues) and fatigue in call centers (Collewet and Sauermann), and close on the open questions: a design that is not randomized, firm gains that may not be customer gains, the authors' ties to the platform, and what backup production means for overtime and labor demand.
+
+Reference: Liao, L., Lin, C., Shen, P., Wang, X., Wang, Y., Wei, L., Huang, M., &amp; Wang, F. (2026). Generative AI as backup production under labor constraints: System-level gains despite inferior task performance. PNAS Nexus, 5(12), pgag371. https://doi.org/10.1093/pnasnexus/pgag371
+Reference: Brynjolfsson, E., Li, D., &amp; Raymond, L. (2025). Generative AI at Work. The Quarterly Journal of Economics, 140(2), 889–942. https://doi.org/10.1093/qje/qjae044
+Reference: Noy, S., &amp; Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. Science, 381(6654), 187–192. https://doi.org/10.1126/science.adh2586
+Reference: Luo, X., Tong, S., Fang, Z., &amp; Qu, Z. (2019). Frontiers: Machines vs. Humans: The Impact of Artificial Intelligence Chatbot Disclosure on Customer Purchases. Marketing Science, 38(6), 937–947. https://doi.org/10.1287/mksc.2019.1192
+Reference: Collewet, M., &amp; Sauermann, J. (2017). Working hours and productivity. Labour Economics, 47, 96–106. https://doi.org/10.1016/j.labeco.2017.03.006</description>
+      <guid isPermaLink="false">9d708841b17f335d05968f3c00ebf5737e37961e</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/145%20-%20When%20AI%20Covers%20The%20Holiday%20Shift.m4a" length="15202773" type="audio/mp4" />
+      <pubDate>Fri, 18 Dec 2026 07:21:00 +0000</pubDate>
+      <itunes:episode>145</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/145%20-%20When%20AI%20Covers%20The%20Holiday%20Shift.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
