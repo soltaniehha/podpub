@@ -1,0 +1,541 @@
+WEBVTT
+
+1
+00:00:00.191 --> 00:00:11.917
+<v Maya>So imagine you wake up on a Tuesday morning, right? You casually check GitHub and you find 222 flawless, completely solved maps of unclimbed mountains just sitting there.</v>
+
+2
+00:00:12.157 --> 00:00:19.380
+<v Daniel>Yeah. And there were no authors listed, no peer review process, just a single note attached that basically says by Claude.</v>
+
+3
+00:00:19.580 --> 00:00:23.642
+<v Maya>Right. And that is exactly what happened on December 22nd, 2026. It's just wild.</v>
+
+4
+00:00:25.522 --> 00:00:40.330
+<v Daniel>It was a massive disruption. I mean, Anthropic released this public repository. It was called Anthropic slash crypto notes. And they just dumped these 222 research notes covering cryptography and complexity theory directly into the</v>
+
+5
+00:00:40.370 --> 00:00:40.830
+<v Daniel>public domain.</v>
+
+6
+00:00:41.145 --> 00:00:49.309
+<v Maya>All at once. And if you're thinking this is just, you know, AI hallucinations or some brainstorm, that is where this gets unprecedented.</v>
+
+7
+00:00:49.349 --> 00:00:57.854
+<v Daniel>Exactly, because almost every single one of these notes comes with a full paper and, more importantly, a machine-verified proof written in Lean 4.</v>
+
+8
+00:00:58.194 --> 00:01:00.555
+<v Maya>So a computer has already checked the math step by step.</v>
+
+9
+00:01:00.595 --> 00:01:09.520
+<v Daniel>Right. But the repository explicitly calls them rough notes. They present them as is, and the readme says they will not accept any pull requests or issues.</v>
+
+10
+00:01:09.826 --> 00:01:13.469
+<v Maya>They just locked the door and walked away. No human referee anywhere.</v>
+
+11
+00:01:13.769 --> 00:01:23.558
+<v Daniel>The entire traditional scientific apparatus, you know, submitting a paper, having peers spend months verifying the math. It was completely bypassed. We just got the results.</v>
+
+12
+00:01:24.279 --> 00:01:33.827
+<v Maya>So for this deep dive, our mission is to cut through that huge, overwhelming 222-note avalanche. We really need to extract the actual breakthroughs here.</v>
+
+13
+00:01:34.212 --> 00:01:40.173
+<v Daniel>And we should focus heavily on the crown jewel of the release, which is note 000139.</v>
+
+14
+00:01:40.613 --> 00:01:50.015
+<v Maya>Yes, because that specific note claims to shatter a 30-year brick wall in our understanding of computation. It's titled, P does not have circuits of linear size.</v>
+
+15
+00:01:50.295 --> 00:01:58.417
+<v Daniel>Right. To really grasp what note 139 means, we have to talk about physical limits. You know, how we categorize tasks into a group called P.</v>
+
+16
+00:01:58.851 --> 00:02:02.655
+<v Maya>Those are the easy problems, right? The ones a computer can solve efficiently.</v>
+
+17
+00:02:02.875 --> 00:02:11.063
+<v Daniel>Exactly. And since 1984, when Blum published his foundational work, computer scientists have been trying to prove this seemingly obvious idea.</v>
+
+18
+00:02:11.344 --> 00:02:22.215
+<v Maya>The idea that certain problems in P require a nonlinear number of physical logic gates to hardwire into a circuit. Like, as the input grows, the gates you need should grow faster.</v>
+
+19
+00:02:22.570 --> 00:02:31.413
+<v Daniel>Right. If you have an input of size n, you'd naturally think you need way more than n gates as it gets harder. But humans just hit this bizarre wall.</v>
+
+20
+00:02:31.793 --> 00:02:38.015
+<v Maya>Yeah, for three decades, the best we could prove for any explicit problem was that you needed about three times n gates.</v>
+
+21
+00:02:38.195 --> 00:02:44.436
+<v Daniel>Just three n. So for 1,000 bits of input, we could only definitively prove you needed 3,000 gates.</v>
+
+22
+00:02:44.777 --> 00:02:49.338
+<v Maya>Which is astonishingly low. I mean, I think it only recently crawled up to just past 4n.</v>
+
+23
+00:02:50.140 --> 00:02:59.627
+<v Daniel>Yeah. And the frustration was so deep that Kolmogorov, a literal giant in mathematics, conjectured that everything in P actually has linear-sized circuits.</v>
+
+24
+00:03:00.327 --> 00:03:01.728
+<v Maya>He thought maybe we're just wrong.</v>
+
+25
+00:03:02.028 --> 00:03:02.229
+<v Daniel>Right.</v>
+
+26
+00:03:02.549 --> 00:03:05.851
+<v Maya>Maybe every efficient problem can be hardwired simply.</v>
+
+27
+00:03:06.111 --> 00:03:15.458
+<v Daniel>Right. But note 000139. Flatout says Kolmogorov was wrong. It claims that there's a language in P that needs more than a linear number of gates.</v>
+
+28
+00:03:16.070 --> 00:03:21.372
+<v Maya>Specifically, it says you need more than n times the logarithm of n to some power c.</v>
+
+29
+00:03:21.632 --> 00:03:31.276
+<v Daniel>Yes. And it claims this holds true for all large n, no matter how deep or convoluted you make the circuit. Oh, and it allows any two-bit function as a gate.</v>
+
+30
+00:03:31.736 --> 00:03:39.819
+<v Maya>So the specific task Claude used to break this is really interesting. The hard task is just permuting a list of words into a given order.</v>
+
+31
+00:03:40.220 --> 00:03:41.200
+<v Daniel>Which sounds so basic.</v>
+
+32
+00:03:42.206 --> 00:03:49.073
+<v Maya>On a normal computer with random access memory, you do that in one pass. You look at a word, see its destination, and put it there.</v>
+
+33
+00:03:49.514 --> 00:03:53.718
+<v Daniel>But its circuit doesn't have that luxury. Its wires are fixed before the data even arrives.</v>
+
+34
+00:03:54.218 --> 00:03:54.699
+<v Maya>Exactly.</v>
+
+35
+00:03:55.179 --> 00:03:57.862
+<v Daniel>It has to steer the words with physical gates.</v>
+
+36
+00:03:58.483 --> 00:04:04.709
+<v Maya>I like to think about this like sorting physical mail. If I'm doing it by hand, I look at the zip code, toss it in a bin. Easy.</v>
+
+37
+00:04:04.989 --> 00:04:05.630
+<v Daniel>But its circuit...</v>
+
+38
+00:04:06.168 --> 00:04:14.834
+<v Maya>A circuit is like welding together this massive network of steel pneumatic tubes before you know where any of the mail is going. You have to route everything blindly.</v>
+
+39
+00:04:15.435 --> 00:04:20.939
+<v Daniel>That's a perfect way to put it. The physical gates have to accommodate every possible routing configuration.</v>
+
+40
+00:04:21.399 --> 00:04:30.446
+<v Maya>But wait, don't sorting networks already do this? We have sorting networks that use about log n gates per bit. Why is this specific word task the ultimate proof?</v>
+
+41
+00:04:31.134 --> 00:04:40.637
+<v Daniel>Because a theoretical circuit doesn't actually have to use a traditional sorting network. It could mix the words up into some unrecognizable state, process them, and separate them later.</v>
+
+42
+00:04:41.437 --> 00:04:45.738
+<v Maya>Ah, so human researchers were assuming the circuit had to sort things neatly.</v>
+
+43
+00:04:45.918 --> 00:04:53.080
+<v Daniel>Right. And actually, a recent construction by Tall proved that mixing words does beat standard sorting networks slightly.</v>
+
+44
+00:04:53.922 --> 00:05:01.546
+<v Maya>So earlier bounds relied on this network coding conjecture, which assumed a specific routing method. But that turned out to be false.</v>
+
+45
+00:05:01.847 --> 00:05:10.251
+<v Daniel>Exactly. The power of Note 139 is that it proves the superlinear bound unconditionally. It strips away all assumptions about how the circuit routes data.</v>
+
+46
+00:05:10.852 --> 00:05:16.755
+<v Maya>But how do you prove something is unconditionally impossible? You can't test every circuit design in the universe.</v>
+
+47
+00:05:17.035 --> 00:05:25.304
+<v Daniel>You don't test them. The paper's own outline shows it uses a diagonal argument. And the main mechanism relies on something called signed sums.</v>
+
+48
+00:05:26.744 --> 00:05:36.286
+<v Maya>Signed sums. I was reading about these. They are exponentially long sums from repetitive circuits, right? And they allow negative probabilities?</v>
+
+49
+00:05:36.646 --> 00:05:42.728
+<v Daniel>Yes. Which sounds physically impossible. You can't have a negative chance of an event happening in a real computer.</v>
+
+50
+00:05:43.491 --> 00:05:53.382
+<v Maya>But it's a mathematical trick. You use minus signs to save wires. It's like anti-noise technology in headphones. The headphones introduce a negative sound wave to cancel out the noise.</v>
+
+51
+00:05:53.562 --> 00:06:05.595
+<v Daniel>That's exactly it. And identity rewrites two crossing wires as a difference of two cut networks. By introducing negative probabilities, Claude mathematically cancels out the crossing wires.</v>
+
+52
+00:06:06.236 --> 00:06:10.741
+<v Maya>This actually builds on Anthropic's October 2026 paper on 3SAT, right?</v>
+
+53
+00:06:10.941 --> 00:06:11.241
+<v Daniel>It does.</v>
+
+54
+00:06:11.622 --> 00:06:20.610
+<v Maya>They used a similar polynomial method trick to cut the bits on crossing bundles. So by repeatedly doing this, you remove a constant fraction of the wire bits.</v>
+
+55
+00:06:21.071 --> 00:06:25.175
+<v Daniel>But there has to be a catch. The data still has to go somewhere when you delete the wires.</v>
+
+56
+00:06:25.620 --> 00:06:27.903
+<v Maya>The catch is moving the data.</v>
+
+57
+00:06:28.183 --> 00:06:32.449
+<v Daniel>The merged nodes turn into these massive tables that need lookups and transpositions.</v>
+
+58
+00:06:32.669 --> 00:06:35.273
+<v Maya>And managing those tables is incredibly expensive.</v>
+
+59
+00:06:35.613 --> 00:06:36.094
+<v Daniel>Extremely.</v>
+
+60
+00:06:36.334 --> 00:06:48.655
+<v Maya>With sorting networks, that cost is more than what you save by cutting the wires. But here is the checkmate of the proof by contradiction. Right, because it never actually analyzes what a clever circuit does.</v>
+
+61
+00:06:48.935 --> 00:06:57.141
+<v Daniel>Exactly. It just says, imagine a magically cheap permuting circuit did exist. If it existed, the cost of moving that data would be less.</v>
+
+62
+00:06:57.841 --> 00:07:01.584
+<v Maya>And if it was cheaper, every single signed sum could be halved.</v>
+
+63
+00:07:01.884 --> 00:07:10.070
+<v Daniel>Yes. And if you halved them all, a universal sum that adds many sums plus one half would end up equaling itself. Plus one half.</v>
+
+64
+00:07:10.875 --> 00:07:15.579
+<v Maya>Which is mathematically impossible. A number can't equal itself plus a half. That's just brilliant.</v>
+
+65
+00:07:16.160 --> 00:07:25.988
+<v Daniel>And because a quantum circuit's bias is also a sum over paths, this exact argument covers bounded-error quantum circuits too, and circuits that only guess the parity of the list.</v>
+
+66
+00:07:26.818 --> 00:07:33.342
+<v Maya>Wow. So it covers everything. But we have to talk about the limits Claude actually admits to in the note.</v>
+
+67
+00:07:33.583 --> 00:07:46.511
+<v Daniel>Yes. The note is very upfront. The gain over a linear bound is tiny. That c exponent is an unspecified power of log n. And any exponent the proof gives is below 10 to the negative 14th.</v>
+
+68
+00:07:47.272 --> 00:07:48.873
+<v Maya>That is microscopic.</v>
+
+69
+00:07:49.339 --> 00:07:53.082
+<v Daniel>And the inputs have to be extraordinarily long before the math even applies.</v>
+
+70
+00:07:53.402 --> 00:07:53.742
+<v Maya>Right.</v>
+
+71
+00:07:54.242 --> 00:08:00.747
+<v Daniel>If you want a larger bound, or if you're chasing P versus NP, this specific peruting problem won't work. You'd need a different problem.</v>
+
+72
+00:08:01.367 --> 00:08:08.892
+<v Maya>It feels like a letdown at first. But a tiny unconditional bound is still unconditional. And it instantly matters for cryptography, right?</v>
+
+73
+00:08:09.252 --> 00:08:16.637
+<v Daniel>Absolutely. That brings us to note 000020. And it's titled, Unconditional Fine-grained Public Key Encryption.</v>
+
+74
+00:08:17.330 --> 00:08:21.811
+<v Maya>So Claude takes this tiny limitation on circuits and turns it into a crypto shield.</v>
+
+75
+00:08:21.991 --> 00:08:32.874
+<v Daniel>Exactly. This new encryption scheme takes exactly n gates to use, but more than n times that tiny logarithmic exponent to break against classical or quantum circuits.</v>
+
+76
+00:08:33.735 --> 00:08:37.956
+<v Maya>And it's based on Merkle's puzzles, but there's no imaginary random oracle.</v>
+
+77
+00:08:38.276 --> 00:08:42.497
+<v Daniel>Right. It replaces the random oracle with lookups into public random databases.</v>
+
+78
+00:08:43.314 --> 00:08:49.398
+<v Maya>And it stops quantum computers because the puzzles use overlapping subsets. So Grover's quantum search gains nothing.</v>
+
+79
+00:08:49.578 --> 00:08:59.403
+<v Daniel>Grover's search just can't isolate the answer. But again, the note roasts its own invention. It admits the gap is far too small to protect anything practical.</v>
+
+80
+00:08:59.884 --> 00:09:06.207
+<v Maya>Yeah, I saw it says a practical scheme would need something like two to the 43rd power gates just to use.</v>
+
+81
+00:09:06.487 --> 00:09:12.791
+<v Daniel>And two to the 128th power to break. Plus, if you reuse a key even once, the security vanishes.</v>
+
+82
+00:09:13.780 --> 00:09:21.002
+<v Maya>And a regular computer with random access memory breaks it in linear time anyway. So why should we even care about a useless crypto scheme?</v>
+
+83
+00:09:21.423 --> 00:09:28.565
+<v Daniel>Because of the provability. Assuming absolutely nothing, we now have a mathematically proven gap between using and breaking encryption.</v>
+
+84
+00:09:30.251 --> 00:09:36.314
+<v Maya>Oh, I see. All our current digital security is just based on assumptions that certain math is too hard to solve.</v>
+
+85
+00:09:36.574 --> 00:09:44.918
+<v Daniel>Right. We haven't actually proven those assumptions. Note .00020 proves the physics of unconditional encryption are possible.</v>
+
+86
+00:09:45.278 --> 00:09:46.079
+<v Maya>That's huge.</v>
+
+87
+00:09:46.819 --> 00:09:52.882
+<v Daniel>And the repo doesn't stop there. It tackles quantum limits, too, in note .000140.</v>
+
+88
+00:09:53.282 --> 00:09:55.483
+<v Maya>The Aronson-Ambanis conjecture.</v>
+
+89
+00:09:55.863 --> 00:09:56.844
+<v Daniel>Stated way back in 2009.</v>
+
+90
+00:09:57.995 --> 00:10:05.501
+<v Maya>Right. It says every bounded low degree polynomial on the Boolean cube is nearly constant or has an influential variable.</v>
+
+91
+00:10:05.941 --> 00:10:12.906
+<v Daniel>Which basically means for typical yes or no questions, quantum computers aren't going to give you some magical exponential speedup.</v>
+
+92
+00:10:13.571 --> 00:10:22.974
+<v Maya>So if a quantum algorithm takes T queries, a regular classical computer can simulate it with big O of T to the fifth queries on 99% of inputs.</v>
+
+93
+00:10:23.214 --> 00:10:34.357
+<v Daniel>Yes. It bounds the quantum hype with hard math. Claude provided a four-page proof for this, fully checked and lean, using a root-counting lemma adapted from Reimer.</v>
+
+94
+00:10:34.637 --> 00:10:35.758
+<v Maya>It's just knocking down pillars.</v>
+
+95
+00:10:36.458 --> 00:10:38.198
+<v Daniel>And then, note 000178 takes on graph isomorphism.</v>
+
+96
+00:10:41.068 --> 00:10:45.349
+<v Maya>Yes, checking if two massively complex networks are structurally identical.</v>
+
+97
+00:10:45.989 --> 00:10:48.370
+<v Daniel>For a long time, Babai's algorithm was the standard.</v>
+
+98
+00:10:49.030 --> 00:10:53.611
+<v Maya>It ran in n to the big O of log squared n time, right? Helfgott analyzed that.</v>
+
+99
+00:10:54.011 --> 00:11:02.192
+<v Daniel>Right, but Claude introduces a deterministic algorithm that shaves off an entire logarithm in the exponent. It runs in n to the big O of log n.</v>
+
+100
+00:11:02.792 --> 00:11:04.053
+<v Maya>Which is a massive time</v>
+
+101
+00:11:04.553 --> 00:11:05.613
+<v Daniel>save. How did it do that?</v>
+
+102
+00:11:05.713 --> 00:11:06.473
+<v Maya>How did it do that?</v>
+
+103
+00:11:06.833 --> 00:11:10.114
+<v Daniel>By replacing most of Babai's guessing with actual deduction.</v>
+
+104
+00:11:10.278 --> 00:11:18.184
+<v Maya>It's like solving a giant Sudoku. Instead of just guessing a number and backtracking when you hit a dead end, Claude just figures out the underlying math of the rows.</v>
+
+105
+00:11:18.664 --> 00:11:27.991
+<v Daniel>Exactly. It uses deduction instead of multiplying the costs of bad guesses. Although it does depend on the classification of finite simple groups.</v>
+
+106
+00:11:28.611 --> 00:11:34.996
+<v Maya>Which is heavy math. But you know, looking through all these notes, there's a really recurring, almost spooky pattern.</v>
+
+107
+00:11:35.697 --> 00:11:37.298
+<v Daniel>You're talking about the independent discoveries.</v>
+
+108
+00:11:37.700 --> 00:11:45.562
+<v Maya>Yes. Several of these notes explicitly mention that outside human researchers reach the same results at almost the exact same time.</v>
+
+109
+00:11:45.762 --> 00:11:54.584
+<v Daniel>It's true. For the Aronson-Ambanis proof, a human researcher named Terturian proved it shortly before Claude, using the same main steps.</v>
+
+110
+00:11:55.064 --> 00:12:03.606
+<v Maya>And two other groups hit T to the sixth around then, too. And for graph isomorphism, Hagiaga-e and Jafari-Ravez hit the same bound with a different recursion.</v>
+
+111
+00:12:04.197 --> 00:12:14.063
+<v Daniel>Even for the huge Boolean circuit bound in Note 139, Daniel Weiss noted that a November 2026 Tensor Network paper from OpenAI implied a similar bound.</v>
+
+112
+00:12:14.363 --> 00:12:23.208
+<v Maya>Oh, and McManus and Venkov hit the four-sphere recognition at the same time as Claude's Note 000142. We've seen this race before on this deep dive.</v>
+
+113
+00:12:23.728 --> 00:12:31.553
+<v Daniel>Right. Anthropic's three-sat paper and OpenAI's ETH refutation back in October. And the VP versus VNP claims in November.</v>
+
+114
+00:12:32.331 --> 00:12:42.397
+<v Maya>So what does this mean? Are humans and AI just surfing the same mathematical zeitgeist? Is it really found independently when they hit the exact same milestones in the exact same weeks?</v>
+
+115
+00:12:42.758 --> 00:12:52.203
+<v Daniel>It raises massive questions about the nature of discovery. When a lab dumps 222 machine-written theorems and the byline is just a model, how does credit even work?</v>
+
+116
+00:12:52.944 --> 00:12:57.887
+<v Maya>Especially with no human review statement. Anthropics defense seems to just be the lean certificates.</v>
+
+117
+00:12:58.282 --> 00:13:04.903
+<v Daniel>Right. The readme for note 139 says the four main bounds are proved in Lean 4.34.1 using Mathlib.</v>
+
+118
+00:13:05.564 --> 00:13:07.344
+<v Maya>They only use standard axioms, right?</v>
+
+119
+00:13:07.484 --> 00:13:07.684
+<v Daniel>Yes.</v>
+
+120
+00:13:08.164 --> 00:13:12.105
+<v Maya>Like prop X, classical point choice, and quad point sound?</v>
+
+121
+00:13:12.265 --> 00:13:17.566
+<v Daniel>Yes. They assume nothing from outside literature. But here is the glaring issue with Lean certificates.</v>
+
+122
+00:13:18.046 --> 00:13:23.547
+<v Maya>Right. The machine guarantees the logic from step A to step B is flawless. The syntax is perfect.</v>
+
+123
+00:13:24.047 --> 00:13:27.008
+<v Daniel>But a human still has to read and comprehend the formal statement.</v>
+
+124
+00:13:27.630 --> 00:13:34.192
+<v Maya>Exactly. The syntax is checked, but the semantics, what it actually means in our universe, still requires a human brain.</v>
+
+125
+00:13:34.532 --> 00:13:41.514
+<v Daniel>A lean proof just verifies the theorems as they are formalized. That doesn't tell you if the formalization itself describes physical reality correctly.</v>
+
+126
+00:13:42.174 --> 00:13:52.577
+<v Maya>So we're standing here on December 22, staring at 222 unclimbed mountains that have suddenly been mapped. A 30-year circuit barrier broken, unconditional encryption proven.</v>
+
+127
+00:13:53.058 --> 00:13:56.907
+<v Daniel>Quantum speedups bounded. Graph isomorphism optimized.</v>
+
+128
+00:13:57.148 --> 00:13:58.771
+<v Maya>All in a single day.</v>
+
+129
+00:13:59.433 --> 00:14:01.478
+<v Daniel>Bypassing human consensus entirely.</v>
+
+130
+00:14:02.643 --> 00:14:06.725
+<v Maya>And it leaves you with this provocative thought, really building on that lean certificate dilemma.</v>
+
+131
+00:14:06.745 --> 00:14:07.326
+<v Daniel>What's that?</v>
+
+132
+00:14:07.706 --> 00:14:22.293
+<v Maya>If AI models can turn out flawless, machine verified mathematical proofs by the hundreds overnight, but human minds are still required to interpret what those formal statements actually mean. Right. Are we entering an era where mathematics is no longer about</v>
+
+133
+00:14:22.374 --> 00:14:27.656
+<v Maya>discovering the truth, but simply trying to translate the truths our machines have already found?</v>
+
+134
+00:14:28.337 --> 00:14:30.678
+<v Daniel>It's a total redefinition of what it means to do science.</v>
+
+135
+00:14:30.963 --> 00:14:36.020
+<v Maya>It really is. Definitely something to mull over. Thanks for joining us on this deep dive.</v>
