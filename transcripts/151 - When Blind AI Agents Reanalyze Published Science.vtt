@@ -1,0 +1,633 @@
+WEBVTT
+
+1
+00:00:00.231 --> 00:00:10.377
+<v Maya>Imagine you walk into a courtroom. You've got the detective who gathered the evidence, the defense attorney arguing one side, the prosecutor on the other, and the judge sitting up at the high bench.</v>
+
+2
+00:00:10.737 --> 00:00:11.737
+<v Daniel>Right, the whole standard setup.</v>
+
+3
+00:00:12.018 --> 00:00:19.442
+<v Maya>Exactly. But now imagine every single one of those people is suddenly replaced by a different version of the exact same robot.</v>
+
+4
+00:00:19.562 --> 00:00:19.882
+<v Daniel>Oh, wow.</v>
+
+5
+00:00:20.405 --> 00:00:26.590
+<v Maya>Yeah. And to make it even weirder, as they were in the trial, they literally start inventing their own laws on the fly.</v>
+
+6
+00:00:26.951 --> 00:00:29.133
+<v Daniel>That's a terrifying image, honestly.</v>
+
+7
+00:00:29.373 --> 00:00:38.261
+<v Maya>It really is. And welcome to this deep dive, by the way, because today we're looking at a massive shift happening right now in how empirical science is actually done.</v>
+
+8
+00:00:38.501 --> 00:00:43.125
+<v Daniel>Right. And what it means for you when you read about, you know, the latest scientific breakthrough in the news tomorrow.</v>
+
+9
+00:00:43.265 --> 00:00:53.925
+<v Maya>Exactly. We are asking one massive question. What happens to empirical science when artificial intelligence agents take over the roles of data analyst and peer reviewer?</v>
+
+10
+00:00:54.428 --> 00:01:05.137
+<v Daniel>Profound Shift, and we have a very specific stack of sources to guide us today. Our core focus is on two brand new papers published literally just this week in December 2026.</v>
+
+11
+00:01:05.297 --> 00:01:06.158
+<v Maya>Fresh off the presses.</v>
+
+12
+00:01:06.498 --> 00:01:21.429
+<v Daniel>Very fresh. The first one is by Klotz and colleagues from Ulm University, published on December 23rd. They basically use AI agents to blindly reanalyze 166 published studies. Okay. And the second one is by Tono and colleagues, published December 18th.</v>
+
+13
+00:01:21.849 --> 00:01:33.392
+<v Daniel>And this one analyzes a staggering 1.4 million preprints and over half a million peer reviews to show how AI is, well, fundamentally altering statistical practices.</v>
+
+14
+00:01:33.772 --> 00:01:43.354
+<v Maya>That is a massive data set. So we've got those two new ones. And I know we also have four older studies on human reanalysis, just to give us some background context, right?</v>
+
+15
+00:01:43.575 --> 00:01:45.315
+<v Daniel>Yeah, exactly. Just to ground the conversation.</v>
+
+16
+00:01:45.776 --> 00:02:00.739
+<v Maya>Perfect. So the mission for today is to explore this really mind bending tension between those two new papers. On one hand, AI can act as this cheap, scalable, blind auditor that keeps human scientists perfectly honest. But</v>
+
+17
+00:02:00.859 --> 00:02:11.722
+<v Maya>at the exact same time, we're seeing this bizarre feedback loop where AI models are rewriting the very rules of scientific rigor in their own image. It's it's the robot courtroom come to life.</v>
+
+18
+00:02:12.043 --> 00:02:24.159
+<v Daniel>It really is. But, you know, before we can understand why an AI data analyst is such a massive deal, we have to understand the messy reality of human data analysis that created the need for them in the first place.</v>
+
+19
+00:02:24.920 --> 00:02:26.242
+<v Maya>Right. The human baseline.</v>
+
+20
+00:02:26.402 --> 00:02:35.981
+<v Daniel>Exactly. Let's look at one of our older background sources, a classic 2018 study by Silberzon and colleagues. They gave 29 different teams of human analysts the exact same data set.</v>
+
+21
+00:02:36.021 --> 00:02:36.881
+<v Maya>Was that a soccer one?</v>
+
+22
+00:02:37.121 --> 00:02:43.044
+<v Daniel>That's the one. The question was simple. Do soccer referees give more red cards to dark-skinned players?</v>
+
+23
+00:02:43.284 --> 00:02:50.847
+<v Maya>Okay. I mean, that feels like a math problem with one right answer. You just count the cards, look at the skin tone, and you run the numbers.</v>
+
+24
+00:02:51.047 --> 00:03:01.276
+<v Daniel>You would think so. But the analytical approaches varied wildly. Out of those 29 teams, 20 found a statistically significant positive effect, meaning, yes, there's bias.</v>
+
+25
+00:03:01.676 --> 00:03:02.637
+<v Maya>OK, so a majority.</v>
+
+26
+00:03:02.857 --> 00:03:07.582
+<v Daniel>Right. But nine teams found no significant relationship at all with the exact same data.</v>
+
+27
+00:03:08.122 --> 00:03:09.624
+<v Maya>Oh, wow. So why the split?</v>
+
+28
+00:03:09.984 --> 00:03:16.710
+<v Daniel>Well, it turns out there isn't just one way to run the math. Those teams use 21 unique combinations of covariates.</v>
+
+29
+00:03:17.537 --> 00:03:27.180
+<v Maya>Meaning they made different human choices about how to control for variables like player position or the league or the individual referee's strictness.</v>
+
+30
+00:03:27.500 --> 00:03:40.944
+<v Daniel>Exactly. And a few years later, in 2022, a researcher named Bresnau ran a similar project with 73 teams analyzing immigration policy and uncovered the exact same hidden universe of uncertainty.</v>
+
+31
+00:03:41.717 --> 00:03:56.020
+<v Maya>Wait, aren't humans supposed to be the gold standard? I mean, if 74% of experts agree or whatever the number is, why do we even need AI to check this? I thought the whole point of peer review and replication was to, you know, fix this</v>
+
+32
+00:03:56.320 --> 00:03:56.980
+<v Maya>subjectivity.</v>
+
+33
+00:03:57.160 --> 00:04:06.562
+<v Daniel>We all thought so, too. In April 2026, Nature published two massive projects, MultiHundred and the Institute for Replication, or I4R.</v>
+
+34
+00:04:07.360 --> 00:04:08.761
+<v Maya>Right. I remember those.</v>
+
+35
+00:04:09.061 --> 00:04:20.611
+<v Daniel>Yeah. They had human experts reanalyze hundreds of published papers to see if they held up. And on the surface, they totally did. Multihundred found 74% agreement with the original conclusions.</v>
+
+36
+00:04:20.811 --> 00:04:21.812
+<v Maya>That sounds pretty good.</v>
+
+37
+00:04:22.092 --> 00:04:26.736
+<v Daniel>It does. And I4R found over 85% computational reproducibility.</v>
+
+38
+00:04:27.316 --> 00:04:29.478
+<v Maya>Okay, but I hear a but coming.</v>
+
+39
+00:04:30.122 --> 00:04:41.109
+<v Daniel>there was a massive catch hiding in that high success rate. What's fascinating here is that all of those human re-analysts read the original published article before they crunched the numbers.</v>
+
+40
+00:04:41.649 --> 00:04:44.711
+<v Maya>Oh, wait. They read the conclusions first?</v>
+
+41
+00:04:44.992 --> 00:04:53.357
+<v Daniel>Yes. They saw the original author's analytical choices. They knew exactly which combination of covariates led to the published result.</v>
+
+42
+00:04:53.557 --> 00:04:53.777
+<v Maya>Right.</v>
+
+43
+00:04:54.538 --> 00:05:07.488
+<v Daniel>This creates a massive anchoring effect. If you start your analysis already knowing the exact statistical path that leads to a significant, publishable result, you are inadvertently anchored to follow a similar path.</v>
+
+44
+00:05:07.925 --> 00:05:11.168
+<v Maya>So it artificially inflates how robust the science appears.</v>
+
+45
+00:05:11.248 --> 00:05:11.629
+<v Daniel>Exactly.</v>
+
+46
+00:05:12.029 --> 00:05:21.879
+<v Maya>Okay. That makes perfect sense. It's like giving multiple chefs the exact same basket of ingredients, but handing them the original chef's glossy photo of the finished dish before they start cooking.</v>
+
+47
+00:05:21.959 --> 00:05:23.020
+<v Daniel>That's a great way to look at it.</v>
+
+48
+00:05:23.200 --> 00:05:27.725
+<v Maya>Right. Of course, they're going to try to recreate that exact dish rather than inventing something new from scratch.</v>
+
+49
+00:05:28.117 --> 00:05:40.160
+<v Daniel>Absolutely. To solve this human anchoring problem, you need a chef or an analyst with total amnesia about the published literature, which brings us to our first new paper by Klotz and colleagues.</v>
+
+50
+00:05:40.560 --> 00:05:44.301
+<v Maya>Okay, let's unpack this. How exactly do you blindfold an AI?</v>
+
+51
+00:05:44.882 --> 00:05:53.324
+<v Daniel>So they use an AI agent called Claude Opus 4.8, running in an environment called Claude Code. And crucially, they switched off its web search.</v>
+
+52
+00:05:53.770 --> 00:05:55.471
+<v Maya>Ah, so it can't just Google the answer.</v>
+
+53
+00:05:55.751 --> 00:06:08.980
+<v Daniel>Exactly. They took 166 studies from those big nature replication projects, but they hid the actual articles. The AI was given only the research hypothesis, the raw data, and a scrub description of what the data meant.</v>
+
+54
+00:06:09.460 --> 00:06:10.401
+<v Maya>Wow. Okay.</v>
+
+55
+00:06:10.661 --> 00:06:14.263
+<v Daniel>No article text, no original code, no results. Total amnesia.</v>
+
+56
+00:06:14.823 --> 00:06:20.587
+<v Maya>So the AI has no idea what the original humans found. What did it actually do with that raw data?</v>
+
+57
+00:06:21.236 --> 00:06:31.459
+<v Daniel>It ran five separate sessions per study, spending about 18 minutes on each. In every session, the AI had to do three distinct things. First, it ran a neutral analysis.</v>
+
+58
+00:06:31.859 --> 00:06:33.939
+<v Maya>Meaning it just did what it thought was best?</v>
+
+59
+00:06:34.159 --> 00:06:45.762
+<v Daniel>Right. It applied the statistical approach it judged most appropriate for the data. Second, it ran a pro search, where it was instructed to actively hunt for the strongest defensible evidence supporting the hypothesis.</v>
+
+60
+00:06:46.043 --> 00:06:47.363
+<v Maya>OK, playing the prosecutor.</v>
+
+61
+00:06:47.912 --> 00:06:52.514
+<v Daniel>And third, a contra search, hunting for the strongest defensible evidence against the hypothesis.</v>
+
+62
+00:06:52.794 --> 00:06:58.777
+<v Maya>Got it. So it's basically playing the role of the objective judge, then the prosecutor, then the defense attorney.</v>
+
+63
+00:06:59.357 --> 00:07:13.643
+<v Daniel>Yes. And the distance between the median contra result and the median pro result is what the researchers call the specification range. It represents the entire spectrum of what you could legitimately argue with that single data set.</v>
+
+64
+00:07:14.404 --> 00:07:17.265
+<v Maya>And what were the findings? I'm assuming they're pretty wild.</v>
+
+65
+00:07:17.646 --> 00:07:32.476
+<v Daniel>Staggering. In the published human papers, 92% of the results were statistically significant at the standard 5% level. But when the blindfolded AI did its neutral analysis, only 68% were significant.</v>
+
+66
+00:07:33.076 --> 00:07:46.285
+<v Maya>Wait, really? That is a 24 percentage point gap of what we'd call, I guess, excess significance in published human research. That's a quarter of the studies seemingly vanishing into thin air when an objective set of eyes looks at them.</v>
+
+67
+00:07:46.806 --> 00:07:56.949
+<v Daniel>And it gets more revealing. When the AI was asked to actively search for the strongest defensible evidence for the hypothesis, that pro-search, it hit 96% significance.</v>
+
+68
+00:07:57.449 --> 00:08:09.173
+<v Maya>Which is suspiciously close to the 92% the humans published. That's just wild. It's like shooting an arrow at a blank wall, walking up to it, and drawing the bullseye around exactly where it hit.</v>
+
+69
+00:08:09.613 --> 00:08:22.913
+<v Daniel>That is the essence of p-hacking. You keep tweaking your variables until you hit the bullseye. Interestingly, Klotz found this gap almost vanishes if you demand a much stricter 0.1% significance level rather than 5%.</v>
+
+70
+00:08:24.133 --> 00:08:26.474
+<v Maya>So the really robust findings do survive.</v>
+
+71
+00:08:26.734 --> 00:08:40.438
+<v Daniel>Exactly. They also found this excess significance is much worse in observational studies than in controlled experiments. The median neutral analysis failed to find significance for 33% of observational results compared to only 15% of experimental ones.</v>
+
+72
+00:08:41.420 --> 00:08:55.571
+<v Maya>Right. And just for anyone rusty on their methodology, an experiment is where you actively control the setup, like giving half the room a placebo and half a real pill. An observational study is where you're just looking at messy real world data after the fact, like those soccer red cards.</v>
+
+73
+00:08:55.691 --> 00:08:56.112
+<v Daniel>Exactly.</v>
+
+74
+00:08:56.212 --> 00:09:01.416
+<v Maya>You have way more variables you can creatively tweak in observational data to find a pattern.</v>
+
+75
+00:09:01.688 --> 00:09:16.330
+<v Daniel>You do. And speaking of tweaking, Klotz found something completely counterintuitive about sample size. The specification range, that gap between the pro and contra arguments, actually gets wider, not narrower, with larger samples.</v>
+
+76
+00:09:16.659 --> 00:09:24.327
+<v Maya>Wait, wait. You'd think more data means more certainty. If I survey 10,000 people instead of 10, I should have a tighter grasp on the truth, right?</v>
+
+77
+00:09:24.667 --> 00:09:34.617
+<v Daniel>You'd think so, but massive data sets offer the analyst more freedom to slice and dice the population into different subgroups. A larger sample gives you way more room to maneuver.</v>
+
+78
+00:09:35.058 --> 00:09:38.501
+<v Maya>Oh, that makes sense. You can zoom in on specific weird demographics.</v>
+
+79
+00:09:38.861 --> 00:09:51.600
+<v Daniel>Exactly. Now, it's worth noting that the AI's contrast searches managed to remove statistical significance from 93% of the published results. But they only flipped the actual sign of the effect 19% of the time.</v>
+
+80
+00:09:51.921 --> 00:10:06.911
+<v Maya>Let's clarify why that matters. Losing significance just means the data got blurry. Maybe there's a trend. Maybe it's statistical noise. But flipping the sign means the AI proved the exact opposite of the published paper. It means</v>
+
+81
+00:10:06.951 --> 00:10:09.553
+<v Maya>proving a drug kills people instead of saving them.</v>
+
+82
+00:10:09.852 --> 00:10:09.872
+a
+
+83
+00:10:10.012 --> 00:10:22.714
+<v Daniel>crucial distinction. The paper points out that losing significance in a contra search doesn't tell you much, mostly because the AI often just slashed the sample size to make the data blurry. Sign reversals are what actually matter.</v>
+
+84
+00:10:23.194 --> 00:10:38.097
+<v Maya>Let's groundless with the specific worked example from the Klotz paper because this blew my mind. There was a behavioral science experiment by Burstyn, Fujiwara, and Pillay about single women downplaying their career ambition when they know classmates will see their answers.</v>
+
+85
+00:10:38.492 --> 00:10:52.459
+<v Daniel>A fascinating study. When the blindfolded AI ran the specification range for this data, the range was absolutely enormous. At the bottom end, the contra side, the AI found absolutely no significant support for the hypothesis.</v>
+
+86
+00:10:52.980 --> 00:10:53.700
+<v Maya>And at the top end?</v>
+
+87
+00:10:54.080 --> 00:11:00.083
+<v Daniel>At the top end, the pro side, it found extremely strong support at the 0.1% significance level.</v>
+
+88
+00:11:00.564 --> 00:11:03.145
+<v Maya>And where was the published human results sitting in all that?</v>
+
+89
+00:11:03.625 --> 00:11:12.406
+<v Daniel>Right at the very top edge of that range. The published paper represented the most extreme, positive version of what the data could mathematically say.</v>
+
+90
+00:11:12.962 --> 00:11:27.830
+<v Maya>Which brings up a critical question. What happens to that AI if we let it see the published paper? Here's where it gets really interesting. We've proven the chef analogy. If the AI is blind, it cooks a different meal. But Klotz actually tested unblinding the</v>
+
+91
+00:11:27.930 --> 00:11:28.511
+<v Maya>AI, right?</v>
+
+92
+00:11:28.751 --> 00:11:38.476
+<v Daniel>They did. They gave the AI agents the full original article and the replication package. No more amnesia. And the AI's neutral significance rate jumped from 68% to 79%.</v>
+
+93
+00:11:40.508 --> 00:11:40.748
+<v Maya>Wow.</v>
+
+94
+00:11:41.329 --> 00:11:51.515
+<v Daniel>That almost perfectly matches the 80% significance rate found by the human re-analysts in the Multi100 project. Knowing the article roughly halves the excess significance gap.</v>
+
+95
+00:11:52.236 --> 00:12:06.966
+<v Maya>Wait a second. An AI judge is rating an AI analyst as better than humans. Well. Because let me play devil's advocate here. How do we know that AI's neutral analysis was actually mathematically sound and not just generating like confident sounding statistical</v>
+
+96
+00:12:07.006 --> 00:12:07.386
+<v Maya>gibberish?</v>
+
+97
+00:12:07.752 --> 00:12:16.674
+<v Daniel>The researchers anticipated that exact critique. They brought in an independent AI judge from a different developer, GPT-6 Astra, to run a blind tournament.</v>
+
+98
+00:12:17.194 --> 00:12:17.974
+<v Maya>OK, a tournament.</v>
+
+99
+00:12:18.114 --> 00:12:33.097
+<v Daniel>Yeah, they vetted the published human analyses and the AI's analyses, formatted as anonymous short papers with R code. And to ensure the judge was actually evaluating quality, they ran a sabotage test. They took copies of the analyses and deliberately injected</v>
+
+100
+00:12:33.217 --> 00:12:35.478
+<v Daniel>glaring methodological errors into them.</v>
+
+101
+00:12:35.838 --> 00:12:39.659
+<v Maya>So they slipped fake, terrible math into the stack to see if the judge would catch it?</v>
+
+102
+00:12:39.920 --> 00:12:49.943
+<v Daniel>Exactly. And GPT-6 Astra ranked the neutral analyses highest than the published human analyses, and it accurately ranked the sabotage copies dead last.</v>
+
+103
+00:12:50.223 --> 00:12:51.264
+<v Maya>That's reassuring.</v>
+
+104
+00:12:51.404 --> 00:13:04.669
+<v Daniel>Yeah. Removing the text describing the results barely changed the ratings, proving the judge was evaluating the underlying code, not just slick prose. Two other judges, GPT-5.5 and Gemini 3.7 Flash, gave the exact same ordering.</v>
+
+105
+00:13:05.052 --> 00:13:20.001
+<v Maya>Okay, so if we stop the story right here, it sounds like a massive win. We blindfold the AI, we strip away the human bias, and we get this brilliant objective reality check. But that brings us to the plot twist. Our second paper by Tanneau and colleagues reveals that these AI agents</v>
+
+106
+00:13:20.061 --> 00:13:26.965
+<v Maya>aren't just passive calculators sitting in the background. They are actively seizing the steering wheel and reshaping the rules of science.</v>
+
+107
+00:13:27.827 --> 00:13:39.061
+<v Daniel>We shift here from a controlled experiment to a massive field observation. Tenno's team looked at 1.4 million preprints on Archive, BioArchive, and MedArchive from 2022 to November 2026.</v>
+
+108
+00:13:39.923 --> 00:13:41.084
+<v Maya>That is so much data.</v>
+
+109
+00:13:41.384 --> 00:13:55.653
+<v Daniel>It is. They tracked specific statistical practices and found an absolute explosion in 2026. Claims of preregistration rose 16.2 fold. Mentions of a specific multiple testing correction called Holmes correction rose 11.7</v>
+
+110
+00:13:56.133 --> 00:13:59.455
+<v Daniel>fold, completely overtaking the traditional Bonferroni correction.</v>
+
+111
+00:13:59.655 --> 00:13:59.875
+<v Maya>OK.</v>
+
+112
+00:14:00.336 --> 00:14:02.937
+<v Daniel>And the use of bootstrap confidence intervals rose 5.7 fold.</v>
+
+113
+00:14:04.840 --> 00:14:19.243
+<v Maya>OK, let's pause there so we don't lose anyone. I know Bonferroni and Holmes are ways to adjust your math when you run a lot of different tests at once to stop you from finding false positives by sheer luck. But bootstrap confidence intervals, is that literally pulling your data up by its</v>
+
+114
+00:14:19.503 --> 00:14:20.024
+<v Maya>bootstraps?</v>
+
+115
+00:14:20.284 --> 00:14:30.006
+<v Daniel>It's a very apt name. Bootstrapping is a technique where the computer randomly resamples your data over and over again, sometimes thousands of times, to estimate how accurate your results are.</v>
+
+116
+00:14:30.693 --> 00:14:37.659
+<v Maya>Ah, so instead of using an elegant human math formula, it just brute forces the problem because it has the computing power to do it.</v>
+
+117
+00:14:37.859 --> 00:14:52.350
+<v Daniel>You've hit on exactly why we are seeing this shift. Humans preferred elegant formulas because doing complex resampling by hand is impossible. AI models prefer bootstrapping because to them running 10,000 simulations takes three seconds.</v>
+
+118
+00:14:52.670 --> 00:14:52.870
+<v Maya>Right.</v>
+
+119
+00:14:53.791 --> 00:15:01.857
+<v Daniel>Tano's team found that these surging practices were heavily correlated with AI generated text and coding traces like Claude or Codex on GitHub.</v>
+
+120
+00:15:02.418 --> 00:15:11.966
+<v Maya>Wait, did all these human scientists just suddenly organically wake up in 2026 and decide to use Holmes correction and bootstrapping? Or is the AI driving this?</v>
+
+121
+00:15:12.438 --> 00:15:27.230
+<v Daniel>It is the AI. Tano ran an experiment giving six different large language models the research questions and data from 200 archive studies. The AI agents reported hypothesis tests 43.8% of the time, whereas the human authors of those</v>
+
+122
+00:15:27.290 --> 00:15:29.932
+<v Daniel>same studies only reported them 3% of the time.</v>
+
+123
+00:15:30.292 --> 00:15:32.034
+<v Maya>That is a huge gap.</v>
+
+124
+00:15:32.054 --> 00:15:39.700
+<v Daniel>The models are heavily trained on GitHub repositories and modern statistical programming forums, where these specific methods are overrepresented.</v>
+
+125
+00:15:40.140 --> 00:15:53.592
+<v Maya>But isn't it inherently a good thing if AI forces scientists to use stricter statistical corrections like Holmes? I mean, isn't this just like having a hyper pedantic grammar teacher forcing you to use proper punctuation? We want rigorous science.</v>
+
+126
+00:15:54.173 --> 00:16:08.862
+<v Daniel>It is a mixed verdict. Tano did find real improvements in statistical hygiene. For instance, the use of correct paired statistical tests jumped from 50% to almost 91%. Misreading non-significant results as no</v>
+
+127
+00:16:08.922 --> 00:16:10.743
+<v Daniel>difference fell significantly.</v>
+
+128
+00:16:10.823 --> 00:16:11.804
+<v Maya>So that's good.</v>
+
+129
+00:16:12.324 --> 00:16:19.649
+<v Daniel>It is. But the hyper pedantic grammar teacher is creating a darker side effect. The hollowing out of pre-registration.</v>
+
+130
+00:16:20.218 --> 00:16:30.311
+<v Maya>Pre-registration is supposed to be the ultimate safeguard against p-hacking, right? You publicly state your hypothesis and your exact math plan before you ever look at the data. You call your shot.</v>
+
+131
+00:16:30.583 --> 00:16:44.587
+<v Daniel>That's the ideal. But Tano found that as claims of pre-registration skyrocketed 16-fold in the preprints, the actual substance collapsed. Only 30% of the dated plans they checked were actually recorded before the results went public.</v>
+
+132
+00:16:44.747 --> 00:16:45.148
+<v Maya>Oh no.</v>
+
+133
+00:16:45.588 --> 00:16:59.112
+<v Daniel>Down from 96% in 2024. The AI was inserting the phrase, we pre-registered this study. But 81% of those plans were just sitting in code repositories like GitHub, which the authors can quietly edit after the fact.</v>
+
+134
+00:16:59.709 --> 00:17:11.893
+<v Maya>So the A.I. is telling the researchers, you must claim preregistration to look rigorous. And the humans are just checking the box without actually calling their shot. They are performing the label of the safeguard, but dropping the substance.</v>
+
+135
+00:17:12.173 --> 00:17:26.661
+<v Daniel>And the problem compounds when that same A.I. grammar teacher starts grading the papers. to know analyzed over 512,000 public peer reviews on open review. They found that changes in how often reviews mentioned specific</v>
+
+136
+00:17:26.721 --> 00:17:41.450
+<v Daniel>statistical methods tracked the preprints incredibly closely with a correlation of 0.83. Mentions of Holmes' correction in reviews rose an astonishing 27.8-fold. Reviews that were flagged as AI-written were</v>
+
+137
+00:17:41.991 --> 00:17:45.733
+<v Daniel>2.55 times more likely to praise these AI-favored practices.</v>
+
+138
+00:17:46.013 --> 00:18:01.002
+<v Maya>So what does this all mean? We have to bring these two papers into direct collision. On one side, we have cloths showing us that an AI is a cheap, blind, scalable way to check human bias before publication. It's the ultimate tool for rigor. Right. But on the other side, to</v>
+
+139
+00:18:01.122 --> 00:18:14.510
+<v Maya>know proves that AI is simultaneously turning rigor into an automated echo chamber. We have AI analysts aggressively using Holmes correction and AI peer reviewers demanding Holmes correction.</v>
+
+140
+00:18:15.208 --> 00:18:25.196
+<v Daniel>If we connect this to the bigger picture, it raises the ultimate question of model dependency. What constitutes rigorous science is becoming arbitrary, dictated by the corporate model you use.</v>
+
+141
+00:18:25.356 --> 00:18:26.117
+<v Maya>Yeah, that's scary.</v>
+
+142
+00:18:26.597 --> 00:18:41.058
+<v Daniel>Kloss found that the width of the specification range varied depending on whether you used Claude Opus 5.5, Claude Sonnet 5.5, or DeepSeek v4.1 Flash. And Tenno found that different models wildly differ in what they report,</v>
+
+143
+00:18:41.479 --> 00:18:46.984
+<v Daniel>varying from 4% all the way to 75.5% in mentioning hypothesis tests.</v>
+
+144
+00:18:47.404 --> 00:19:01.477
+<v Maya>If I'm a researcher and I know the AI peer reviewer really likes the home correction, I'm just going to tell my AI data analyst to use the home correction to get published. Are we just creating a system where humans are the middlemen between two chatbots talking to each other?</v>
+
+145
+00:19:02.002 --> 00:19:15.728
+<v Daniel>That is the crisis for scientific publishing. Who audits the auditors? Klotz relies on an AI judge rating AI analyses. Tanneau shows AI reviewers praise AI analysts. It is a closed loop.</v>
+
+146
+00:19:16.408 --> 00:19:16.648
+<v Maya>Yeah.</v>
+
+147
+00:19:17.429 --> 00:19:32.290
+<v Daniel>Imagine you are a human journal editor next year. You receive a manuscript. You run a blind AI reanalysis like Klotz did, and the AI says the results aren't significant. Then you get a peer review back from an AI agent demanding a completely different set of corrections</v>
+
+148
+00:19:32.671 --> 00:19:34.492
+<v Daniel>based on its own GitHub training data.</v>
+
+149
+00:19:34.832 --> 00:19:35.672
+<v Maya>What a mess.</v>
+
+150
+00:19:36.253 --> 00:19:40.635
+<v Daniel>What is the human editor supposed to do when the machines can't even agree on the laws of the courtroom?</v>
+
+151
+00:19:41.327 --> 00:19:56.116
+<v Maya>This has been an incredible journey today. We started with the messy, biased reality of human data analysis, where human chefs anchor themselves to the glossy photo of the published result. Right. We saw how Klotz used blindfolded AI to strip away that bias and reveal the</v>
+
+152
+00:19:56.276 --> 00:20:05.381
+<v Maya>massive 24-point gap of excess significance, proving that published human results often sit at the absolute extreme edge of what data can actually say.</v>
+
+153
+00:20:05.803 --> 00:20:19.692
+<v Daniel>But we also saw the To Know paper reveal the feedback loop that these same AI agents are standardizing science based on their own computational quirks, hollowing out real safeguards like pre-registration while obsessing over bootstrapping.</v>
+
+154
+00:20:19.932 --> 00:20:34.864
+<v Maya>For you listening, keep this in mind the next time you read a headline about a rigorous new study. The science you rely on tomorrow might have been analyzed, written, and reviewed by machines enforcing their own specific quirky corporate preferences. It's a</v>
+
+155
+00:20:34.904 --> 00:20:35.684
+<v Daniel>brave new world.</v>
+
+156
+00:20:36.065 --> 00:20:50.912
+<v Maya>It really is. Which leaves me with one final thought to mull over. If AI models eventually set the definitive ironclad standard for what constitutes rigorous data analysis, what happens to the human mavericks? Will feature scientists with</v>
+
+157
+00:20:50.972 --> 00:21:05.568
+<v Maya>highly creative, out of the box, but perhaps less mechanically orthodox theories be entirely rejected by the scientific establishment simply because they don't speak the AI's preferred statistical dialect? In our robot courtroom, if the detective, the</v>
+
+158
+00:21:05.609 --> 00:21:14.340
+<v Maya>defense, the prosecutor, and the judge all run on the exact same operating system, is there any room left for human intuition? Thanks for diving deep with us.</v>

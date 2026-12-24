@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:41:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:33:53 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2860,5 +2860,24 @@ Reference: OpenAI. (2026). Circuit lower bounds for Hamiltonian cycle and the pe
       <pubDate>Wed, 23 Dec 2026 07:24:14 +0000</pubDate>
       <itunes:episode>150</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/150%20-%20Claude%20Claims%20Easy%20Problems%20Need%20Superlinear%20Circuits.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>151 - When Blind AI Agents Reanalyze Published Science</title>
+      <description>Replications and Specification Range Analyses with Selectively Blinded AI Agents (December 2026) + Converging Evidence for AI's Role in Reshaping Empirical Research Practices (December 2026)
+
+In this episode we unpack two new preprints on what happens to empirical science when AI agents do the data analysis. Philipp Klotz, Sebastian Kranz, Simon Maier, Alexander Rieber and Dennis Steinle of Ulm University gave AI agents only the hypothesis and the data of 166 published studies in the social and behavioural sciences, with no article, code or results, and found that 92% of published results were significant at the 5% level against 68% of the agents' own preferred analyses. Manuel Tonneau, Paul Röttger, Jonas Geiping and colleagues at the Hasso Plattner Institute and partner institutions show that the same agents are already changing how science is done and reviewed: the methods AI favours are spreading through 1.4 million preprints and half a million peer reviews.
+
+We walk through the Ulm design, in which Claude Opus 4.8 agents reanalyse studies from the Multi100 and Institute for Replication projects in five blind sessions each, with Neutral, Pro and Contra analyses that map a specification range; the excess significance that nearly disappears at the 0.1% level and is larger in observational studies; Contra searches that remove significance from 93% of significant findings but reverse the sign in only 19%; ranges that widen with sample size; agents given the full article moving toward the published estimates and matching the human reanalysts, who had read it too; and a GPT-6 Astra judge that rated the blind analyses above the published ones. We then turn to the Potsdam evidence: a 16-fold rise in preregistration claims on arXiv in 2026, Holm's correction overtaking Bonferroni, six Claude and GPT models reporting hypothesis tests in 44% of their reanalyses on average, against 3% of the original papers, and AI-flagged peer reviews praising the same practices. Statistical reporting got better, while only 21% of preregistration claims came with a plan anyone could find. We close on the question both papers raise, about who audits the auditors when AI analyses and AI reviews share the same preferences.
+
+Reference: Klotz, P., Kranz, S., Maier, S., Rieber, A., &amp; Steinle, D. (2026). Replications and specification range analyses with selectively blinded AI agents. arXiv:2612.38654. https://arxiv.org/abs/2612.38654
+Reference: Tonneau, M., Höltgen, B., Hofmann, V., Sehgal, N., Geiping, J., Lin, H., Bolsover, G., &amp; Röttger, P. (2026). Converging Evidence for AI's Role in Reshaping Empirical Research Practices. arXiv:2612.31175. https://arxiv.org/abs/2612.31175
+Reference: Aczel, B., Szaszi, B., et al. (2026). Investigating the analytical robustness of the social and behavioural sciences. Nature, 652, 135–142. https://doi.org/10.1038/s41586-025-09844-9
+Reference: Brodeur, A., Mikola, D., Cook, N., et al. (2026). Reproducibility and robustness of economics and political science research. Nature, 652, 151–156. https://doi.org/10.1038/s41586-026-10251-x
+Reference: Silberzahn, R., Uhlmann, E. L., Martin, D. P., et al. (2018). Many analysts, one data set: Making transparent how variations in analytic choices affect results. Advances in Methods and Practices in Psychological Science, 1(3), 337–356. https://doi.org/10.1177/2515245917747646
+Reference: Breznau, N., Rinke, E. M., Wuttke, A., et al. (2022). Observing many researchers using the same data and hypothesis reveals a hidden universe of uncertainty. PNAS, 119(44), e2203150119. https://doi.org/10.1073/pnas.2203150119</description>
+      <guid isPermaLink="false">9d696c6cec0e2e981ec45e0c021d82f570597190</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/151%20-%20When%20Blind%20AI%20Agents%20Reanalyze%20Published%20Science.m4a" length="15543899" type="audio/mp4" />
+      <pubDate>Thu, 24 Dec 2026 07:31:44 +0000</pubDate>
+      <itunes:episode>151</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/151%20-%20When%20Blind%20AI%20Agents%20Reanalyze%20Published%20Science.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
