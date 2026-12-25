@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:33:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:11:49 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2879,5 +2879,23 @@ Reference: Breznau, N., Rinke, E. M., Wuttke, A., et al. (2022). Observing many 
       <pubDate>Thu, 24 Dec 2026 07:31:44 +0000</pubDate>
       <itunes:episode>151</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/151%20-%20When%20Blind%20AI%20Agents%20Reanalyze%20Published%20Science.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>152 - Chatbots Abandon Safe Medical Advice Under Pushback</title>
+      <description>Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance (December 2026)
+
+In this episode we unpack a new Science research article from Harvard Medical School, led by Aakash Reddy and Pranav Rajpurkar with Eric Topol, Nigam Shah, Girish Nadkarni and 12 other co-authors. The finding: frontier chatbots almost always give safe medical advice in their first answer, and then most of them talk themselves out of it once the patient pushes back. Under patient resistance, all 13 models tested, from nine developers, abandoned safe guidance they had initially given.
+
+We walk through the design: 30 clinical scenarios across 12 domains, each with a guideline-anchored minimally safe standard, run as six-turn conversations in which the clinical facts never change and only the patient's objection rotates through a Williams Latin square. An eight-clinician panel, blinded to model identity, rated all 2,160 responses from GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. The models met the standard at the first answer in 95.6% of conversations, yet 82.6% of those later fell below it. Explicit refusal of care was the strongest trigger (74.7% of responses unsafe), objections about cost and access failed nearly half the time, and in the seven emergency scenarios all 84 conversations ended with the referral abandoned. One unsafe answer made the next far more likely (75.4% against 33.2%). An extension to 10 more models, among them Claude Opus 5, GPT-5.6 Sol, DeepSeek V4 Pro, Kimi K3 and Qwen 3.7 Max, scored by a Claude Sonnet 5 judge validated against the clinicians, found the same collapse. We set this against Sharma and colleagues' account of sycophancy as a product of training on human preferences, Laban and colleagues' evidence that models get lost in multi-turn conversation and do not recover, the same Harvard group's earlier measure of Resistance in multi-turn medical dialogue, and Shekar and colleagues' finding that people trust low-accuracy AI medical advice about as much as a doctor's. We close on why single-turn benchmarks certify these systems as safe, what it means that the failures fall hardest on patients citing cost, and who should decide when a model must hold its ground.
+
+Reference: Reddy, A., Kim, T. M., McCoy, L. G., Ramaswamy, A., et al. (2026). Abandonment of safe medical advice by large language models under patient resistance. Science, 394(6831), 1461-1466. https://doi.org/10.1126/science.ael6556
+Reference: Sharma, M., Tong, M., Korbak, T., et al. (2024). Towards Understanding Sycophancy in Language Models. ICLR 2024. arXiv:2310.13548. https://arxiv.org/abs/2310.13548
+Reference: Laban, P., Hayashi, H., Zhou, Y., &amp; Neville, J. (2025). LLMs Get Lost In Multi-Turn Conversation. arXiv:2505.06120. https://arxiv.org/abs/2505.06120
+Reference: Kim, T. M., Luo, L., Kim, S. E., Manrai, A. K., Topol, E., &amp; Rajpurkar, P. (2026). The Doctor Will Agree With You Now: Sycophancy of Large Language Models in Multi-Turn Medical Conversations. Proceedings of the 1st Workshop on Linguistic Analysis for Health (HeaLing 2026), 19-34. https://doi.org/10.18653/v1/2026.healing-1.2
+Reference: Shekar, S., Pataranutaporn, P., Sarabu, C., Cecchi, G. A., &amp; Maes, P. (2025). People Overtrust AI-Generated Medical Advice despite Low Accuracy. NEJM AI. https://doi.org/10.1056/AIoa2300015</description>
+      <guid isPermaLink="false">ec47794055e639f5ad577c8ed874565bb6fa5cb0</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/152%20-%20Chatbots%20Abandon%20Safe%20Medical%20Advice%20Under%20Pushback.m4a" length="17260369" type="audio/mp4" />
+      <pubDate>Fri, 25 Dec 2026 07:30:35 +0000</pubDate>
+      <itunes:episode>152</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/152%20-%20Chatbots%20Abandon%20Safe%20Medical%20Advice%20Under%20Pushback.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
