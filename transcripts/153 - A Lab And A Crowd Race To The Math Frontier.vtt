@@ -1,0 +1,649 @@
+WEBVTT
+
+1
+00:00:00.091 --> 00:00:14.042
+<v Maya>So imagine waking up on Christmas morning, pouring your coffee, checking the internet, and realizing a single AI lab just dropped, I mean, 300 pages of dense mathematics claiming to solve a</v>
+
+2
+00:00:14.102 --> 00:00:15.523
+<v Maya>millennium-old puzzle.</v>
+
+3
+00:00:16.147 --> 00:00:17.629
+<v Daniel>Just a casual holiday release.</v>
+
+4
+00:00:17.790 --> 00:00:29.927
+<v Maya>Exactly. And then, as you're still trying to process that, you realize a decentralized swarm of like over 1,200 strangers was simultaneously proving the unprovable on their own, completely out in the open.</v>
+
+5
+00:00:30.747 --> 00:00:40.115
+<v Daniel>Yeah, it really was. I mean, late December 2026 is going to be remembered. Mathematics just experienced arguably the most paradigm shifting week in its entire history.</v>
+
+6
+00:00:40.255 --> 00:00:52.766
+<v Maya>For sure. And whether you're catching up for a meeting or just insanely curious, this deep dive is going to blow your mind. Because the mission for today is to look really closely at these two massive breakthroughs.</v>
+
+7
+00:00:53.046 --> 00:00:55.108
+<v Daniel>Which were released literally within days of each other.</v>
+
+8
+00:00:55.492 --> 00:01:07.962
+<v Maya>Yeah, the open AI release on December 25th, and then this huge community project that peaked between December 23rd and 27th. And the question connecting them is basically the ultimate debate of the AI era, right?</v>
+
+9
+00:01:08.283 --> 00:01:08.883
+<v Daniel>Oh, absolutely.</v>
+
+10
+00:01:09.143 --> 00:01:24.016
+<v Maya>The big question. Will the future frontier of mathematics come from a single massively well-funded lab producing these giant monolithic manuscripts, or is it going to come from a decentralized open crowd building on a shared machine-checked library?</v>
+
+11
+00:01:24.351 --> 00:01:26.332
+<v Daniel>It's the monolith versus the swarm.</v>
+
+12
+00:01:27.653 --> 00:01:33.236
+<v Maya>And both of these models just delivered results that honestly would have been completely unthinkable even a year ago.</v>
+
+13
+00:01:33.957 --> 00:01:48.946
+<v Daniel>Okay, let's unpack this, starting with the monolith. Because on December 25th, OpenAI dropped this surprise release. It was eight manuscripts credited only to OpenAI, no individual authors. Right. And the headline claim is that</v>
+
+14
+00:01:48.966 --> 00:01:52.608
+<v Daniel>they have solved the full Birch and Swinerton-Dyer conjecture, or BSD.</v>
+
+15
+00:01:53.153 --> 00:01:59.945
+<v Maya>Which, just for context, is one of the Clay Mathematics Institute's Millennium Prize problems. It is, well, it's a holy grail of number theory.</v>
+
+16
+00:02:00.226 --> 00:02:03.993
+<v Daniel>Yeah, so let's break BSD down, keeping it accessible for everyone.</v>
+
+17
+00:02:04.493 --> 00:02:10.236
+<v Maya>We're basically talking about elliptic curves, right? Which are defined by specific types of polynomial equations.</v>
+
+18
+00:02:10.297 --> 00:02:10.717
+<v Daniel>Exactly.</v>
+
+19
+00:02:11.117 --> 00:02:25.926
+<v Maya>And mathematicians really want to know about the rational points on these curves, like solutions that are fractions. And to figure this out, they use a tool called an L function. And I always find it easiest to compare an elliptic curves L function to like a financial health</v>
+
+20
+00:02:25.966 --> 00:02:26.987
+<v Maya>indicator for a company.</v>
+
+21
+00:02:27.187 --> 00:02:32.141
+<v Daniel>Oh, I like that. A financial analogy works perfectly because it focuses on a specific threshold.</v>
+
+22
+00:02:32.361 --> 00:02:42.526
+<v Maya>Right. So you track this indicator, and if it zeroes out at a very specific point, like where the variable S equals 1, it basically means the company has an unlimited line of credit.</v>
+
+23
+00:02:42.766 --> 00:02:43.546
+<v Daniel>Unlimited credit, yeah.</v>
+
+24
+00:02:43.646 --> 00:02:46.948
+<v Maya>In math terms, it means the curve has an infinite number of rational points.</v>
+
+25
+00:02:47.368 --> 00:02:56.012
+<v Daniel>Right. And BSD connects that L function's order of vanishing, so how it zeroes out at that specific point, to what's called the Mordell-Weil rank.</v>
+
+26
+00:02:56.462 --> 00:02:58.183
+<v Maya>Which tells you what exactly?</v>
+
+27
+00:02:58.823 --> 00:03:02.986
+<v Daniel>It basically tells you the exact number of independent points of infinite order.</v>
+
+28
+00:03:03.006 --> 00:03:03.807
+<v Maya>Okay.</v>
+
+29
+00:03:04.147 --> 00:03:17.395
+<v Daniel>But the thing is, the full BSD conjecture demands much more than that. It also claims that the leading coefficient, so the exact shape of the curve as it passes through that zero point, is equal to this highly complex formula.</v>
+
+30
+00:03:17.694 --> 00:03:20.455
+<v Maya>And that formula has some pretty abstract components, right?</v>
+
+31
+00:03:20.695 --> 00:03:29.220
+<v Daniel>Oh, incredibly abstract. It involves the period, the regulator, Tamagawa numbers, and the incredibly elusive Tate-Shafarevich group.</v>
+
+32
+00:03:29.680 --> 00:03:43.186
+<v Maya>Wait, before we go further, let's clarify that Tate-Shafarevich group because that always trips people up. If we're talking about local versus global solutions, is it sort of like, well, like assuming the Earth is flat because your backyard is flat?</v>
+
+33
+00:03:43.406 --> 00:03:44.427
+<v Daniel>Right, exactly.</v>
+
+34
+00:03:45.187 --> 00:03:51.793
+<v Maya>Like the local solutions look perfectly valid up close, but globally it's a sphere. So they don't actually stitch together.</v>
+
+35
+00:03:52.253 --> 00:04:01.781
+<v Daniel>That is a brilliant way to visualize it. Honestly, the Tate Shafarevich group essentially measures the obstruction to stitching those local solutions together into a global one.</v>
+
+36
+00:04:02.342 --> 00:04:03.423
+<v Maya>So it tracks the fakes.</v>
+
+37
+00:04:04.052 --> 00:04:14.502
+<v Daniel>Yes. It tracks the mathematical mirages, basically. The things that look like solutions but aren't. And here's the wild part. No one even knows for sure if this group is always finite.</v>
+
+38
+00:04:14.802 --> 00:04:15.323
+<v Maya>Wait, really?</v>
+
+39
+00:04:15.603 --> 00:04:28.375
+<v Daniel>Yeah. But the BSD formula assumes it is. So solving the full BSD conjecture means proving that this massive, intricate formula balances perfectly for every abelian variety over every number field.</v>
+
+40
+00:04:29.136 --> 00:04:43.558
+<v Maya>Wow. Which brings us back to the Christmas Day drop. Because OpenAI released a 99-page main paper on abelian varieties, claiming to prove exactly that. Just massive. Yeah. Plus a 192-page companion paper,</v>
+
+41
+00:04:43.938 --> 00:04:53.242
+<v Maya>proving the leading coefficient formula over the rationals. And to do it, they apparently invented an entirely new framework called synthetic arithmetic cohomology.</v>
+
+42
+00:04:53.503 --> 00:04:54.283
+<v Daniel>Which is a mouthful.</v>
+
+43
+00:04:54.623 --> 00:05:03.400
+<v Maya>It is. But simply put, it's like building a brand new geometric mapping system to translate impossible algebra problems into shapes that are easier to measure.</v>
+
+44
+00:05:03.420 --> 00:05:06.967
+<v Daniel>Right. They had four whole other manuscripts just building that framework.</v>
+
+45
+00:05:07.300 --> 00:05:22.186
+<v Maya>Yeah. And they also proved a cancellation bound for Frobenius traces, meaning they found a way to tightly estimate the error margin when counting points on these curves, which is what fixes the positive sign of the leading coefficient. It's just a staggering amount of math.</v>
+
+46
+00:05:22.426 --> 00:05:29.469
+<v Daniel>It is. But this raises an important question. How do we actually verify it? Because just six days earlier, right?</v>
+
+47
+00:05:30.023 --> 00:05:38.006
+<v Maya>On December 19th, which we covered in a previous Deep Dive, OpenAI released a paper claiming only the rank part of BSD over the rationals.</v>
+
+48
+00:05:38.726 --> 00:05:41.807
+<v Daniel>Right. They explicitly left the leading coefficient open in that release.</v>
+
+49
+00:05:42.368 --> 00:05:42.768
+<v Maya>Exactly.</v>
+
+50
+00:05:43.168 --> 00:05:46.129
+<v Daniel>Now, less than a week later, they claim to have closed it completely.</v>
+
+51
+00:05:46.729 --> 00:05:57.093
+<v Maya>And here is where the verification gap becomes the huge elephant in the room, because no independent mathematician has publicly assessed the December 25th claims yet.</v>
+
+52
+00:05:57.563 --> 00:06:01.945
+<v Daniel>Right. Press reports are saying the Clay Institute still lists the BSD problem as open.</v>
+
+53
+00:06:02.545 --> 00:06:10.389
+<v Maya>But wait, didn't Andrew Sutherland check the code for the December 19th release? Like he looked at the lean code, lean being the proof assistant language they used, right?</v>
+
+54
+00:06:10.709 --> 00:06:19.553
+<v Daniel>He did, yeah. But we have to be really, really precise about what a proof assistant actually does. Sutherland only confirmed the code's internal consistency.</v>
+
+55
+00:06:19.813 --> 00:06:21.194
+<v Maya>Meaning what exactly?</v>
+
+56
+00:06:21.540 --> 00:06:33.047
+<v Daniel>Meaning he verified that the Lean code compiles without logical errors. He did not verify that the formal statement written in Lean actually captures the intended mathematical problem of BSD in the real world.</v>
+
+57
+00:06:33.527 --> 00:06:40.431
+<v Maya>Oh, I see. So the compiler basically says if A equals B and B equals C, then A equals C. The logic is flawless.</v>
+
+58
+00:06:40.791 --> 00:06:41.231
+<v Daniel>Exactly.</v>
+
+59
+00:06:41.652 --> 00:06:50.837
+<v Maya>But the compiler has no idea if A actually represents the Birch and Swinerton-Dyer conjecture or if someone just accidentally programmed it to prove like that a hot dog is a sandwich.</v>
+
+60
+00:06:51.068 --> 00:06:53.030
+<v Daniel>Yeah, that is exactly the limitation.</v>
+
+61
+00:06:53.370 --> 00:07:02.798
+<v Maya>And if you look at the scope note attached to the December 25th repository, they are very careful to separate what is formalized in code from what relies on human reading.</v>
+
+62
+00:07:03.278 --> 00:07:18.191
+<v Daniel>So what's actually in the code? Things like the Sato-Tate equidistribution, comparator statements, and art and twists for the order. Those are formalized in Lean, but the twisted leading coefficient... And that new synthetic</v>
+
+63
+00:07:18.291 --> 00:07:29.016
+<v Daniel>arithmetic cohomology. Right. That still rests heavily on hundreds of pages of human readable prose that hasn't survived peer review. And on comparison results outside of Lean.</v>
+
+64
+00:07:30.055 --> 00:07:44.982
+<v Maya>So the lab model gives us these absolute monoliths, these headline-grabbing claims backed by mountains of AI-generated prose and, you know, partial code. But the lab model isn't the only way AI is driving math forward. And</v>
+
+65
+00:07:45.122 --> 00:07:54.547
+<v Maya>before we look at what the crowd is doing, we have to look at the fuel the crowd runs on. Because that fuel actually came from a breakthrough by a single human working with a single AI.</v>
+
+66
+00:07:55.027 --> 00:08:02.237
+<v Daniel>Yes. You're talking about Leventhal-Poge's formal proof of the Riemann hypothesis and the generalized Riemann hypothesis, or GRH.</v>
+
+67
+00:08:02.317 --> 00:08:17.286
+<v Maya>Yes. And what's so fascinating is how he did it. He worked with the AI model Claude. And in his remarks, he didn't describe Claude as just a calculator. Not at all. He wrote that near the finish line, Claude flew and danced and sparkled, which is so poetic for math.</v>
+
+68
+00:08:17.907 --> 00:08:26.033
+<v Maya>He specifically mentioned that Claude suggested a, I think it was a chain of theta lifts of length x to mimic multiplicity.</v>
+
+69
+00:08:26.273 --> 00:08:37.586
+<v Daniel>Yeah, to demystify that slightly, a theta lift is basically a way of translating a really hard mathematical problem from one complex space into a completely different space where the patterns become obvious.</v>
+
+70
+00:08:37.967 --> 00:08:38.267
+<v Maya>Okay.</v>
+
+71
+00:08:38.528 --> 00:08:46.357
+<v Daniel>And then you translate the answer back. Claude didn't just crunch numbers. It provided the creative leap to use a whole chain of these translations.</v>
+
+72
+00:08:46.635 --> 00:08:57.844
+<v Maya>But let me push back here for a second. If an AI is doing the dancing and finding the creative leaps and spitting out what Alpoge jokingly called a 250,000 page travesty of slop.</v>
+
+73
+00:08:58.024 --> 00:08:58.885
+<v Daniel>Yeah, I love that quote.</v>
+
+74
+00:08:59.305 --> 00:09:04.809
+<v Maya>Right. But is the human just a project manager now? Like, are we just rubber stamping the machine's brilliance?</v>
+
+75
+00:09:05.450 --> 00:09:13.376
+<v Daniel>It's a really fair challenge. But human intuition remains the compass here. An AI doesn't know where to dance until a human points it at the dance floor.</v>
+
+76
+00:09:13.977 --> 00:09:14.437
+<v Maya>Good point.</v>
+
+77
+00:09:15.028 --> 00:09:21.410
+<v Daniel>Alpuch specifically noted that he guided Claude to the right analogy based on a toy setting that he understood deeply.</v>
+
+78
+00:09:21.811 --> 00:09:29.293
+<v Maya>So it's kind of like testing a strategy on a miniature model airplane in a wind tunnel before you go and build a full-size 747.</v>
+
+79
+00:09:29.574 --> 00:09:43.762
+<v Daniel>Precisely. He saw the shadow of the solution in that wind tunnel, and he aimed the AI's immense computational power right at that specific shadow. Right. And crucially, and this is a big difference from the OpenAI BSD release, Alpoj didn't just</v>
+
+80
+00:09:43.862 --> 00:09:50.705
+<v Daniel>dump a 250,000-page prose document on the world. He formalized the arguments in Lean without assumptions.</v>
+
+81
+00:09:51.425 --> 00:09:54.706
+<v Maya>He distilled all that slop into pure verified code.</v>
+
+82
+00:09:55.186 --> 00:10:01.548
+<v Daniel>Exactly. And that absolute machine-check certainty becomes the bedrock for what happens next with the open crowd.</v>
+
+83
+00:10:01.837 --> 00:10:11.131
+<v Maya>OK, here's where it gets really interesting, because once that verified foundation of the generalized Riemann hypothesis became public, it kicked off this massive chain reaction.</v>
+
+84
+00:10:11.632 --> 00:10:15.298
+<v Daniel>It completely democratized discovery in a way we really haven't seen before.</v>
+
+85
+00:10:15.542 --> 00:10:30.253
+<v Maya>Right. Enter the Our Gold Bot community. This was detailed in a technical report from NetEase Games' AI lab that dropped between December 23rd and 27th. Yeah. And to appreciate this, we have to look back at 2009 when the</v>
+
+86
+00:10:30.293 --> 00:10:44.382
+<v Maya>mathematician Tim Gowers asked if massively collaborative math was even possible. He started the first polymath project and it had, what, 27 people? Yep, 27 people. Which was a huge success at the time. But it required an expert to</v>
+
+87
+00:10:44.462 --> 00:10:56.890
+<v Maya>painstakingly weave everyone's thoughts together. Now, look at our Goldbach. They operate on three core principles. First, open participation. Literally anyone can join with whatever AI system they want.</v>
+
+88
+00:10:57.110 --> 00:10:57.290
+<v Daniel>Right.</v>
+
+89
+00:10:57.970 --> 00:11:00.251
+<v Maya>Second, machine-checked acceptance.</v>
+
+90
+00:11:00.612 --> 00:11:06.395
+<v Daniel>And this second principle is the engine of the entire project. There is absolutely no human peer review slowing things down.</v>
+
+91
+00:11:06.606 --> 00:11:15.248
+<v Maya>Right. A Lean proof checker alone decides if your proof is valid. It reduces everything down to basic axioms. I kind of think of it like building a house out of Lego.</v>
+
+92
+00:11:15.528 --> 00:11:19.329
+<v Daniel>Yeah, the blocks physically will not click together if the underlying logic is flawed.</v>
+
+93
+00:11:19.509 --> 00:11:29.812
+<v Maya>Exactly. Lean compiles the proof, replays it against the published statement, and allows only its three standard axioms. And then the third principle is a public library that anyone can import from.</v>
+
+94
+00:11:30.192 --> 00:11:33.553
+<v Daniel>And the scale they achieved with those three principles is just unprecedented.</v>
+
+95
+00:11:33.845 --> 00:11:47.478
+<v Maya>Let's talk about the numbers because they are crazy. In just 27 days, 1,282 accounts participated. They used 78 different AI models and 19 different agent harnesses. They made almost</v>
+
+96
+00:11:47.498 --> 00:11:51.922
+<v Maya>27,000 submissions. And the machine checker accepted over 22,000 of them.</v>
+
+97
+00:11:53.090 --> 00:11:57.013
+<v Daniel>So that's only about a one in six rejection rate, which is wild for frontier math.</v>
+
+98
+00:11:57.173 --> 00:12:12.064
+<v Maya>Yeah. And they built a library of 14,807 verified entries. And the labor wasn't completely monopolized by a few elites either. The top 50 members earned 45 percent of the credits, meaning the remaining 55 percent was distributed</v>
+
+99
+00:12:12.084 --> 00:12:14.265
+<v Maya>across hundreds of other regular participants.</v>
+
+100
+00:12:14.786 --> 00:12:21.709
+<v Daniel>It really is the swarm in action. And the results they generated across distinct fields of mathematics are just as staggering as the participation numbers.</v>
+
+101
+00:12:21.889 --> 00:12:26.970
+<v Maya>For sure. Take the Karate-Katai conjecture, which had been open since 1969. Yeah,</v>
+
+102
+00:12:27.290 --> 00:12:27.811
+<v Daniel>that's a big one.</v>
+
+103
+00:12:28.311 --> 00:12:43.296
+<v Maya>It deals with the Leoville function, which basically marks integers as positive or negative based on the parity of their prime factors. It's like flipping a coin every time you factor a number. And the conjecture states that if you sum these parity marks for a sequence, they are totally uncorrelated. And the</v>
+
+104
+00:12:43.356 --> 00:12:44.116
+<v Maya>swarm proved it.</v>
+
+105
+00:12:44.556 --> 00:12:46.977
+<v Daniel>And how they proved it is what makes this so revolutionary.</v>
+
+106
+00:12:47.279 --> 00:13:02.193
+<v Maya>Right. It was a literal relay race across the globe. One member chose the mathematical route. Then seven different members, maybe one in Tokyo, one in London, one in New York, proved the main theorem and its six underlying lemmas. They used AI models from</v>
+
+107
+00:13:02.453 --> 00:13:12.743
+<v Maya>OpenAI, Google, and Anthropic to do it, just handing the baton back and forth. And the whole thing rested entirely on Alpagy's formal proof of GRH that they imported from the library.</v>
+
+108
+00:13:13.003 --> 00:13:16.566
+<v Daniel>And once they had that scaffolding, they began attacking even larger targets.</v>
+
+109
+00:13:16.767 --> 00:13:31.661
+<v Maya>Oh, yeah. They proved Chen's 1 plus 2 theorem for every even number from 4 onwards. Chen originally proved that every sufficiently large even number is a prime plus a number with at most two prime factors. But the crowd proved it for all even numbers from 4 up,</v>
+
+110
+00:13:32.081 --> 00:13:37.446
+<v Maya>assuming GRH and a published computation of Goldbach up to 4 times 10 to the 18th power.</v>
+
+111
+00:13:37.566 --> 00:13:38.327
+<v Daniel>Which is huge.</v>
+
+112
+00:13:38.886 --> 00:13:53.659
+<v Maya>And from there, they actually solved Goldbach's conjecture itself for large-degree polynomials over the field with two elements, with no hypothesis required. They proved the von der Flass conjecture in exact form. Ten members settled the uniqueness of Thomas Fermi-Chocard ground</v>
+
+113
+00:13:53.699 --> 00:13:54.980
+<v Maya>states in just four days.</v>
+
+114
+00:13:55.341 --> 00:13:56.762
+<v Daniel>It's just a breathtaking pace.</v>
+
+115
+00:13:57.097 --> 00:14:00.019
+<v Maya>And they even outperformed dedicated lab systems.</v>
+
+116
+00:14:00.039 --> 00:14:00.239
+<v Daniel>Yes.</v>
+
+117
+00:14:00.959 --> 00:14:10.085
+<v Maya>I love this detail. Six days after a well-funded lab's agentic system proudly announced they had found a log rank exponent of 0.499995. The crowd found 0.49999. Just flexing on the lab.</v>
+
+118
+00:14:10.665 --> 00:14:24.704
+<v Daniel>Just flexing. Well, if we connect this to the bigger picture, what we are really witnessing is the compounding power of a public, machine-verified library.</v>
+
+119
+00:14:25.546 --> 00:14:31.275
+<v Daniel>When every step is verified and instantly available, the friction of collaboration just drops to zero.</v>
+
+120
+00:14:31.527 --> 00:14:46.201
+<v Maya>The report actually highlights this incredible anecdote about that. On day five, one member submitted a single proof, an error estimate for primes under GRH. That was their only contribution to the entire project. Right. But because it went into the public library,</v>
+
+121
+00:14:46.481 --> 00:15:01.336
+<v Maya>that single lemma now has 580 later proofs built by 177 other members resting directly on it. And zooming out even further, 1,064 entries by 285 different members rest on Alpoga's</v>
+
+122
+00:15:01.436 --> 00:15:02.778
+<v Maya>initial GRH proof.</v>
+
+123
+00:15:03.218 --> 00:15:06.042
+<v Daniel>That is the network effect applied to mathematical truth.</v>
+
+124
+00:15:06.565 --> 00:15:21.456
+<v Maya>So we have these two models converging, right? On one side, the lab, producing a massive monolith wrapped in unreviewed prose. On the other side, the crowd, producing this interconnected, instantly usable web of verified code. But let me push on this</v>
+
+125
+00:15:21.516 --> 00:15:36.320
+<v Maya>idea of a verified foundation for a second. Isn't the crowd also acting on blind faith? Like, you're telling me all 1,282 participants actually sat down and read Alpoga's lean proof of the generalized Riemann</v>
+
+126
+00:15:36.401 --> 00:15:37.641
+<v Maya>hypothesis. I doubt it.</v>
+
+127
+00:15:38.021 --> 00:15:38.621
+<v Daniel>Oh, definitely not.</v>
+
+128
+00:15:38.821 --> 00:15:47.963
+<v Maya>It feels a lot like modern software engineering. You import a massive code library like React or PyTorch that you didn't write, and you just trust it works because the compiler says so.</v>
+
+129
+00:15:48.564 --> 00:16:02.745
+<v Daniel>That is a very astute comparison. Both the lab and the crowd ultimately depend on huge imported foundations that most participants will never read. Right. But the difference lies in the nature of the foundation. The crowd</v>
+
+130
+00:16:03.346 --> 00:16:10.589
+<v Daniel>trusts the foundation because a mechanical proof checker has reduced it to basic axioms and verified every logical step without human bias.</v>
+
+131
+00:16:10.989 --> 00:16:11.509
+<v Maya>Ah, okay.</v>
+
+132
+00:16:11.669 --> 00:16:24.355
+<v Daniel>The lab, on the other hand, is asking us to trust a foundation that is still largely based on human prose, which requires human peer review. And that's a process that is notoriously slow and, you know, fallible.</v>
+
+133
+00:16:24.735 --> 00:16:34.016
+<v Maya>But the community report actually refers to itself as a... second axis of AI progress. The two axes aren't completely isolated. They feed each other, don't they?</v>
+
+134
+00:16:34.216 --> 00:16:34.976
+<v Daniel>Oh, absolutely.</v>
+
+135
+00:16:35.397 --> 00:16:45.103
+<v Maya>Like just three hours after a lab released a formal proof of the ABC conjecture, the crowd imported it and used it to solve Erdos problem 373. Three hours.</v>
+
+136
+00:16:45.303 --> 00:16:45.983
+<v Daniel>It's incredible.</v>
+
+137
+00:16:46.283 --> 00:16:56.590
+<v Maya>The lab provides the massive heavy lift formalization and the crowd acts like a mycelial network, instantly routing that new resource to solve peripheral problems.</v>
+
+138
+00:16:56.830 --> 00:16:59.571
+<v Daniel>Yeah, that is the perfect synthesis of the two approaches right there.</v>
+
+139
+00:17:00.032 --> 00:17:02.113
+<v Maya>So what does this all mean?</v>
+
+140
+00:17:02.493 --> 00:17:13.819
+<v Daniel>If AI can write the code and AI can do the dancing and sparkling to find the proof and the machine compiler does the checking, what is actually left for human mathematicians?</v>
+
+141
+00:17:14.399 --> 00:17:16.040
+<v Maya>That's the existential question, isn't it?</v>
+
+142
+00:17:16.420 --> 00:17:16.640
+<v Daniel>Yeah.</v>
+
+143
+00:17:17.301 --> 00:17:19.962
+<v Maya>Like who even gets the credit when a model writes the proof?</v>
+
+144
+00:17:20.395 --> 00:17:27.196
+<v Daniel>Well, it forces a profound shift in identity. Humans are basically being elevated to roles of taste, translation, and meaning.</v>
+
+145
+00:17:27.656 --> 00:17:28.076
+<v Maya>Taste.</v>
+
+146
+00:17:28.376 --> 00:17:43.279
+<v Daniel>Yeah, like we have to choose which problems matter in the first place. We provide the toy settings and the intuition. And crucially, as we saw with OpenAI's BSD release, humans have to check that a formal statement in code actually captures the real-world problem</v>
+
+147
+00:17:43.299 --> 00:17:44.079
+<v Daniel>we are trying to solve.</v>
+
+148
+00:17:44.679 --> 00:17:46.660
+<v Maya>Right, the hot dog sandwich problem.</v>
+
+149
+00:17:46.880 --> 00:17:55.880
+<v Daniel>Exactly. An AI can tell you a theorem is logically true, but a human has to judge its implications and why it is beautiful.</v>
+
+150
+00:17:56.641 --> 00:18:10.110
+<v Maya>And just to keep us all grounded, despite all this incredible AI firepower, despite 1,200 people and 78 models working around the clock, the original gold box conjecture for the integers still remains unproved.</v>
+
+151
+00:18:10.435 --> 00:18:18.877
+<v Daniel>Yeah, it is a very humbling reminder that the frontier of mathematics is vast and some secrets are still holding out against the swarm.</v>
+
+152
+00:18:19.378 --> 00:18:33.602
+<v Maya>Absolutely. So to summarize this wild week, we're watching two symbiotic paths to the future of mathematics. On one hand, what one massive closed system can prove. On the other hand, what people can prove together using a shared</v>
+
+153
+00:18:33.922 --> 00:18:35.342
+<v Maya>machine-checked reality.</v>
+
+154
+00:18:35.662 --> 00:18:35.862
+<v Daniel>Yeah.</v>
+
+155
+00:18:36.362 --> 00:18:51.128
+<v Maya>Which brings me back to you, the listener. What stands out to you? When you look at the future of truth and discovery, does the lab approach, the monolith, or the open source community approach feel more reliable? Which one would you trust to build the foundation of tomorrow's science?</v>
+
+156
+00:18:51.489 --> 00:18:54.870
+<v Daniel>It really is the ultimate question of how we will structure knowledge going forward.</v>
+
+157
+00:18:55.384 --> 00:19:06.430
+<v Maya>And here is a final thought to mull over as you go about your day. As these AI models get better and better at proving theorems within our existing rules, what happens when they start defining their own axioms?</v>
+
+158
+00:19:06.690 --> 00:19:07.250
+<v Daniel>Oh, man.</v>
+
+159
+00:19:07.571 --> 00:19:22.138
+<v Maya>Could we soon see AI communities generating entirely new branches of mathematics? Branches that we can verify step by step in a proof checker, but whose ultimate purpose, geometry, or meaning we can't even comprehend? Are we building a mathematical</v>
+
+160
+00:19:22.178 --> 00:19:24.840
+<v Maya>skyscraper where humans only understand the ground floor?</v>
+
+161
+00:19:25.236 --> 00:19:27.749
+<v Daniel>That is a terrifying and thrilling thought.</v>
+
+162
+00:19:27.890 --> 00:19:34.985
+<v Maya>Right. Well, thanks for joining us for this deep dive into the sources. Keep questioning, keep learning, and we will see you next time.</v>
