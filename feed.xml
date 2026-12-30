@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:15:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:30:20 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2916,5 +2916,24 @@ Reference: Wiles, A. (2000). The Birch and Swinnerton-Dyer conjecture. Clay Math
       <pubDate>Tue, 29 Dec 2026 07:28:52 +0000</pubDate>
       <itunes:episode>153</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/153%20-%20A%20Lab%20And%20A%20Crowd%20Race%20To%20The%20Math%20Frontier.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>154 - Most Workers Use AI For Only A Sliver Of Their Jobs</title>
+      <description>The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews (December 2026)
+
+In this episode we unpack a new study by Dita Eckardt of the University of Warwick and Friedrich Geiecke of the London School of Economics, who used an AI interviewer, answered by voice, to talk with 769 US workers across every major occupational group about the key tasks in their jobs, which of those tasks they use AI for, and why they leave the rest alone. The headline: AI use is widespread but shallow. About half of workers use AI for at least one key task, yet more than half of all workers use it for a tenth of their key tasks or less, and full automation of a whole task is rare.
+
+We walk through the design, built on Geiecke and Jaravel's open-source AI-led interview platform, with tasks named before AI is mentioned, occupations coded with the respondent, and transcripts mapped to O*NET Detailed Work Activities by an open-weight Gemma 4 model. We cover the numbers: AI users apply it to 27 percent of their key tasks on average, adoption runs from 68 percent in non-routine analytical jobs to 25 percent in routine manual ones, only 3.5 percent of users report a task AI now does entirely on its own, and about half of the tasks workers describe fall outside O*NET's list for their occupation. We set this against exposure estimates from GPTs are GPTs, Anthropic's Claude conversation data, and the survey-based adoption indexes of Bick, Blandin, Deming and Schumacher, read it through Acemoglu's task framework, and close on why the barriers workers name, from physical work and human interaction to employer rules, will not all fall to better models.
+
+Reference: Eckardt, D., &amp; Geiecke, F. (2026). The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews. arXiv:2612.42986. https://arxiv.org/abs/2612.42986
+Reference: Geiecke, F., &amp; Jaravel, X. (2025). Conversations at Scale: Robust AI-led Interviews with a Simple Open-Source Platform. Working paper, London School of Economics. https://papers.ssrn.com/abstract=4974382
+Reference: Bick, A., Blandin, A., Deming, D. J., &amp; Schumacher, T. (2026). What Work Does Generative AI Do? Federal Reserve Bank of St. Louis Working Paper 2026-017. https://doi.org/10.20955/wp.2026.017
+Reference: Eloundou, T., Manning, S., Mishkin, P., &amp; Rock, D. (2023). GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models. arXiv:2303.10130. https://arxiv.org/abs/2303.10130
+Reference: Handa, K., Tamkin, A., McCain, M., et al. (2025). Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations. arXiv:2503.04761. https://arxiv.org/abs/2503.04761
+Reference: Acemoglu, D. (2024). The Simple Macroeconomics of AI. MIT working paper; published in Economic Policy, 40(121), 13–58 (2025).</description>
+      <guid isPermaLink="false">ed0a73f52a3ebb67c8e05319517413b5f2c02a75</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/154%20-%20Most%20Workers%20Use%20AI%20For%20Only%20A%20Sliver%20Of%20Their%20Jobs.m4a" length="15232607" type="audio/mp4" />
+      <pubDate>Wed, 30 Dec 2026 07:32:30 +0000</pubDate>
+      <itunes:episode>154</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/154%20-%20Most%20Workers%20Use%20AI%20For%20Only%20A%20Sliver%20Of%20Their%20Jobs.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
