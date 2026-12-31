@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:30:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:56:43 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2935,5 +2935,23 @@ Reference: Acemoglu, D. (2024). The Simple Macroeconomics of AI. MIT working pap
       <pubDate>Wed, 30 Dec 2026 07:32:30 +0000</pubDate>
       <itunes:episode>154</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/154%20-%20Most%20Workers%20Use%20AI%20For%20Only%20A%20Sliver%20Of%20Their%20Jobs.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>155 - When AI Makes Scientists Do More And Polish Less</title>
+      <description>The Unintended Consequences of Large Language Models as a Labor-Augmenting Technology in Science (December 2026)
+
+In this episode we unpack a new PNAS Brief Report by Eamon Duede of Purdue, Kevin Gross of North Carolina State, M. J. Crockett of Princeton and Carl Bergstrom of the University of Washington, who ask what happens to science if large language models work exactly as their biggest fans hope. Their answer is a warning that does not depend on hallucinations or bias: by making researchers' time more valuable, even a flawless LLM can, in many cases, push scientists to do more, less well, rather than the same amount, better.
+
+We walk through the model, built on Charnov's marginal value theorem from optimal foraging theory, in which a researcher searches for a promising project, then decides whether to drop it or develop it, and how much discretionary polish to give it. We cover the three cases: LLMs that speed discovery make researchers more selective, LLMs that speed writing let more projects reach publication, and in both cases papers get less thorough, while only LLMs that speed the discretionary work make papers more thorough. We set this against the evidence from Kusumegi and colleagues on LLM adopters' 23.7 to 89.3 percent jump in output and their complex but underwhelming manuscripts, Hao and Evans on AI expanding scientists' careers while contracting science's focus, Bergstrom and Gross on the feedback loop straining peer review, and the PNAS debate on how LLMs should change science, and close on what journals, funders and tenure committees may need to change. The paper first circulated as an arXiv preprint in July 2026.
+
+Reference: Duede, E., Gross, K., Crockett, M. J., &amp; Bergstrom, C. T. (2026). The unintended consequences of large language models as a labor-augmenting technology in science. Proceedings of the National Academy of Sciences, 124(1), e2625657124. https://doi.org/10.1073/pnas.2625657124
+Reference: Kusumegi, K., Yang, X., Ginsparg, P., de Vaan, M., Stuart, T., &amp; Yin, Y. (2025). Scientific production in the era of large language models. Science, 390(6779), 1240–1243. https://doi.org/10.1126/science.adw3000
+Reference: Hao, Q., Xu, F., Li, Y., &amp; Evans, J. (2026). Artificial intelligence tools expand scientists' impact but contract science's focus. Nature. arXiv:2412.07727. https://arxiv.org/abs/2412.07727
+Reference: Bergstrom, C. T., &amp; Gross, K. (2026). Screening, sorting, and the feedback cycles that imperil peer review. PLOS Biology, 24(2), e3003650. https://doi.org/10.1371/journal.pbio.3003650
+Reference: Binz, M., Alaniz, S., Roskies, A., et al. (2025). How should the advancement of large language models affect the practice of science? Proceedings of the National Academy of Sciences, 122(5), e2401227121. https://doi.org/10.1073/pnas.2401227121</description>
+      <guid isPermaLink="false">d9145c2c4b6b26215831bf0bf83235a1401aed25</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/155%20-%20When%20AI%20Makes%20Scientists%20Do%20More%20And%20Polish%20Less.m4a" length="11145429" type="audio/mp4" />
+      <pubDate>Thu, 31 Dec 2026 07:24:57 +0000</pubDate>
+      <itunes:episode>155</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/155%20-%20When%20AI%20Makes%20Scientists%20Do%20More%20And%20Polish%20Less.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
