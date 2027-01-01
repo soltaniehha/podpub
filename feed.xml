@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:56:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:52:57 +0000</lastBuildDate>
     <itunes:author>Mohammad Soltaniehha</itunes:author>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education" />
@@ -2953,5 +2953,24 @@ Reference: Binz, M., Alaniz, S., Roskies, A., et al. (2025). How should the adva
       <pubDate>Thu, 31 Dec 2026 07:24:57 +0000</pubDate>
       <itunes:episode>155</itunes:episode>
     <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/155%20-%20When%20AI%20Makes%20Scientists%20Do%20More%20And%20Polish%20Less.vtt" type="text/vtt" language="en" /></item>
+    <item>
+      <title>156 - OpenAI Claims Navier Stokes Blowup And Naked Singularities</title>
+      <description>OpenAI Claims Navier-Stokes Blowup and Naked Singularities (1997–2026)
+
+In this episode we unpack the two physics headlines in the mathematics manuscripts OpenAI posted to its public openai/math repository on December 31, 2026, credited only to "OpenAI" and not yet peer reviewed. The first, "Robust blowup in unforced 3D Navier-Stokes IV", claims that smooth, compactly supported fluid flows with no outside force can develop a singularity in finite time at every positive viscosity, and that this happens on an open set of initial data rather than for one fine-tuned flow. The paper says this negates Statement (A) of the Clay Millennium Problem, the unforced case that OpenAI's own September paper left open because it needed a force. The second, "Vacuum gravitational collapse I", claims an open set of smooth, matter-free initial data in Einstein's equations for which both of Penrose's cosmic censorship conjectures fail: singularities visible from infinity, and a spacetime whose future its past no longer determines.
+
+We walk through what separates the new Navier-Stokes claim from the September result, using Charles Fefferman's official Clay statement and its four alternatives (A) to (D), and the mechanism itself: a self-sustaining cascade to ever smaller scales, in the line of Terence Tao's 2016 averaged-equation blowup, kept on course by pressure feedback and a "feedback problem with two delays". We set the relativity paper against Robert Wald's 1997 review of weak cosmic censorship, which read the evidence as supporting the view that naked singularities cannot arise generically, and cover the new paper's claims of collapse driven purely by gravitational waves from a flat past, incomplete null infinity, and a continuum of smooth futures that observers can tell apart only after crossing the Cauchy horizon. We also note the rest of the drop, family 389's claims on the Grand Riemann Hypothesis and Langlands reciprocity for GL(n) and family 391's Newtonian N-body escape results, and use the Lean scope notes to ask what a machine-checked comparator statement actually certifies. We close on the paper's own caveats about what "generic" means, the absence of any outside review so far, and what would change for physics if fluids can blow up and general relativity is not deterministic.
+
+Reference: OpenAI. (2026). Robust blowup in unforced 3D Navier-Stokes IV: Stability of a self-sustaining cascade. OpenAI Math Release preprint, December 28, 2026. https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf
+Reference: OpenAI. (2026). Vacuum gravitational collapse I: Failure of weak and strong cosmic censorship in vacuum. OpenAI Math Release preprint, December 30, 2026. https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf
+Reference: OpenAI. (2026). December 31, 2026 release notes and Lean formalization scope notes for result families 388 to 391. openai/math repository. https://github.com/openai/math/blob/main/history.md
+Reference: OpenAI. (2026). Finite time blowup for Navier-Stokes. https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf
+Reference: Fefferman, C. L. (2006). Existence and smoothness of the Navier-Stokes equation. In The Millennium Prize Problems (pp. 57–67). Clay Mathematics Institute and American Mathematical Society. https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf
+Reference: Wald, R. M. (1999). Gravitational collapse and cosmic censorship. In B. R. Iyer &amp; B. Bhawal (Eds.), Black Holes, Gravitational Radiation and the Universe (pp. 69–86). Springer. arXiv:gr-qc/9710068. https://arxiv.org/abs/gr-qc/9710068</description>
+      <guid isPermaLink="false">91e7cf1b427b60ec4edb6b564dca0b7747c06d2d</guid>
+      <enclosure url="https://soltaniehha.com/podpub/audio/156%20-%20OpenAI%20Claims%20Navier%20Stokes%20Blowup%20And%20Naked%20Singularities.m4a" length="13737467" type="audio/mp4" />
+      <pubDate>Fri, 01 Jan 2027 07:23:08 +0000</pubDate>
+      <itunes:episode>156</itunes:episode>
+    <podcast:transcript url="https://soltaniehha.com/podpub/transcripts/156%20-%20OpenAI%20Claims%20Navier%20Stokes%20Blowup%20And%20Naked%20Singularities.vtt" type="text/vtt" language="en" /></item>
   </channel>
 </rss>
